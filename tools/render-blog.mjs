@@ -14,7 +14,7 @@ const MEDIA_MANIFEST_PATH = path.join(CONTENT_DIR, 'media-manifest.json');
 const locales = {
   en: { label: 'EN', name: 'English', lang: 'en', prefix: '', og: 'en_US', appStoreUrl: 'https://apps.apple.com/us/app/cyclebalance/id6760353511' },
   de: { label: 'DE', name: 'Deutsch', lang: 'de', prefix: '/de', og: 'de_DE', appStoreUrl: 'https://apps.apple.com/de/app/cyclebalance/id6760353511' },
-  fr: { label: 'FR', name: 'Francais', lang: 'fr', prefix: '/fr', og: 'fr_FR', appStoreUrl: 'https://apps.apple.com/fr/app/cyclebalance/id6760353511' },
+  fr: { label: 'FR', name: 'Français', lang: 'fr', prefix: '/fr', og: 'fr_FR', appStoreUrl: 'https://apps.apple.com/fr/app/cyclebalance/id6760353511' },
   it: { label: 'IT', name: 'Italiano', lang: 'it', prefix: '/it', og: 'it_IT', appStoreUrl: 'https://apps.apple.com/it/app/cyclebalance/id6760353511' },
   ja: { label: 'JA', name: '日本語', lang: 'ja', prefix: '/ja', og: 'ja_JP', appStoreUrl: 'https://apps.apple.com/jp/app/cyclebalance/id6760353511' },
   ko: { label: 'KO', name: '한국어', lang: 'ko', prefix: '/ko', og: 'ko_KR', appStoreUrl: 'https://apps.apple.com/kr/app/cyclebalance/id6760353511' },
@@ -101,7 +101,7 @@ const ui = {
     blogTitle: 'Il blog PCOS',
     blogSeo: 'Articoli PCOS basati sulle evidenze',
     blogDeck: 'Articoli basati sulle evidenze su nutrizione, integratori, insulino-resistenza, monitoraggio del ciclo e abitudini utili nella PCOS.',
-    readMore: 'Leggi di piu',
+    readMore: 'Leggi di più',
     back: 'Torna al blog',
     byline: 'Dal team CycleBalance - rivisto rispetto alla ricerca peer-reviewed',
     takeaways: 'Punti chiave',
@@ -590,7 +590,100 @@ function inlineCitation(article, manifest, id) {
   return `<a href="${ref.url}" target="_blank" rel="noopener">[${idx + 1}]</a>`;
 }
 
+const guideLabels = {
+  en: {
+    byline: 'CycleBalance editorial team', updated: 'Updated', question: 'A question for your visit',
+    disclaimer: 'For general education only. CycleBalance is a journal. It cannot diagnose a condition or replace medical advice.',
+    cta: 'Use CycleBalance on iPhone to keep period dates and symptom notes together.',
+    deck: 'Practical PCOS guides with sample entries, questions for your next visit and sources on periods, symptoms, nutrition and supplements.',
+    back: 'All guides', refs: 'Sources', related: 'Related guides', download: 'View on the App Store',
+    footer: ['Home', 'Guides', 'Privacy', 'Terms', 'Support']
+  },
+  de: {
+    byline: 'CycleBalance-Redaktion', updated: 'Aktualisiert am', question: 'Eine Frage für deinen Termin',
+    disclaimer: 'Dieser Beitrag dient der allgemeinen Information. CycleBalance ist ein Tagebuch und ersetzt weder eine Diagnose noch eine ärztliche Beratung.',
+    cta: 'Halte mit CycleBalance auf dem iPhone deine Periodendaten und Symptome an einem Ort fest.',
+    deck: 'PCOS im Alltag mit Beispielen für dein Tagebuch, Fragen für den Arzttermin und Quellen zu Zyklus, Symptomen, Ernährung und Nahrungsergänzungsmitteln.',
+    back: 'Alle Beiträge', refs: 'Quellen', related: 'Weitere Beiträge', download: 'Im App Store ansehen',
+    footer: ['Startseite', 'Beiträge', 'Datenschutz', 'Nutzungsbedingungen', 'Hilfe']
+  },
+  fr: {
+    byline: 'La rédaction de CycleBalance', updated: 'Mise à jour le', question: 'Une question à poser en consultation',
+    disclaimer: 'Cet article est informatif. CycleBalance est un journal qui ne pose aucun diagnostic et ne remplace pas un avis médical.',
+    cta: 'Avec CycleBalance sur iPhone, gardez les dates de vos règles et vos notes sur les symptômes au même endroit.',
+    deck: 'Des guides sur le SOPK avec des exemples de suivi, des questions pour la consultation et des sources sur les règles, les symptômes, la nutrition et les compléments.',
+    back: 'Tous les guides', refs: 'Sources', related: 'À lire aussi', download: 'Voir sur l’App Store',
+    footer: ['Accueil', 'Guides', 'Confidentialité', 'Conditions', 'Aide']
+  },
+  it: {
+    byline: 'Redazione di CycleBalance', updated: 'Aggiornato il', question: 'Una domanda per la visita',
+    disclaimer: 'Questo articolo è informativo. CycleBalance è un diario, non formula diagnosi e non sostituisce il parere del medico.',
+    cta: 'Con CycleBalance su iPhone puoi tenere insieme le date delle mestruazioni e le note sui sintomi.',
+    deck: 'Guide pratiche sulla PCOS con esempi di diario, domande per la visita e fonti su ciclo, sintomi, alimentazione e integratori.',
+    back: 'Tutte le guide', refs: 'Fonti', related: 'Altre guide', download: 'Vedi sull’App Store',
+    footer: ['Home', 'Guide', 'Privacy', 'Condizioni', 'Assistenza']
+  },
+  ja: {
+    byline: 'CycleBalance編集部', updated: '更新日', question: '診察での質問例',
+    disclaimer: 'この記事は一般的な情報を提供するものです。CycleBalanceは記録用のアプリであり、診断や医師の助言に代わるものではありません。',
+    cta: 'iPhoneのCycleBalanceで、生理の日付や症状のメモを一緒に記録できます。',
+    deck: 'PCOSと日常生活についてのガイドです。生理や症状の記録例、診察での質問例、栄養やサプリメントに関する資料を紹介します。',
+    back: 'ガイド一覧', refs: '参考資料', related: '関連するガイド', download: 'App Storeで見る',
+    footer: ['ホーム', 'ガイド', 'プライバシー', '利用規約', 'サポート']
+  },
+  ko: {
+    byline: 'CycleBalance 편집팀', updated: '업데이트', question: '진료 때 물어볼 질문 예시',
+    disclaimer: '일반적인 정보를 제공하기 위한 글입니다. CycleBalance는 기록용 앱으로 진단이나 의학적 조언을 대신할 수 없습니다.',
+    cta: 'iPhone용 CycleBalance로 생리 날짜와 증상 메모를 한곳에 기록해 보세요.',
+    deck: '다낭성 난소 증후군(PCOS)과 관련한 일지 작성 예시, 진료 때 물어볼 질문, 생리와 증상, 영양, 보충제에 관한 자료를 모았습니다.',
+    back: '전체 가이드', refs: '참고 자료', related: '관련 가이드', download: 'App Store에서 보기',
+    footer: ['홈', '가이드', '개인정보 처리방침', '이용 약관', '지원']
+  },
+  nl: {
+    byline: 'Redactie van CycleBalance', updated: 'Bijgewerkt op', question: 'Een vraag voor je afspraak',
+    disclaimer: 'Dit artikel geeft algemene informatie. CycleBalance is een dagboek en kan geen diagnose stellen of medisch advies vervangen.',
+    cta: 'Met CycleBalance op je iPhone bewaar je menstruatiedata en aantekeningen over klachten op één plek.',
+    deck: 'Praktische uitleg over PCOS met voorbeelden uit een dagboek, vragen voor je afspraak en bronnen over menstruatie, klachten, voeding en supplementen.',
+    back: 'Alle artikelen', refs: 'Bronnen', related: 'Verder lezen', download: 'Bekijk in de App Store',
+    footer: ['Home', 'Artikelen', 'Privacy', 'Voorwaarden', 'Hulp']
+  }
+};
+
+function localDate(locale, date) {
+  const formatter = new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' });
+  return `<time datetime="${date}">${formatter.format(new Date(date))}</time>`;
+}
+
+function guideBody(article, locale, manifest) {
+  const g = localized(article, locale).guide;
+  // Cite the source beside the claim and reject broken reference numbers at build time.
+  const cite = text => escapeHtml(text).replace(/\[(\d+)\]/g, (_, number) => {
+    const source = manifest.references[article.referenceIds[Number(number) - 1]];
+    if (!source) throw new Error(`Missing reference ${number} in ${article.slug}/${locale}`);
+    return `<sup><a href="${escapeHtml(source.url)}" aria-label="${escapeHtml(source.source + ' · ' + source.title)}">[${number}]</a></sup>`;
+  });
+  const section = ({title, body}) => `<h2>${escapeHtml(title)}</h2>\n      <p>${cite(body)}</p>`;
+  const rows = g.example.rows.map(({when, entry}) =>
+    `<div><dt>${escapeHtml(when)}</dt><dd>${escapeHtml(entry)}</dd></div>`).join('\n          ');
+  return `<p class="guide-answer">${cite(g.answer)}</p>
+      ${g.urgent ? `<aside class="guide-urgent"><strong>${cite(g.urgent)}</strong></aside>` : ''}
+      ${section(g.sections[0])}
+      <section class="guide-example">
+        <h2>${escapeHtml(g.example.title)}</h2>
+        <dl>
+          ${rows}
+        </dl>
+      </section>
+      ${g.sections.slice(1).map(section).join('\n      ')}
+      <section class="guide-question">
+        <h2>${guideLabels[locale].question}</h2>
+        <p>${escapeHtml(g.question)}</p>
+      </section>`;
+}
+
+
 function renderArticleBody(article, locale, manifest, mediaByPath) {
+  if (localized(article, locale).guide) return guideBody(article, locale, manifest);
   const copy = localized(article, locale);
   const t = ui[locale];
   const body = articleBody[locale];
@@ -646,6 +739,9 @@ function renderFigure(imagePath, mediaByPath, topic, locale) {
 function articlePage(article, locale, manifest, mediaByPath) {
   const copy = localized(article, locale);
   const t = ui[locale];
+  const labels = guideLabels[locale];
+  const guide = copy.guide;
+  const byline = guide ? labels.byline : 'CycleBalance Team';
   const section = sections[article.section][locale] || sections[article.section].en;
   const url = blogUrl(locale, article.slug);
   const hero = imageMeta(mediaByPath, article.heroImage);
@@ -664,7 +760,7 @@ function articlePage(article, locale, manifest, mediaByPath) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${escapeHtml(copy.title)} - ${escapeHtml(t.blogTitle)}</title>
+  <title>${escapeHtml(copy.title)} - ${guide ? "CycleBalance" : escapeHtml(t.blogTitle)}</title>
   <meta name="description" content="${escapeHtml(copy.description)}">
   <meta name="keywords" content="${escapeHtml(copy.keywords)}">
   <meta name="author" content="Huggler Holdings LLC">
@@ -681,7 +777,7 @@ function articlePage(article, locale, manifest, mediaByPath) {
   ${Object.keys(locales).filter(code => code !== locale).map(code => `<meta property="og:locale:alternate" content="${locales[code].og}">`).join('\n  ')}
   <meta property="article:published_time" content="${article.datePublished}">
   <meta property="article:modified_time" content="${article.dateModified}">
-  <meta property="article:author" content="CycleBalance Team">
+  <meta property="article:author" content="${escapeHtml(byline)}">
   <meta property="article:section" content="${escapeHtml(section)}">
   <meta property="article:tag" content="PCOS">
   <meta name="twitter:card" content="summary_large_image">
@@ -704,7 +800,7 @@ function articlePage(article, locale, manifest, mediaByPath) {
     articleSection: section,
     inLanguage: locale,
     keywords: copy.keywords,
-    author: { '@type': 'Organization', name: 'CycleBalance Team', url: SITE },
+    author: { '@type': 'Organization', name: byline, url: SITE },
     publisher: { '@type': 'Organization', name: 'CycleBalance', url: SITE, logo: { '@type': 'ImageObject', url: `${SITE}/og-image.png` } },
     mainEntityOfPage: { '@type': 'WebPage', '@id': absolute(url) },
     citation: refs
@@ -715,8 +811,8 @@ function articlePage(article, locale, manifest, mediaByPath) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: absolute(homeUrl(locale)) },
-      { '@type': 'ListItem', position: 2, name: 'Blog', item: absolute(blogUrl(locale)) },
+      { '@type': 'ListItem', position: 1, name: guide ? labels.footer[0] : 'Home', item: absolute(homeUrl(locale)) },
+      { '@type': 'ListItem', position: 2, name: guide ? labels.footer[1] : 'Blog', item: absolute(blogUrl(locale)) },
       { '@type': 'ListItem', position: 3, name: copy.title, item: absolute(url) }
     ]
   })}
@@ -724,12 +820,14 @@ function articlePage(article, locale, manifest, mediaByPath) {
   <script type="application/ld+json">
   ${jsonLd({
     '@context': 'https://schema.org',
-    '@type': 'MedicalWebPage',
+    '@type': guide ? 'WebPage' : 'MedicalWebPage',
     name: copy.title,
     url: absolute(url),
     audience: { '@type': 'PeopleAudience', audienceType: 'people with PCOS' },
-    lastReviewed: article.dateModified,
-    reviewedBy: { '@type': 'Organization', name: 'CycleBalance Team' }
+    ...(guide ? { dateModified: article.dateModified, inLanguage: locale } : {
+      lastReviewed: article.dateModified,
+      reviewedBy: { '@type': 'Organization', name: 'CycleBalance Team' }
+    })
   })}
   </script>
 </head>
@@ -746,41 +844,41 @@ function articlePage(article, locale, manifest, mediaByPath) {
   </header>
   <a href="${blogUrl(locale)}" class="back-link">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
-    ${t.back}
+    ${guide ? labels.back : t.back}
   </a>
-  <article>
+  <article${guide ? ' class="journal-guide"' : ''}>
     <header class="article-header">
       <div class="article-meta">
         <span class="article-tag">${escapeHtml(section)}</span>
-        <span class="article-date">May 7, 2026</span>
-        <span class="article-reading-time">${readingMinutes(article)} min read</span>
+        ${guide ? `<span class="article-date">${labels.updated} ${localDate(locale, article.dateModified)}</span>` : `<span class="article-date">May 7, 2026</span>
+        <span class="article-reading-time">${readingMinutes(article)} min read</span>`}
       </div>
       <h1>${escapeHtml(copy.title)}</h1>
-      <p class="article-subtitle">${escapeHtml(copy.description)}</p>
-      <p class="article-author">${t.byline}</p>
+      ${guide ? '' : `<p class="article-subtitle">${escapeHtml(copy.description)}</p>`}
+      <p class="article-author">${guide ? labels.byline : t.byline}</p>
     </header>
-    <figure class="article-hero">
+    ${guide ? '' : `<figure class="article-hero">
       <img src="${hero.path}" alt="${escapeHtml(hero.alt)}" width="${hero.width}" height="${hero.height}" fetchpriority="high">
-    </figure>
+    </figure>`}
     <div class="article-body">
       ${renderArticleBody(article, locale, manifest, mediaByPath)}
       <div class="article-cta">
-        <h3>${t.ctaTitle}</h3>
-        <p>${t.ctaText}</p>
+        <h3>${guide ? 'CycleBalance' : t.ctaTitle}</h3>
+        <p>${guide ? labels.cta : t.ctaText}</p>
         <a href="${locales[locale].appStoreUrl}" class="cta-btn" rel="noopener">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-          ${t.ctaButton}
+          ${guide ? labels.download : t.ctaButton}
         </a>
       </div>
       <section class="references" aria-labelledby="references-heading">
-        <h2 id="references-heading">${t.refs}</h2>
+        <h2 id="references-heading">${guide ? labels.refs : t.refs}</h2>
         <ol>
           ${refLinks(article, manifest)}
         </ol>
-        <p class="disclaimer"><strong>${escapeHtml(t.disclaimer.split(':')[0])}:</strong>${escapeHtml(t.disclaimer.slice(t.disclaimer.indexOf(':') + 1))}</p>
+        <p class="disclaimer">${guide ? labels.disclaimer : `<strong>${escapeHtml(t.disclaimer.split(':')[0])}:</strong>${escapeHtml(t.disclaimer.slice(t.disclaimer.indexOf(':') + 1))}`}</p>
       </section>
       <section class="related-articles">
-        <h2>${t.related}</h2>
+        <h2>${guide ? labels.related : t.related}</h2>
         <div class="related-list">
           ${related}
         </div>
@@ -789,11 +887,11 @@ function articlePage(article, locale, manifest, mediaByPath) {
   </article>
   <footer class="site-footer">
     <nav class="footer-links">
-      <a href="${homeUrl(locale)}">Home</a>
-      <a href="${blogUrl(locale)}">Blog</a>
-      <a href="${locales[locale].prefix}/privacy">Privacy</a>
-      <a href="${locales[locale].prefix}/terms">Terms</a>
-      <a href="${locales[locale].prefix}/support">Support</a>
+      <a href="${homeUrl(locale)}">${guide ? labels.footer[0] : 'Home'}</a>
+      <a href="${blogUrl(locale)}">${guide ? labels.footer[1] : 'Blog'}</a>
+      <a href="${locales[locale].prefix}/privacy">${guide ? labels.footer[2] : 'Privacy'}</a>
+      <a href="${locales[locale].prefix}/terms">${guide ? labels.footer[3] : 'Terms'}</a>
+      <a href="${locales[locale].prefix}/support">${guide ? labels.footer[4] : 'Support'}</a>
     </nav>
     <p class="footer-copy">&copy; 2026 CycleBalance. All rights reserved.</p>
   </footer>
@@ -805,7 +903,8 @@ function articlePage(article, locale, manifest, mediaByPath) {
 
 function blogIndex(locale, manifest, mediaByPath) {
   const t = ui[locale];
-  const managed = manifest.articles;
+  const labels = guideLabels[locale];
+  const managed = [...manifest.articles].sort((a, b) => b.dateModified.localeCompare(a.dateModified));
   const legacy = locale === 'en' ? manifest.legacyArticles : [];
   const all = [...managed, ...legacy];
   const listItems = all.map((article, idx) => `      { "@type": "ListItem", "position": ${idx + 1}, "url": "${absolute(blogUrl(locale, article.slug))}" }`).join(',\n');
@@ -823,10 +922,10 @@ function blogIndex(locale, manifest, mediaByPath) {
       <div>
         <div class="blog-meta">
           <span class="blog-tag">${escapeHtml(section)}</span>
-          <span class="blog-date">May 7, 2026</span>
+          <span class="blog-date">${localDate(articleLocale, article.dateModified || article.datePublished || DATE)}</span>
         </div>
         <h2><a href="${href}">${escapeHtml(copy.title)}</a></h2>
-        <p class="blog-author">By <strong>the CycleBalance Team</strong></p>
+        <p class="blog-author">${guideLabels[articleLocale].byline}</p>
         <p class="blog-excerpt">${escapeHtml(copy.description)}</p>
         <a href="${href}" class="read-more">${t.readMore}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
@@ -840,22 +939,22 @@ function blogIndex(locale, manifest, mediaByPath) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${escapeHtml(t.blogTitle)} - ${escapeHtml(t.blogSeo)} - CycleBalance</title>
-  <meta name="description" content="${escapeHtml(t.blogDeck)}">
+  <title>${escapeHtml(t.blogTitle)} - CycleBalance</title>
+  <meta name="description" content="${escapeHtml(labels.deck)}">
   <meta name="keywords" content="PCOS blog, CycleBalance, PCOS nutrition, PCOS supplements, irregular periods, insulin resistance">
   <meta name="author" content="Huggler Holdings LLC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="${absolute(blogUrl(locale))}">
   ${hreflang('')}
   <meta property="og:title" content="${escapeHtml(t.blogTitle)} - CycleBalance">
-  <meta property="og:description" content="${escapeHtml(t.blogDeck)}">
+  <meta property="og:description" content="${escapeHtml(labels.deck)}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="${absolute(blogUrl(locale))}">
   <meta property="og:image" content="${SITE}/og-image.png">
   <meta property="og:locale" content="${locales[locale].og}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(t.blogTitle)} - CycleBalance">
-  <meta name="twitter:description" content="${escapeHtml(t.blogDeck)}">
+  <meta name="twitter:description" content="${escapeHtml(labels.deck)}">
   <meta name="twitter:image" content="${SITE}/og-image.png">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="stylesheet" href="/assets/css/blog.css">
@@ -885,18 +984,18 @@ ${listItems}
   </header>
   <div class="page-heading">
     <h1>${escapeHtml(t.blogTitle)}</h1>
-    <p>${escapeHtml(t.blogDeck)}</p>
+    <p>${escapeHtml(labels.deck)}</p>
   </div>
   <div class="blog-list">
 ${cards}
   </div>
   <footer class="site-footer">
     <nav class="footer-links">
-      <a href="${homeUrl(locale)}">Home</a>
-      <a href="${blogUrl(locale)}">Blog</a>
-      <a href="${locales[locale].prefix}/privacy">Privacy</a>
-      <a href="${locales[locale].prefix}/terms">Terms</a>
-      <a href="${locales[locale].prefix}/support">Support</a>
+      <a href="${homeUrl(locale)}">${labels.footer[0]}</a>
+      <a href="${blogUrl(locale)}">${labels.footer[1]}</a>
+      <a href="${locales[locale].prefix}/privacy">${labels.footer[2]}</a>
+      <a href="${locales[locale].prefix}/terms">${labels.footer[3]}</a>
+      <a href="${locales[locale].prefix}/support">${labels.footer[4]}</a>
     </nav>
     <p class="footer-copy">&copy; 2026 CycleBalance. All rights reserved.</p>
   </footer>
@@ -907,6 +1006,20 @@ ${cards}
 }
 
 function sitemap(manifest) {
+  const launch = '2026-12-12';
+  const changedOn = new Map();
+  const indexDate = manifest.articles.map(a => a.dateModified || a.datePublished || DATE).sort().at(-1);
+  for (const locale of Object.keys(locales)) {
+    const prefix = locales[locale].prefix;
+    changedOn.set(blogUrl(locale), indexDate);
+    for (const page of ['', 'privacy', 'support']) changedOn.set(prefix + '/' + page, launch);
+    for (const page of ['terms', 'contact']) changedOn.set(prefix + '/' + page, '2026-12-12');
+  }
+  for (const article of [...manifest.articles, ...manifest.legacyArticles]) {
+    for (const locale of Object.keys(locales)) {
+      changedOn.set(blogUrl(locale, article.slug), article.dateModified || article.datePublished || DATE);
+    }
+  }
   const urls = [];
   function add(url, priority = '0.7', alternates = []) {
     urls.push({ url, priority, alternates });
@@ -915,22 +1028,22 @@ function sitemap(manifest) {
   for (const page of staticPages) {
     const urlSet = Object.keys(locales).map(locale => `${locales[locale].prefix}/${page}`.replace(/\/$/, '/') || '/');
     add(urlSet[0], page ? '0.6' : '1.0', urlSet);
-    urlSet.slice(1).forEach(url => add(url, page ? '0.55' : '0.95'));
+    urlSet.slice(1).forEach(url => add(url, page ? '0.55' : '0.95', urlSet));
   }
   const blogSet = Object.keys(locales).map(locale => blogUrl(locale));
   add(blogSet[0], '0.85', blogSet);
-  blogSet.slice(1).forEach(url => add(url, '0.8'));
+  blogSet.slice(1).forEach(url => add(url, '0.8', blogSet));
   for (const article of manifest.articles) {
     const set = Object.keys(locales).map(locale => blogUrl(locale, article.slug));
     add(set[0], '0.75', set);
-    set.slice(1).forEach(url => add(url, '0.7'));
+    set.slice(1).forEach(url => add(url, '0.7', set));
   }
   for (const article of manifest.legacyArticles) {
     add(blogUrl('en', article.slug), '0.45');
   }
   const body = urls.map(entry => `  <url>
     <loc>${absolute(entry.url)}</loc>
-    <lastmod>${DATE}</lastmod>
+    <lastmod>${changedOn.get(entry.url) || DATE}</lastmod>
     <changefreq>${entry.url.includes('/blog/') ? 'monthly' : 'weekly'}</changefreq>
     <priority>${entry.priority}</priority>${entry.alternates?.length ? `\n${entry.alternates.map((alt, idx) => `    <xhtml:link rel="alternate" hreflang="${Object.keys(locales)[idx]}" href="${absolute(alt)}"/>`).join('\n')}
     <xhtml:link rel="alternate" hreflang="x-default" href="${absolute(entry.alternates[0])}"/>` : ''}
@@ -958,12 +1071,18 @@ function llmsTxt(manifest) {
 - Privacy posture: health data is stored on-device; no advertising trackers or cloud health-data sync
 - Supported website languages: English, German, French, Italian, Japanese, Korean, Dutch
 
+## Primary pages
+- Homepage: https://cyclebalance.app/
+- PCOS support and FAQ: https://cyclebalance.app/support
+- Privacy policy: https://cyclebalance.app/privacy
+- Terms of use: https://cyclebalance.app/terms
+
 ## Localized blog indexes
 - English: ${absolute(blogUrl('en'))}
 ${localeLines}
 
-## Evidence-backed multilingual articles
-The following articles are published in all seven supported languages with reciprocal hreflang annotations, BlogPosting schema, MedicalWebPage schema, references, and medical disclaimers.
+## Multilingual articles
+These articles are available in seven languages. They provide general education. Follow the source links for clinical guidance.
 
 ${multilingual}
 
@@ -1077,10 +1196,15 @@ async function main() {
   const shouldReset = process.argv.includes('--reset-manifest') || !existsSync(MANIFEST_PATH);
   if (shouldReset) await writeJson(MANIFEST_PATH, defaultManifest);
   const manifest = await readJson(MANIFEST_PATH);
-  const media = await normalizeMediaManifest();
+  const guidesOnly = process.argv.includes('--guides-only');
+  const media = guidesOnly ? (await readJson(MEDIA_MANIFEST_PATH)).media : await normalizeMediaManifest();
   const mediaByPath = new Map(media.map(item => [item.path, item]));
 
-  for (const article of manifest.articles) {
+  const selected = guidesOnly ? manifest.articles.filter(article => article.localized.en.guide) : manifest.articles;
+  for (const article of selected) {
+    if (article.localized.en.guide && !Object.keys(locales).every(code => article.localized[code]?.guide)) {
+      throw new Error(`Missing guide translation for ${article.slug}`);
+    }
     for (const locale of Object.keys(locales)) {
       const file = fileForUrl(blogUrl(locale, article.slug));
       await writeText(file, articlePage(article, locale, manifest, mediaByPath));
@@ -1094,8 +1218,8 @@ async function main() {
 
   await writeText(path.join(DOCS, 'sitemap.xml'), sitemap(manifest));
   await writeText(path.join(DOCS, 'llms.txt'), llmsTxt(manifest));
-  await writeRoadmap(manifest);
-  console.log(`Rendered ${manifest.articles.length} articles across ${Object.keys(locales).length} locales.`);
+  if (!guidesOnly) await writeRoadmap(manifest);
+  console.log(`Rendered ${selected.length} articles across ${Object.keys(locales).length} locales.`);
 }
 
 main().catch(error => {

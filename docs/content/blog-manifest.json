@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-07",
+  "generatedAt": "2026-12-13",
   "supportedLocales": [
     "en",
     "de",
@@ -79,6 +79,36 @@
       "title": "Sleep disturbances and PCOS are addressed as part of lifelong health in the international guideline",
       "source": "2023 International PCOS Guideline",
       "url": "https://www.monash.edu/medicine/mchri/pcos/guideline"
+    },
+    "whoSigns": {
+      "title": "Polycystic ovary syndrome",
+      "source": "WHO",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome"
+    },
+    "nhsMissed": {
+      "title": "Missed or late periods",
+      "source": "NHS",
+      "url": "https://www.nhs.uk/symptoms/missed-or-late-periods/"
+    },
+    "nhsBleeding": {
+      "title": "Vaginal bleeding between periods or after sex",
+      "source": "NHS",
+      "url": "https://www.nhs.uk/symptoms/vaginal-bleeding-between-periods-or-after-sex/"
+    },
+    "nhsTest": {
+      "title": "Doing a pregnancy test",
+      "source": "NHS",
+      "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/"
+    },
+    "nhsIrregular": {
+      "title": "Irregular periods",
+      "source": "NHS",
+      "url": "https://www.nhs.uk/symptoms/irregular-periods/"
+    },
+    "prepareVisit": {
+      "title": "Talking With Your Doctor",
+      "source": "MedlinePlus",
+      "url": "https://medlineplus.gov/talkingwithyourdoctor.html"
     }
   },
   "articles": [
@@ -1319,17 +1349,18 @@
       "slug": "missed-periods-with-pcos",
       "section": "tracking",
       "datePublished": "2026-05-07",
-      "dateModified": "2026-05-07",
+      "dateModified": "2026-12-13",
       "heroImage": "/assets/images/blog/cycle-tracking-symptoms/cycle-length-and-missed-periods-pcos.webp",
       "inlineImages": [
         "/assets/images/blog/cycle-tracking-symptoms/irregular-periods-are-not-just-random-pcos.webp",
         "/assets/images/blog/cycle-tracking-symptoms/patterns-become-clearer-together-pcos-tracking.webp"
       ],
       "referenceIds": [
-        "pcos2023",
-        "jcem2023",
-        "acog",
-        "nichd"
+        "whoSigns",
+        "nhsMissed",
+        "nhsBleeding",
+        "nhsTest",
+        "nhsIrregular"
       ],
       "relatedSlugs": [
         "how-to-track-pcos-symptoms",
@@ -1348,53 +1379,291 @@
       ],
       "localized": {
         "en": {
-          "title": "Missed Periods with PCOS: What Irregular Cycles Can Tell You",
-          "topic": "missed periods, cycle length, and ovulation clues",
-          "action": "logging cycle start dates and symptoms consistently",
-          "description": "Evidence-backed CycleBalance guide to missed periods, cycle length, and ovulation clues for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.",
-          "keywords": "missed periods, cycle length, and ovulation clues, PCOS, polycystic ovary syndrome, CycleBalance, irregular cycles, symptom tracking"
+          "title": "Missed a period with PCOS? What to write down",
+          "description": "Record the last period start you remember and any spotting separately. See a short example, when to take a pregnancy test and when to get help.",
+          "keywords": "PCOS, PMOS, missed period, spotting, irregular cycles, CycleBalance",
+          "guide": {
+            "answer": "PCOS can make periods unpredictable. A late period can also have other causes, including pregnancy. Write down the first day of the last period you’re sure about. Keep uncertain spotting on its own line. [1][2]",
+            "urgent": "If you recently missed a period and have unusual vaginal bleeding with abdominal or pelvic pain, seek urgent medical care now. [3]",
+            "sections": [
+              {
+                "title": "When should I take a pregnancy test?",
+                "body": "If pregnancy is possible, most tests can be used from the first day of a missed period. Unsure when it was due? Test at least 21 days after you last had unprotected sex. Follow the instructions on the test. [4]"
+              },
+              {
+                "title": "Which date should I use?",
+                "body": "Keep May 3 as the last confirmed start in this example. The blank on June 10 cannot tell you when the spotting stopped. If you have two confirmed starts, count the days from the first start to the next. A missed entry can make the gap look longer. [5]"
+              },
+              {
+                "title": "When should I call a clinician?",
+                "body": "Have unusual bleeding checked. Discuss changes to your usual pattern or three missed periods in a row with a clinician. You can ask for help before you have a complete record. [2][3][5] You may also see PCOS called polyendocrine metabolic ovarian syndrome (PMOS). [2]"
+              }
+            ],
+            "example": {
+              "title": "A sample record with a gap",
+              "rows": [
+                {
+                  "when": "May 3",
+                  "entry": "First day of my last clear period."
+                },
+                {
+                  "when": "June 9",
+                  "entry": "Light spotting in the evening. Unsure whether my period started."
+                },
+                {
+                  "when": "June 10",
+                  "entry": "No entry. I can’t remember what happened."
+                }
+              ]
+            },
+            "question": "I’m sure of one date and unsure about the spotting. How should I record the next bleed?"
+          }
         },
         "de": {
-          "title": "Ausbleibende Perioden bei PCOS: was unregelmassige Zyklen zeigen konnen",
-          "topic": "ausbleibende Perioden, Zykluslange und Ovulationshinweise",
-          "action": "Zyklusstartdaten und Symptome konsequent zu erfassen",
-          "description": "Evidenzbasierter CycleBalance-Leitfaden zu ausbleibende Perioden, Zykluslange und Ovulationshinweise bei PCOS, mit praktischen Tracking-Ideen, vorsichtiger Einordnung und Quellen aus Leitlinien und Forschung.",
-          "keywords": "ausbleibende Perioden, Zykluslange und Ovulationshinweise, PCOS, CycleBalance, cycle tracking, symptom tracking"
+          "title": "Periode bleibt bei PCOS aus? Das kannst du festhalten",
+          "description": "Notiere den letzten sicheren Periodenbeginn und Schmierblutungen getrennt. Erfahre, wann ein Schwangerschaftstest sinnvoll ist und wann du Hilfe brauchst.",
+          "keywords": "PCOS, PMOS, ausbleibende Periode, Schmierblutung, CycleBalance",
+          "guide": {
+            "answer": "Bei PCOS kann die Periode unregelmäßig sein. Sie kann auch aus anderen Gründen ausbleiben, etwa wegen einer Schwangerschaft. Notiere den ersten Tag der letzten Blutung, die du sicher als Periode erkennst. Halte unklare Schmierblutungen separat fest. [1][2]",
+            "urgent": "Ist deine Periode kürzlich ausgeblieben und hast du jetzt eine ungewöhnliche vaginale Blutung sowie Bauch- oder Beckenschmerzen? Hol dir sofort ärztliche Hilfe. [3]",
+            "sections": [
+              {
+                "title": "Wann kann ich einen Schwangerschaftstest machen?",
+                "body": "Wenn eine Schwangerschaft möglich ist, kannst du die meisten Tests ab dem ersten Tag der ausbleibenden Periode verwenden. Ist der Termin unklar, teste frühestens 21 Tage nach dem letzten ungeschützten Geschlechtsverkehr. Beachte die Gebrauchsanweisung. [4]"
+              },
+              {
+                "title": "Welches Datum zählt?",
+                "body": "Im Beispiel bleibt der 3. Mai der letzte sichere Beginn. Der fehlende Eintrag am 10. Juni verrät nichts über das Ende der Schmierblutung. Wenn du zwei sichere Anfangsdaten hast, zähle die Tage vom einen Beginn bis zum nächsten. Fehlt ein Eintrag, kann der Abstand länger erscheinen. [5]"
+              },
+              {
+                "title": "Wann brauche ich ärztlichen Rat?",
+                "body": "Lass ungewöhnliche Blutungen abklären. Sprich auch bei Veränderungen deines gewohnten Zyklus oder drei ausgebliebenen Perioden in Folge mit deiner Ärztin oder deinem Arzt. Du brauchst dafür kein vollständiges Tagebuch. [2][3][5] Für PCOS wird auch der Name Polyendocrine Metabolic Ovarian Syndrome (PMOS) verwendet. [2]"
+              }
+            ],
+            "example": {
+              "title": "Beispiel mit einer Lücke",
+              "rows": [
+                {
+                  "when": "3. Mai",
+                  "entry": "Erster Tag meiner letzten eindeutigen Periode."
+                },
+                {
+                  "when": "9. Juni",
+                  "entry": "Abends leichte Schmierblutung. Unklar, ob die Periode beginnt."
+                },
+                {
+                  "when": "10. Juni",
+                  "entry": "Kein Eintrag. Ich weiß es nicht mehr."
+                }
+              ]
+            },
+            "question": "Bei einem Datum bin ich sicher, bei der Schmierblutung nicht. Wie soll ich die nächste Blutung festhalten?"
+          }
         },
         "fr": {
-          "title": "Regles absentes avec le SOPK : ce que les cycles irreguliers peuvent indiquer",
-          "topic": "les regles absentes, la longueur du cycle et les indices d ovulation",
-          "action": "noter regulierement les debuts de cycle et symptomes",
-          "description": "Guide CycleBalance fonde sur les donnees probantes sur les regles absentes, la longueur du cycle et les indices d ovulation dans le SOPK, avec idees de suivi, prudence medicale et references cliniques.",
-          "keywords": "les regles absentes, la longueur du cycle et les indices d ovulation, PCOS, CycleBalance, cycle tracking, symptom tracking"
+          "title": "Retard de règles et SOPK, que noter ?",
+          "description": "Notez séparément vos dernières règles et les petits saignements. Un exemple pour savoir quand faire un test de grossesse et quand consulter.",
+          "keywords": "SOPK, PCOS, PMOS, retard de règles, saignements légers, CycleBalance",
+          "guide": {
+            "answer": "Le SOPK peut rendre les règles imprévisibles. Un retard peut aussi avoir d’autres causes, dont une grossesse. Notez le premier jour de vos dernières règles certaines. Gardez une ligne à part pour les petits saignements difficiles à interpréter. [1][2]",
+            "urgent": "Si vous avez récemment eu un retard de règles et que vous présentez des saignements vaginaux inhabituels accompagnés de douleurs abdominales ou pelviennes, consultez en urgence. [3]",
+            "sections": [
+              {
+                "title": "Quand faire un test de grossesse ?",
+                "body": "Si une grossesse est possible, la plupart des tests s’utilisent dès le premier jour de retard. Si la date prévue est inconnue, attendez au moins 21 jours après le dernier rapport sexuel non protégé pour faire le test. Suivez sa notice. [4]"
+              },
+              {
+                "title": "Quelle date retenir ?",
+                "body": "Dans cet exemple, le 3 mai reste le dernier début confirmé. L’absence de note le 10 juin ne dit rien sur la fin du saignement. Si vous connaissez deux dates de début consécutives, comptez les jours qui les séparent. Un oubli peut allonger l’intervalle apparent. [5]"
+              },
+              {
+                "title": "Quand prendre rendez-vous ?",
+                "body": "Faites examiner tout saignement inhabituel. Consultez si votre rythme habituel change ou si vous manquez trois fois vos règles de suite. Vous pouvez demander de l’aide même avec un journal incomplet. [2][3][5] Le SOPK est aussi désigné par le sigle anglais PMOS. [2]"
+              }
+            ],
+            "example": {
+              "title": "Un exemple avec un jour sans note",
+              "rows": [
+                {
+                  "when": "3 mai",
+                  "entry": "Premier jour de mes dernières règles certaines."
+                },
+                {
+                  "when": "9 juin",
+                  "entry": "Léger saignement le soir. Je ne sais pas si mes règles commencent."
+                },
+                {
+                  "when": "10 juin",
+                  "entry": "Aucune note. Je ne me souviens plus."
+                }
+              ]
+            },
+            "question": "Je connais une date avec certitude, mais j’ai un doute sur ces pertes. Comment noter le prochain saignement ?"
+          }
         },
         "it": {
-          "title": "Mestruazioni saltate nella PCOS: cosa possono indicare i cicli irregolari",
-          "topic": "mestruazioni saltate, durata del ciclo e segnali di ovulazione",
-          "action": "registrare con costanza inizio ciclo e sintomi",
-          "description": "Guida CycleBalance basata sulle evidenze su mestruazioni saltate, durata del ciclo e segnali di ovulazione nella PCOS, con idee pratiche di monitoraggio, disclaimer medico e riferimenti clinici.",
-          "keywords": "mestruazioni saltate, durata del ciclo e segnali di ovulazione, PCOS, CycleBalance, cycle tracking, symptom tracking"
+          "title": "Ciclo in ritardo con la PCOS, cosa annotare?",
+          "description": "Tieni separate le date delle mestruazioni e le piccole perdite. Un esempio pratico per capire quando fare un test di gravidanza e quando chiedere aiuto.",
+          "keywords": "PCOS, PMOS, ciclo in ritardo, perdite, CycleBalance",
+          "guide": {
+            "answer": "Con la PCOS le mestruazioni possono essere irregolari. Un ritardo può avere anche altre cause, tra cui una gravidanza. Annota il primo giorno dell’ultima mestruazione di cui sei sicura. Dedica una riga a parte alle perdite su cui hai dubbi. [1][2]",
+            "urgent": "Se di recente hai saltato una mestruazione e ora hai perdite di sangue vaginali insolite con dolore addominale o pelvico, chiedi subito assistenza medica urgente. [3]",
+            "sections": [
+              {
+                "title": "Quando fare un test di gravidanza?",
+                "body": "Se potresti essere incinta, la maggior parte dei test si può usare dal primo giorno di ritardo. Se non sai quando aspettarti le mestruazioni, esegui il test almeno 21 giorni dopo l’ultimo rapporto non protetto. Segui le istruzioni del test. [4]"
+              },
+              {
+                "title": "Quale data usare?",
+                "body": "Nell’esempio, il 3 maggio rimane l’ultimo inizio confermato. La nota mancante del 10 giugno non dice quando sono finite le perdite. Se conosci due date di inizio consecutive, conta i giorni tra l’una e l’altra. Una registrazione mancante può far sembrare più lungo l’intervallo. [5]"
+              },
+              {
+                "title": "Quando rivolgersi al medico?",
+                "body": "Fai controllare le perdite insolite. Parla con il medico se il ritmo abituale cambia o se le mestruazioni saltano per tre volte di seguito. Puoi chiedere aiuto anche se il diario è incompleto. [2][3][5] Per la PCOS si usa anche la sigla inglese PMOS. [2]"
+              }
+            ],
+            "example": {
+              "title": "Un esempio con un giorno senza dati",
+              "rows": [
+                {
+                  "when": "3 maggio",
+                  "entry": "Primo giorno dell’ultima mestruazione di cui sono sicura."
+                },
+                {
+                  "when": "9 giugno",
+                  "entry": "Piccole perdite la sera. Non so se sia l’inizio delle mestruazioni."
+                },
+                {
+                  "when": "10 giugno",
+                  "entry": "Nessuna nota. Non ricordo."
+                }
+              ]
+            },
+            "question": "Sono sicura di una data, ma ho dubbi sulle perdite. Come dovrei annotare il prossimo sanguinamento?"
+          }
         },
         "ja": {
-          "title": "PCOSで月経が来ないとき：不規則な周期から分かること",
-          "topic": "月経の欠如、周期の長さ、排卵の手がかり",
-          "action": "周期開始日と症状を継続して記録すること",
-          "description": "PCOSにおける月経の欠如、周期の長さ、排卵の手がかりについて、CycleBalanceがエビデンス、記録の工夫、医療上の注意点とともに解説します。",
-          "keywords": "月経の欠如、周期の長さ、排卵の手がかり, PCOS, CycleBalance, cycle tracking, symptom tracking"
+          "title": "PCOSで生理が来ないときに記録すること",
+          "description": "前回の生理と少量の出血を分けて記録する例を紹介します。妊娠検査薬を使う時期や受診の目安も確認できます。",
+          "keywords": "PCOS, PMOS, 生理の遅れ, 少量の出血, CycleBalance",
+          "guide": {
+            "answer": "多嚢胞性卵巣症候群（PCOS）では生理が不規則になることがあります。生理が遅れる理由には妊娠などもあります。前回の生理が始まったと確かにわかる日を書き、生理かどうか迷った出血は別の行に残しましょう。[1][2]",
+            "urgent": "最近、生理が来ないまま、いつもと違う性器出血と腹部や骨盤の痛みがある場合は、すぐに救急医療機関を受診してください。[3]",
+            "sections": [
+              {
+                "title": "妊娠検査薬はいつ使えばいい？",
+                "body": "妊娠の可能性がある場合は、お使いの検査薬の説明書で検査できる時期を確認してください。生理予定日から使える製品もあります。予定日がわからない場合は、最後に避妊せずに性交した日から少なくとも21日後が目安です。[4]"
+              },
+              {
+                "title": "どの日を開始日にする？",
+                "body": "この例で確認できる最後の開始日は5月3日です。6月10日の記録がないため、出血がいつ止まったかはわかりません。連続する2回の開始日がわかれば、その間の日数を数えます。記録が抜けると間隔が実際より長く見えることがあります。[5]"
+              },
+              {
+                "title": "どんなときに相談すればいい？",
+                "body": "いつもと違う出血は医師に相談してください。普段の周期が変わったり、生理が3回続けて来なかったりしたときも受診しましょう。記録をすべて埋めてから相談する必要はありません。[2][3][5] PCOSは英語でPMOSとも呼ばれます。 [2]"
+              }
+            ],
+            "example": {
+              "title": "記録が抜けた日のある例",
+              "rows": [
+                {
+                  "when": "5月3日",
+                  "entry": "生理の始まりだと確かにわかる最後の日。"
+                },
+                {
+                  "when": "6月9日",
+                  "entry": "夜に少量の出血。生理が始まったかはわからない。"
+                },
+                {
+                  "when": "6月10日",
+                  "entry": "記録なし。覚えていない。"
+                }
+              ]
+            },
+            "question": "生理の開始日がはっきりしているのは1回分です。少量の出血で迷ったときは、次からどう記録すればいいですか？"
+          }
         },
         "ko": {
-          "title": "PCOS에서 생리를 건너뛸 때: 불규칙한 주기가 말하는 것",
-          "topic": "생리 없음, 주기 길이, 배란 단서",
-          "action": "주기 시작일과 증상을 꾸준히 기록하는 것",
-          "description": "PCOS와 생리 없음, 주기 길이, 배란 단서에 대한 CycleBalance 근거 기반 가이드입니다. 실용적인 기록 방법, 신중한 의학적 고지, 임상 참고문헌을 포함합니다.",
-          "keywords": "생리 없음, 주기 길이, 배란 단서, PCOS, CycleBalance, cycle tracking, symptom tracking"
+          "title": "다낭성 난소 증후군으로 생리가 늦어질 때 무엇을 기록할까요?",
+          "description": "마지막 생리 시작일과 소량의 출혈을 구분해 적는 방법을 예시로 살펴보세요. 임신 테스트 시점과 진료가 필요한 경우도 확인할 수 있어요.",
+          "keywords": "PCOS, PMOS, 생리 지연, 소량 출혈, CycleBalance",
+          "guide": {
+            "answer": "다낭성 난소 증후군(PCOS)이 있으면 생리가 불규칙할 수 있어요. 임신 등 다른 이유로도 생리가 늦어질 수 있어요. 생리였다고 확신하는 마지막 시작일을 적고, 생리인지 애매한 소량의 출혈은 따로 기록하세요. [1][2]",
+            "urgent": "최근 생리를 건너뛴 뒤 평소와 다른 질 출혈과 함께 배나 골반에 통증이 있다면 즉시 응급 진료를 받으세요. [3]",
+            "sections": [
+              {
+                "title": "임신 테스트는 언제 하면 될까요?",
+                "body": "임신 가능성이 있다면 대부분의 임신 테스트기는 생리 예정일이 지나기 시작한 날부터 사용할 수 있어요. 예정일을 모른다면 마지막으로 피임 없이 성관계를 한 날로부터 최소 21일이 지난 뒤 검사하세요. 제품 설명서를 따르세요. [4]"
+              },
+              {
+                "title": "어떤 날짜를 기준으로 삼을까요?",
+                "body": "이 예시에서 확인된 마지막 생리 시작일은 5월 3일이에요. 6월 10일의 빈칸만으로는 출혈이 언제 멈췄는지 알 수 없어요. 연이어 두 번의 생리 시작일을 안다면 두 날짜 사이의 일수를 세어 보세요. 기록이 빠지면 간격이 실제보다 길어 보일 수 있어요. [5]"
+              },
+              {
+                "title": "언제 진료를 받아야 할까요?",
+                "body": "평소와 다른 출혈은 진료를 받으세요. 평소 주기가 바뀌거나 생리를 세 번 연속 건너뛴 경우에도 의료진과 상담하세요. 기록을 다 채울 때까지 기다릴 필요는 없어요. [2][3][5] PCOS를 영어로 PMOS라고도 해요. [2]"
+              }
+            ],
+            "example": {
+              "title": "기록이 비어 있는 날이 있는 예시",
+              "rows": [
+                {
+                  "when": "5월 3일",
+                  "entry": "생리가 시작된 것이 확실한 마지막 날짜."
+                },
+                {
+                  "when": "6월 9일",
+                  "entry": "저녁에 소량의 출혈. 생리가 시작된 건지 모르겠음."
+                },
+                {
+                  "when": "6월 10일",
+                  "entry": "기록 없음. 기억이 나지 않음."
+                }
+              ]
+            },
+            "question": "시작일이 확실한 건 한 번이고 소량의 출혈은 생리인지 모르겠어요. 다음에 출혈이 있으면 어떻게 기록할까요?"
+          }
         },
         "nl": {
-          "title": "Uitblijvende menstruatie bij PCOS: wat onregelmatige cycli kunnen vertellen",
-          "topic": "uitblijvende menstruatie, cycluslengte en ovulatiesignalen",
-          "action": "cyclusstart en symptomen consequent registreren",
-          "description": "Onderbouwde CycleBalance-gids over uitblijvende menstruatie, cycluslengte en ovulatiesignalen bij PCOS, met praktische registratietips, zorgvuldige medische disclaimer en klinische bronnen.",
-          "keywords": "uitblijvende menstruatie, cycluslengte en ovulatiesignalen, PCOS, CycleBalance, cycle tracking, symptom tracking"
+          "title": "Geen menstruatie bij PCOS? Dit kun je opschrijven",
+          "description": "Noteer je laatste menstruatie en licht bloedverlies apart. Bekijk een voorbeeld en lees wanneer je een zwangerschapstest kunt doen of hulp moet zoeken.",
+          "keywords": "PCOS, PMOS, uitblijvende menstruatie, licht bloedverlies, CycleBalance",
+          "guide": {
+            "answer": "Bij PCOS kan je menstruatie onregelmatig zijn. Er kunnen ook andere redenen zijn waarom je niet ongesteld wordt, zoals een zwangerschap. Noteer de eerste dag van de laatste menstruatie waar je zeker van bent. Schrijf bloedverlies waarover je twijfelt apart op. [1][2]",
+            "urgent": "Ben je onlangs niet ongesteld geworden en heb je nu ongewoon vaginaal bloedverlies én pijn in je buik of bekken? Zoek direct medische hulp. [3]",
+            "sections": [
+              {
+                "title": "Wanneer kan ik een zwangerschapstest doen?",
+                "body": "Als je zwanger kunt zijn, kun je de meeste tests gebruiken vanaf de eerste dag dat je overtijd bent. Weet je niet wanneer je ongesteld zou worden? Test dan minimaal 21 dagen na de laatste keer dat je onbeschermde seks had. Volg de bijsluiter. [4]"
+              },
+              {
+                "title": "Welke datum gebruik ik?",
+                "body": "In dit voorbeeld is 3 mei de laatste zekere begindatum. De lege plek op 10 juni vertelt je niet wanneer het bloedverlies stopte. Ken je twee opeenvolgende begindata, tel dan de dagen ertussen. Door een vergeten notitie kan die periode langer lijken. [5]"
+              },
+              {
+                "title": "Wanneer bel ik de huisarts?",
+                "body": "Laat ongewoon bloedverlies beoordelen. Neem ook contact op als je gebruikelijke patroon verandert of als je drie keer achter elkaar niet ongesteld wordt. Je hoeft geen volledig dagboek te hebben om hulp te vragen. [2][3][5] Je kunt voor PCOS ook de Engelse afkorting PMOS tegenkomen. [2]"
+              }
+            ],
+            "example": {
+              "title": "Een voorbeeld met een ontbrekende dag",
+              "rows": [
+                {
+                  "when": "3 mei",
+                  "entry": "Eerste dag van de laatste menstruatie waar ik zeker van ben."
+                },
+                {
+                  "when": "9 juni",
+                  "entry": "’s Avonds licht bloedverlies. Ik weet niet of mijn menstruatie begint."
+                },
+                {
+                  "when": "10 juni",
+                  "entry": "Niets opgeschreven. Ik weet het niet meer."
+                }
+              ]
+            },
+            "question": "Van één datum ben ik zeker. Over het lichte bloedverlies twijfel ik. Hoe kan ik het de volgende keer het beste opschrijven?"
+          }
         }
       }
     },
@@ -1402,16 +1671,15 @@
       "slug": "how-to-track-pcos-symptoms",
       "section": "tracking",
       "datePublished": "2026-05-07",
-      "dateModified": "2026-05-07",
+      "dateModified": "2026-12-13",
       "heroImage": "/assets/images/blog/app-and-branding/track-what-works-for-your-body-cyclebalance.webp",
       "inlineImages": [
         "/assets/images/blog/cycle-tracking-symptoms/mood-and-energy-follow-a-pattern-pcos.webp",
         "/assets/images/blog/app-and-branding/log-what-you-feel-cyclebalance-app.webp"
       ],
       "referenceIds": [
-        "pcos2023",
-        "acog",
-        "nichd"
+        "prepareVisit",
+        "whoSigns"
       ],
       "relatedSlugs": [
         "missed-periods-with-pcos",
@@ -1430,53 +1698,284 @@
       ],
       "localized": {
         "en": {
-          "title": "How to Track PCOS Symptoms Without Turning Your Life Into a Spreadsheet",
-          "topic": "symptom tracking, patterns, and privacy-first records",
-          "action": "choosing a small set of symptoms to log consistently",
-          "description": "Evidence-backed CycleBalance guide to symptom tracking, patterns, and privacy-first records for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.",
-          "keywords": "symptom tracking, patterns, and privacy-first records, PCOS, polycystic ovary syndrome, CycleBalance, irregular cycles, symptom tracking"
+          "title": "How to track PCOS symptoms in one minute",
+          "description": "Try a three-day symptom diary. Record what changed, when it happened and how it affected your plans. Turn your notes into one question for a visit.",
+          "keywords": "PCOS, symptom diary, fatigue, visit preparation, CycleBalance",
+          "guide": {
+            "answer": "Choose one change you want to discuss. Note the date, what you felt and one thing it changed in your day. A sentence is enough. If you remember when it started or what eased it, add that too. [1]",
+            "sections": [
+              {
+                "title": "What belongs in my symptom diary?",
+                "body": "Start with your own question. For example, “When do I feel too tired for my usual walk?” Record the time and the activity you changed. If fatigue is the only thing you are following, there is no need to rate every other symptom."
+              },
+              {
+                "title": "How do I count a day I missed?",
+                "body": "In this example, fatigue was recorded on one of two days with entries. Tuesday is unknown. Calling it a good day would change the answer. When you look back, count the days you actually checked."
+              },
+              {
+                "title": "What should I bring to my appointment?",
+                "body": "Pick one example that shows an impact on everyday life. Read the whole note before sharing it, especially if it includes a private reminder. PCOS symptoms differ from person to person. A few entries can help start a conversation, but they cannot establish a diagnosis or a cause. [1][2]"
+              }
+            ],
+            "example": {
+              "title": "Three afternoons in a sample journal",
+              "rows": [
+                {
+                  "when": "Monday",
+                  "entry": "Felt tired at 3 pm. Moved my walk to the evening."
+                },
+                {
+                  "when": "Tuesday",
+                  "entry": "No entry. I was away from my phone."
+                },
+                {
+                  "when": "Wednesday",
+                  "entry": "Checked at 3 pm. No fatigue. Took my usual walk."
+                }
+              ]
+            },
+            "question": "On Monday I moved my walk because I felt tired. Which details would be useful for me to record next?"
+          }
         },
         "de": {
-          "title": "PCOS-Symptome tracken, ohne das Leben in eine Tabelle zu verwandeln",
-          "topic": "Symptomtracking, Muster und datenschutzfreundliche Notizen",
-          "action": "eine kleine Symptomgruppe konsequent zu erfassen",
-          "description": "Evidenzbasierter CycleBalance-Leitfaden zu Symptomtracking, Muster und datenschutzfreundliche Notizen bei PCOS, mit praktischen Tracking-Ideen, vorsichtiger Einordnung und Quellen aus Leitlinien und Forschung.",
-          "keywords": "Symptomtracking, Muster und datenschutzfreundliche Notizen, PCOS, CycleBalance, cycle tracking, symptom tracking"
+          "title": "PCOS-Symptome in einer Minute festhalten",
+          "description": "Ein Beispiel über drei Tage zeigt, wie du Zeitpunkt und Auswirkungen eines Symptoms festhältst und daraus eine Frage für den Arzttermin formulierst.",
+          "keywords": "PCOS, Symptomtagebuch, Müdigkeit, Arzttermin, CycleBalance",
+          "guide": {
+            "answer": "Wähle eine Veränderung, die du besprechen möchtest. Notiere das Datum, was du gespürt hast und wie es deinen Alltag beeinflusst hat. Ein Satz reicht. Wenn du weißt, wann es anfing oder was geholfen hat, ergänze es. [1]",
+            "sections": [
+              {
+                "title": "Was gehört ins Symptomtagebuch?",
+                "body": "Beginne mit deiner eigenen Frage. „Wann bin ich zu müde für meinen Spaziergang?“ Halte die Uhrzeit fest und was du an deinen Plänen geändert hast. Wenn dich nur die Müdigkeit beschäftigt, kannst du andere Symptome offenlassen."
+              },
+              {
+                "title": "Wie zähle ich einen Tag ohne Eintrag?",
+                "body": "An einem von zwei dokumentierten Tagen trat Müdigkeit auf. Über Dienstag wissen wir nichts. Würden wir ihn als beschwerdefrei zählen, wäre das Ergebnis anders. Zähle nur die Tage, an denen du nachgesehen hast."
+              },
+              {
+                "title": "Was nehme ich zum Termin mit?",
+                "body": "Wähle ein Beispiel aus deinem Alltag. Lies vor dem Teilen die ganze Notiz, besonders wenn sie private Erinnerungen enthält. PCOS zeigt sich bei jedem Menschen anders. Einige Einträge erleichtern das Gespräch, reichen aber für eine Diagnose oder die Klärung der Ursache nicht aus. [1][2]"
+              }
+            ],
+            "example": {
+              "title": "Drei Nachmittage als Beispiel",
+              "rows": [
+                {
+                  "when": "Montag",
+                  "entry": "Um 15 Uhr müde. Spaziergang auf den Abend verschoben."
+                },
+                {
+                  "when": "Dienstag",
+                  "entry": "Kein Eintrag. Mein Handy war nicht dabei."
+                },
+                {
+                  "when": "Mittwoch",
+                  "entry": "Um 15 Uhr keine Müdigkeit. Wie gewohnt spazieren gegangen."
+                }
+              ]
+            },
+            "question": "Am Montag habe ich meinen Spaziergang wegen Müdigkeit verschoben. Welche Einzelheiten soll ich als Nächstes festhalten?"
+          }
         },
         "fr": {
-          "title": "Suivre les symptomes du SOPK sans transformer sa vie en tableur",
-          "topic": "le suivi des symptomes, les tendances et la confidentialite",
-          "action": "choisir quelques symptomes a noter regulierement",
-          "description": "Guide CycleBalance fonde sur les donnees probantes sur le suivi des symptomes, les tendances et la confidentialite dans le SOPK, avec idees de suivi, prudence medicale et references cliniques.",
-          "keywords": "le suivi des symptomes, les tendances et la confidentialite, PCOS, CycleBalance, cycle tracking, symptom tracking"
+          "title": "Comment suivre les symptômes du SOPK en une minute ?",
+          "description": "Un journal sur trois jours pour noter un symptôme, son horaire et ses effets sur votre journée, puis préparer une question pour la consultation.",
+          "keywords": "SOPK, PCOS, journal des symptômes, fatigue, consultation, CycleBalance",
+          "guide": {
+            "answer": "Choisissez un changement dont vous aimeriez parler. Notez la date, ce que vous avez ressenti et une conséquence sur votre journée. Une phrase suffit. Si vous savez quand cela a commencé ou ce qui vous a soulagée, ajoutez-le. [1]",
+            "sections": [
+              {
+                "title": "Que mettre dans mon journal ?",
+                "body": "Partez de votre propre question. « À quel moment la fatigue m’empêche-t-elle de faire ma promenade habituelle ? » Notez l’heure et ce que vous avez changé. Si seule la fatigue vous intéresse, inutile d’évaluer chaque symptôme."
+              },
+              {
+                "title": "Comment compter un jour oublié ?",
+                "body": "La fatigue a été signalée un jour sur les deux renseignés. Pour mardi, on ne sait pas. Le compter comme un jour sans fatigue changerait la réponse. Au moment du bilan, comptez les jours réellement observés."
+              },
+              {
+                "title": "Que montrer en consultation ?",
+                "body": "Choisissez un exemple concret. Relisez toute la note avant de la partager, surtout si elle contient un rappel personnel. Les symptômes du SOPK varient selon les personnes. Ces notes facilitent la discussion sans permettre d’établir un diagnostic ou une cause. [1][2]"
+              }
+            ],
+            "example": {
+              "title": "Trois après-midi dans un journal fictif",
+              "rows": [
+                {
+                  "when": "Lundi",
+                  "entry": "Fatigue à 15 h. Promenade reportée au soir."
+                },
+                {
+                  "when": "Mardi",
+                  "entry": "Aucune note. Je n’avais pas mon téléphone."
+                },
+                {
+                  "when": "Mercredi",
+                  "entry": "À 15 h, aucune fatigue. Promenade habituelle."
+                }
+              ]
+            },
+            "question": "Lundi, j’ai repoussé ma promenade à cause de la fatigue. Quels détails me conseillez-vous de noter ?"
+          }
         },
         "it": {
-          "title": "Come monitorare i sintomi PCOS senza trasformare la vita in un foglio di calcolo",
-          "topic": "monitoraggio sintomi, pattern e privacy",
-          "action": "scegliere pochi sintomi da registrare con costanza",
-          "description": "Guida CycleBalance basata sulle evidenze su monitoraggio sintomi, pattern e privacy nella PCOS, con idee pratiche di monitoraggio, disclaimer medico e riferimenti clinici.",
-          "keywords": "monitoraggio sintomi, pattern e privacy, PCOS, CycleBalance, cycle tracking, symptom tracking"
+          "title": "Come annotare i sintomi della PCOS in un minuto",
+          "description": "Prova un diario di tre giorni per descrivere un sintomo, l’orario e l’impatto sui tuoi programmi. Porta una domanda concreta alla visita.",
+          "keywords": "PCOS, diario dei sintomi, stanchezza, visita, CycleBalance",
+          "guide": {
+            "answer": "Scegli un cambiamento di cui vorresti parlare. Scrivi la data, cosa hai sentito e una conseguenza sulla giornata. Basta una frase. Se ricordi quando è iniziato o cosa ti ha dato sollievo, aggiungilo. [1]",
+            "sections": [
+              {
+                "title": "Cosa scrivere nel diario dei sintomi?",
+                "body": "Parti da una domanda che ti interessa. «Quando mi sento troppo stanca per la solita passeggiata?» Segna l’ora e cosa hai cambiato nei tuoi programmi. Se ti interessa solo la stanchezza, puoi lasciare da parte gli altri sintomi."
+              },
+              {
+                "title": "Come conto un giorno senza dati?",
+                "body": "La stanchezza compare in uno dei due giorni annotati. Di martedì non sappiamo nulla. Contarlo come un giorno senza stanchezza cambierebbe il risultato. Considera solo i giorni che hai effettivamente osservato."
+              },
+              {
+                "title": "Cosa portare alla visita?",
+                "body": "Scegli un esempio concreto. Rileggi tutta la nota prima di condividerla, soprattutto se contiene un promemoria privato. I sintomi della PCOS variano da persona a persona. Poche note aiutano a parlarne, ma non bastano per formulare una diagnosi o accertare una causa. [1][2]"
+              }
+            ],
+            "example": {
+              "title": "Tre pomeriggi di esempio",
+              "rows": [
+                {
+                  "when": "Lunedì",
+                  "entry": "Stanchezza alle 15. Passeggiata rimandata alla sera."
+                },
+                {
+                  "when": "Martedì",
+                  "entry": "Nessuna nota. Non avevo il telefono con me."
+                },
+                {
+                  "when": "Mercoledì",
+                  "entry": "Alle 15 nessuna stanchezza. Solita passeggiata."
+                }
+              ]
+            },
+            "question": "Lunedì ho rimandato la passeggiata perché ero stanca. Quali dettagli sarebbe utile annotare?"
+          }
         },
         "ja": {
-          "title": "生活を表計算にしないPCOS症状記録の方法",
-          "topic": "症状記録、パターン、プライバシー重視の記録",
-          "action": "記録する症状を少数に絞って続けること",
-          "description": "PCOSにおける症状記録、パターン、プライバシー重視の記録について、CycleBalanceがエビデンス、記録の工夫、医療上の注意点とともに解説します。",
-          "keywords": "症状記録、パターン、プライバシー重視の記録, PCOS, CycleBalance, cycle tracking, symptom tracking"
+          "title": "PCOSの症状を1分で記録する方法",
+          "description": "症状が出た時間と予定への影響を残す3日分の記録例です。記録しなかった日の扱い方と、診察で質問する例も紹介します。",
+          "keywords": "PCOS, 症状の記録, 疲れ, 診察, CycleBalance",
+          "guide": {
+            "answer": "相談したい変化を一つ選びます。日付、感じたこと、その日の生活への影響を一つ書いてみましょう。短い一文でも十分です。いつ始まったか、何をしたら楽になったかも覚えていれば書き添えます。[1]",
+            "sections": [
+              {
+                "title": "症状の日記に何を書けばいい？",
+                "body": "「いつもの散歩が難しいほど疲れるのは何時ごろ？」など、自分が知りたいことから始めます。時刻と変更した予定を記録します。疲れだけが気になるなら、ほかの症状まで毎回評価する必要はありません。"
+              },
+              {
+                "title": "記録を忘れた日はどう数える？",
+                "body": "この例で疲れを感じたのは記録のある2日間のうち1日です。火曜日の体調はわかりません。火曜日を疲れがなかった日に含めると結果が変わります。振り返るときは、実際に確認できた日を数えましょう。"
+              },
+              {
+                "title": "診察には何を持っていく？",
+                "body": "生活への影響がわかる例を一つ選びます。個人的なメモも一緒に書いている場合は、共有する前に全文を読み返しましょう。PCOSの症状には個人差があります。記録は相談に役立ちますが、それだけで診断したり原因を特定したりすることはできません。[1][2]"
+              }
+            ],
+            "example": {
+              "title": "午後の記録を3日分見てみましょう",
+              "rows": [
+                {
+                  "when": "月曜日",
+                  "entry": "午後3時に疲れた。散歩は夕方に変更。"
+                },
+                {
+                  "when": "火曜日",
+                  "entry": "スマホを持っていなかったので記録なし。"
+                },
+                {
+                  "when": "水曜日",
+                  "entry": "午後3時に確認。疲れはなく、いつも通り散歩。"
+                }
+              ]
+            },
+            "question": "月曜日は疲れて散歩の時間を変えました。次に同じことがあったら、何を記録しておくといいですか？"
+          }
         },
         "ko": {
-          "title": "삶을 표로 만들지 않고 PCOS 증상 기록하는 법",
-          "topic": "증상 기록, 패턴, 개인정보 중심 기록",
-          "action": "소수의 증상을 꾸준히 기록하는 것",
-          "description": "PCOS와 증상 기록, 패턴, 개인정보 중심 기록에 대한 CycleBalance 근거 기반 가이드입니다. 실용적인 기록 방법, 신중한 의학적 고지, 임상 참고문헌을 포함합니다.",
-          "keywords": "증상 기록, 패턴, 개인정보 중심 기록, PCOS, CycleBalance, cycle tracking, symptom tracking"
+          "title": "다낭성 난소 증후군 증상을 1분 안에 기록하는 방법",
+          "description": "3일간의 예시를 보며 증상이 나타난 시간과 일상에 미친 영향을 기록하고 진료 때 물어볼 질문을 준비해 보세요.",
+          "keywords": "PCOS, 증상 일지, 피로, 진료, CycleBalance",
+          "guide": {
+            "answer": "상담하고 싶은 변화 한 가지를 골라 보세요. 날짜와 느낀 점, 그로 인해 달라진 일 한 가지를 적으세요. 한 문장이면 충분해요. 언제 시작됐는지, 무엇을 했더니 나아졌는지도 기억난다면 덧붙이세요. [1]",
+            "sections": [
+              {
+                "title": "증상 일지에 무엇을 적을까요?",
+                "body": "‘언제 평소처럼 산책하기 힘들 정도로 피곤할까?’처럼 궁금한 점부터 시작하세요. 시간과 달라진 일정을 기록하세요. 피로만 살펴보고 싶다면 다른 증상을 매번 평가할 필요는 없어요."
+              },
+              {
+                "title": "기록을 잊은 날은 어떻게 세나요?",
+                "body": "이 예시에서 피로가 기록된 날은 작성한 이틀 중 하루예요. 화요일은 알 수 없어요. 피곤하지 않은 날로 분류하면 결과가 달라져요. 돌아볼 때는 실제로 확인한 날을 세어 보세요."
+              },
+              {
+                "title": "진료를 받을 때 무엇을 가져갈까요?",
+                "body": "일상에 어떤 영향이 있었는지 보여 주는 예시 하나를 고르세요. 개인적인 메모가 섞여 있을 수 있으니 공유하기 전에 내용을 모두 읽어 보세요. PCOS 증상은 사람마다 달라요. 기록은 상담에 도움이 되지만 그것만으로 진단하거나 원인을 확인할 수는 없어요. [1][2]"
+              }
+            ],
+            "example": {
+              "title": "사흘간의 오후 기록 예시",
+              "rows": [
+                {
+                  "when": "월요일",
+                  "entry": "오후 3시에 피곤해서 산책을 저녁으로 미룸."
+                },
+                {
+                  "when": "화요일",
+                  "entry": "휴대전화가 없어서 기록하지 않음."
+                },
+                {
+                  "when": "수요일",
+                  "entry": "오후 3시에 확인했을 때 피곤하지 않았음. 평소처럼 산책함."
+                }
+              ]
+            },
+            "question": "월요일에 피곤해서 산책 시간을 바꿨어요. 다음에는 어떤 내용을 기록하는 게 좋을까요?"
+          }
         },
         "nl": {
-          "title": "PCOS-symptomen volgen zonder dat uw leven een spreadsheet wordt",
-          "topic": "symptoomregistratie, patronen en privacy",
-          "action": "een kleine set symptomen consequent vastleggen",
-          "description": "Onderbouwde CycleBalance-gids over symptoomregistratie, patronen en privacy bij PCOS, met praktische registratietips, zorgvuldige medische disclaimer en klinische bronnen.",
-          "keywords": "symptoomregistratie, patronen en privacy, PCOS, CycleBalance, cycle tracking, symptom tracking"
+          "title": "PCOS-klachten bijhouden in één minuut",
+          "description": "Een dagboek van drie dagen laat zien hoe je tijdstip en gevolgen van een klacht noteert en een vraag voor je afspraak voorbereidt.",
+          "keywords": "PCOS, klachtendagboek, vermoeidheid, afspraak, CycleBalance",
+          "guide": {
+            "answer": "Kies één verandering die je wilt bespreken. Noteer de datum, wat je voelde en één gevolg voor je dag. Een zin is genoeg. Weet je nog wanneer het begon of wat verlichting gaf? Schrijf dat er dan bij. [1]",
+            "sections": [
+              {
+                "title": "Wat zet ik in mijn dagboek?",
+                "body": "Begin met een eigen vraag. ‘Wanneer ben ik te moe voor mijn gebruikelijke wandeling?’ Noteer de tijd en wat je aan je plannen hebt veranderd. Als je alleen vermoeidheid wilt volgen, hoef je geen andere klachten te beoordelen."
+              },
+              {
+                "title": "Hoe tel ik een vergeten dag mee?",
+                "body": "Op één van de twee dagen met een notitie was er vermoeidheid. Over dinsdag weten we niets. Als je die dag meetelt als een dag zonder klachten, verandert het antwoord. Tel bij het terugkijken alleen de dagen waarop je echt hebt gelet."
+              },
+              {
+                "title": "Wat neem ik mee naar mijn afspraak?",
+                "body": "Kies een voorbeeld dat de invloed op je dagelijks leven laat zien. Lees de hele notitie voordat je die deelt, zeker als er ook een privéherinnering in staat. PCOS-klachten verschillen per persoon. Enkele notities helpen bij het gesprek, maar ze zijn onvoldoende om een diagnose of oorzaak vast te stellen. [1][2]"
+              }
+            ],
+            "example": {
+              "title": "Drie middagen uit een voorbeeld",
+              "rows": [
+                {
+                  "when": "Maandag",
+                  "entry": "Om 15.00 uur moe. Wandeling uitgesteld tot de avond."
+                },
+                {
+                  "when": "Dinsdag",
+                  "entry": "Niets genoteerd. Telefoon niet bij me."
+                },
+                {
+                  "when": "Woensdag",
+                  "entry": "Om 15.00 uur geen vermoeidheid. Gewandeld zoals altijd."
+                }
+              ]
+            },
+            "question": "Maandag heb ik mijn wandeling verplaatst omdat ik moe was. Wat kan ik de volgende keer het beste bijhouden?"
+          }
         }
       }
     },

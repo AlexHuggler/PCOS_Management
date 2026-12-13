@@ -18,14 +18,14 @@
 ## Localized blog indexes
 - English: https://cyclebalance.app/blog
 - Deutsch: https://cyclebalance.app/de/blog
-- Francais: https://cyclebalance.app/fr/blog
+- Français: https://cyclebalance.app/fr/blog
 - Italiano: https://cyclebalance.app/it/blog
 - 日本語: https://cyclebalance.app/ja/blog
 - 한국어: https://cyclebalance.app/ko/blog
 - Nederlands: https://cyclebalance.app/nl/blog
 
-## Evidence-backed multilingual articles
-The following articles are published in all seven supported languages with reciprocal hreflang annotations, BlogPosting schema, MedicalWebPage schema, references, and medical disclaimers.
+## Multilingual articles
+These articles are available in seven languages. They provide general education. Follow the source links for clinical guidance.
 
 - [The Best Foods for PCOS: An Evidence-Based Nutrition Guide](https://cyclebalance.app/blog/best-foods-for-pcos): Evidence-backed CycleBalance guide to PCOS-friendly foods and plate-building for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
 - [Why Protein Matters for PCOS: A Strategy for Blood Sugar and Hormones](https://cyclebalance.app/blog/protein-strategy-for-pcos): Evidence-backed CycleBalance guide to protein timing and meal balance for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
@@ -42,8 +42,8 @@ The following articles are published in all seven supported languages with recip
 - [Vitamin D and PCOS: What to Test, Track, and Discuss](https://cyclebalance.app/blog/vitamin-d-and-pcos): Evidence-backed CycleBalance guide to vitamin D status and supplement decisions for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
 - [Zinc, Spearmint, and PCOS Acne: What Is Reasonable to Try?](https://cyclebalance.app/blog/zinc-spearmint-pcos-acne): Evidence-backed CycleBalance guide to skin symptoms, androgen-related clues, and supplement safety for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
 - [PCOS Supplement Safety Guide: How to Evaluate Claims Before You Buy](https://cyclebalance.app/blog/pcos-supplement-safety-guide): Evidence-backed CycleBalance guide to supplement claims, interactions, and tracking for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [Missed Periods with PCOS: What Irregular Cycles Can Tell You](https://cyclebalance.app/blog/missed-periods-with-pcos): Evidence-backed CycleBalance guide to missed periods, cycle length, and ovulation clues for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [How to Track PCOS Symptoms Without Turning Your Life Into a Spreadsheet](https://cyclebalance.app/blog/how-to-track-pcos-symptoms): Evidence-backed CycleBalance guide to symptom tracking, patterns, and privacy-first records for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
+- [Missed a period with PCOS? What to write down](https://cyclebalance.app/blog/missed-periods-with-pcos): Record the last period start you remember and any spotting separately. See a short example, when to take a pregnancy test and when to get help.
+- [How to track PCOS symptoms in one minute](https://cyclebalance.app/blog/how-to-track-pcos-symptoms): Try a three-day symptom diary. Record what changed, when it happened and how it affected your plans. Turn your notes into one question for a visit.
 - [Lifestyle for PCOS: Sleep, Stress, and Exercise Without All-or-Nothing Rules](https://cyclebalance.app/blog/lifestyle-for-pcos-sleep-stress-exercise): Evidence-backed CycleBalance guide to sleep, stress load, movement, and symptom patterns for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
 
 ## English-only legacy articles
