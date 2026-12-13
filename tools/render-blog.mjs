@@ -1006,7 +1006,7 @@ ${cards}
 }
 
 function sitemap(manifest) {
-  const launch = '2026-12-12';
+  const launch = '2026-12-13';
   const changedOn = new Map();
   const indexDate = manifest.articles.map(a => a.dateModified || a.datePublished || DATE).sort().at(-1);
   for (const locale of Object.keys(locales)) {
@@ -1062,13 +1062,14 @@ function llmsTxt(manifest) {
   const localeLines = Object.keys(locales).filter(locale => locale !== 'en').map(locale => `- ${locales[locale].name}: ${absolute(blogUrl(locale))}`).join('\n');
   return `# CycleBalance
 
-> CycleBalance is an iOS cycle and symptom tracker built for polycystic ovary syndrome (PCOS), irregular cycles, insulin and glucose tracking, symptom-lifestyle correlation, doctor-ready exports, and on-device privacy.
+> CycleBalance is a private PCOS and PMOS journal for iPhone. Track irregular bleeding, symptoms and mood, look back at weekly entries, and save questions for appointments. Check-ins help a pocket garden grow.
 
 ## About the app
-- Platform: iOS 17 or later, iPhone only
+- Requires iPhone with iOS 17 or later. The optional companion for a paired Apple Watch requires watchOS 10 or later.
+- Free to download with optional Premium subscriptions.
 - Operator: Huggler Holdings LLC
 - App Store: https://apps.apple.com/us/app/cyclebalance/id6760353511
-- Privacy posture: health data is stored on-device; no advertising trackers or cloud health-data sync
+- Journal entries stay on the iPhone. Personal device backups follow your Apple settings. See the privacy policy for Watch transfers and optional services.
 - Supported website languages: English, German, French, Italian, Japanese, Korean, Dutch
 
 ## Primary pages
