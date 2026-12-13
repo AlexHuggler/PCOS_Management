@@ -53,7 +53,7 @@
         "name": "Mes données sont-elles vraiment confidentielles ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Oui. Vos journaux de santé restent locaux sur votre appareil par défaut. Les services optionnels sont clairement séparés : Apple et RevenueCat gèrent les achats, la recherche par code-barres envoie uniquement le code UPC/EAN choisi, et une nouvelle Estimation photo envoie une photo de repas compressée à Google Gemini seulement après votre confirmation. La réutilisation exacte d’un repas déjà vérifié reste sur votre appareil. CycleBalance n’utilise aucun SDK publicitaire ou d’analyse tiers pour les journaux de santé. Consultez la Politique de confidentialité pour les détails sur le cache, les quotas et la conservation par le fournisseur."
+          "text": "Aucun compte requis. Votre journal reste sur l’iPhone. Apple et RevenueCat gèrent les achats. La mise à jour désactive l’analyse externe des photos et les nouvelles recherches par code-barres."
         }
       },
       {
@@ -117,13 +117,14 @@
     @media(max-width:680px){.site-header{display:grid;grid-template-columns:1fr;justify-items:start;padding:18px 18px 28px}.brand span{font-size:28px}.download-pill{min-width:112px;height:30px;padding-inline:18px}.nav{margin-left:0;display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13px}.page-wrapper{padding:0 18px 36px}.page-heading h1{font-size:clamp(36px,12vw,48px)}.form-card{padding:24px 18px}.footer-grid{grid-template-columns:1fr}.footer-languages{justify-content:flex-start}}
 
   </style>
+  <link rel="stylesheet" href="/assets/garden/reading.css?v=24">
 </head>
 <body>
 
 <!-- Header -->
 <header class="site-header" aria-label="CycleBalance site header">
   <a class="brand" href="/fr/" aria-label="Accueil CycleBalance"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a>
-  <nav class="nav" aria-label="Navigation principale"><a href="/fr/#features">Fonctionnalités</a><a href="/fr/#how-it-works">Comment ça marche</a><a href="/fr/support">Assistance SOPK</a><a href="#faq">FAQ</a></nav>
+  <nav class="nav" aria-label="Navigation principale"><a href="/fr/#journal">Fonctionnalités</a><a href="/fr/#garden">Comment ça marche</a><a href="/fr/support">Assistance SOPK</a><a href="#faq">FAQ</a></nav>
   <a class="download-pill" href="https://apps.apple.com/fr/app/cyclebalance/id6760353511">Télécharger</a>
 </header>
 
@@ -176,10 +177,11 @@
       <!-- Message -->
       <div class="form-group">
         <label for="message">Message <span class="required">*</span></label>
-        <textarea id="message" name="message" placeholder="Comment pouvons-nous vous aider ?" required></textarea>
+        <textarea aria-describedby="privacy-tip" id="message" name="message" placeholder="Comment pouvons-nous vous aider ?" required></textarea>
       </div>
 
       <!-- Submit -->
+      <p id="privacy-tip" class="privacy-tip">Évitez les données de santé, les notes du journal et les mots de passe. FormSubmit transmet votre message par e-mail à notre équipe. <a href="/fr/privacy">Confidentialité</a></p>
       <button type="submit" class="submit-btn">Envoyer le message</button>
     </form>
 
@@ -210,7 +212,7 @@
         <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
       </button>
       <div class="faq-answer">
-        <div class="faq-answer-inner">Oui. Vos journaux de santé restent locaux sur votre appareil par défaut. Les services optionnels sont clairement séparés : Apple et RevenueCat gèrent les achats, la recherche par code-barres envoie uniquement le code UPC/EAN choisi, et une nouvelle Estimation photo envoie une photo de repas compressée à Google Gemini seulement après votre confirmation. La réutilisation exacte d’un repas déjà vérifié reste sur votre appareil. CycleBalance n’utilise aucun SDK publicitaire ou d’analyse tiers pour les journaux de santé. Consultez la Politique de confidentialité pour les détails sur le cache, les quotas et la conservation par le fournisseur.</div>
+        <div class="faq-answer-inner">Aucun compte requis. Votre journal reste sur l’iPhone. Apple et RevenueCat gèrent les achats. La mise à jour désactive l’analyse externe des photos et les nouvelles recherches par code-barres.</div>
       </div>
     </div>
 
@@ -257,7 +259,7 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="footer-grid"><div><a class="brand" href="/fr/" aria-label="Accueil CycleBalance"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a><p class="footer-tagline">Votre cycle. Votre santé. Votre équilibre.</p></div><div><h3>App</h3><ul><li><a href="/fr/#features">Fonctionnalités</a></li><li><a href="/fr/#how-it-works">Comment ça marche</a></li><li><a href="https://apps.apple.com/fr/app/cyclebalance/id6760353511">Télécharger</a></li></ul></div><div><h3>Assistance</h3><ul><li><a href="/fr/support">Assistance SOPK</a></li><li><a href="#faq">FAQ</a></li><li><a href="mailto:contact@cyclebalance.app">Contact</a></li></ul></div><div><h3>Légal</h3><ul><li><a href="/fr/privacy">Politique de confidentialité</a></li><li><a href="/fr/terms">Conditions d’utilisation</a></li></ul></div><div class="footer-cta"><a class="app-store" href="https://apps.apple.com/fr/app/cyclebalance/id6760353511" aria-label="Télécharger CycleBalance dans l’App Store"><img src="/assets/images/site/download-on-the-app-store.svg" alt="Télécharger CycleBalance dans l’App Store" width="136" height="45"></a><div class="socials" aria-label="Liens de contact"><a href="https://www.instagram.com/" aria-label="Instagram"><img src="/assets/images/site/mockup/extracted/footer-instagram-icon.png" alt=""></a><a href="https://www.tiktok.com/" aria-label="TikTok"><img src="/assets/images/site/mockup/extracted/footer-tiktok-icon.png" alt=""></a><a href="mailto:contact@cyclebalance.app" aria-label="Envoyer un e-mail à CycleBalance"><img src="/assets/images/site/mockup/extracted/footer-email-icon.png" alt=""></a></div></div></div>
+    <div class="footer-grid"><div><a class="brand" href="/fr/" aria-label="Accueil CycleBalance"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a><p class="footer-tagline">Votre cycle. Votre santé. Votre équilibre.</p></div><div><h3>App</h3><ul><li><a href="/fr/#journal">Fonctionnalités</a></li><li><a href="/fr/#garden">Comment ça marche</a></li><li><a href="https://apps.apple.com/fr/app/cyclebalance/id6760353511">Télécharger</a></li></ul></div><div><h3>Assistance</h3><ul><li><a href="/fr/support">Assistance SOPK</a></li><li><a href="#faq">FAQ</a></li><li><a href="mailto:contact@cyclebalance.app">Contact</a></li></ul></div><div><h3>Légal</h3><ul><li><a href="/fr/privacy">Politique de confidentialité</a></li><li><a href="/fr/terms">Conditions d’utilisation</a></li></ul></div><div class="footer-cta"><a class="app-store" href="https://apps.apple.com/fr/app/cyclebalance/id6760353511" aria-label="Télécharger CycleBalance dans l’App Store"><img src="/assets/images/site/download-on-the-app-store.svg" alt="Télécharger CycleBalance dans l’App Store" width="136" height="45"></a><div class="socials" aria-label="Liens de contact"><a href="https://www.instagram.com/" aria-label="Instagram"><img src="/assets/images/site/mockup/extracted/footer-instagram-icon.png" alt=""></a><a href="https://www.tiktok.com/" aria-label="TikTok"><img src="/assets/images/site/mockup/extracted/footer-tiktok-icon.png" alt=""></a><a href="mailto:contact@cyclebalance.app" aria-label="Envoyer un e-mail à CycleBalance"><img src="/assets/images/site/mockup/extracted/footer-email-icon.png" alt=""></a></div></div></div>
     <nav class="footer-languages" aria-label="Langue"><span>Langue</span><a href="/support" hreflang="en" lang="en">English</a><a href="/de/support" hreflang="de" lang="de">Deutsch</a><a href="/fr/support" hreflang="fr" lang="fr" aria-current="page">Français</a><a href="/it/support" hreflang="it" lang="it">Italiano</a><a href="/ja/support" hreflang="ja" lang="ja">日本語</a><a href="/ko/support" hreflang="ko" lang="ko">한국어</a><a href="/nl/support" hreflang="nl" lang="nl">Nederlands</a></nav>
     <p class="copyright">&copy; 2026 CycleBalance. Tous droits réservés.</p>
   </footer>

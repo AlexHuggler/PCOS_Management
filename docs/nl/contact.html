@@ -356,6 +356,7 @@
       .email-card { padding: 24px 20px; }
     }
   </style>
+  <link rel="stylesheet" href="/assets/garden/reading.css?v=24">
 </head>
 <body>
 
@@ -418,10 +419,11 @@
       <!-- Message -->
       <div class="form-group">
         <label for="message">Bericht <span class="required">*</span></label>
-        <textarea id="message" name="message" placeholder="Hoe kunnen wij u helpen?" required></textarea>
+        <textarea aria-describedby="privacy-tip" id="message" name="message" placeholder="Hoe kunnen wij u helpen?" required></textarea>
       </div>
 
       <!-- Submit -->
+      <p id="privacy-tip" class="privacy-tip">Deel geen gezondheidsgegevens, dagboeknotities of wachtwoorden. FormSubmit stuurt je bericht per e-mail naar ons supportteam. <a href="/nl/privacy">Privacy</a></p>
       <button type="submit" class="submit-btn">Bericht verzenden</button>
     </form>
 

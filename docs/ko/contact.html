@@ -355,6 +355,7 @@
       .email-card { padding: 24px 20px; }
     }
   </style>
+  <link rel="stylesheet" href="/assets/garden/reading.css?v=24">
 </head>
 <body>
 
@@ -417,10 +418,11 @@
       <!-- Message -->
       <div class="form-group">
         <label for="message">메시지 <span class="required">*</span></label>
-        <textarea id="message" name="message" placeholder="어떻게 도와드릴까요?" required></textarea>
+        <textarea aria-describedby="privacy-tip" id="message" name="message" placeholder="어떻게 도와드릴까요?" required></textarea>
       </div>
 
       <!-- Submit -->
+      <p id="privacy-tip" class="privacy-tip">건강 정보, 일지 내용이나 비밀번호를 입력하지 마세요. FormSubmit을 통해 지원팀에 이메일로 전송됩니다. <a href="/ko/privacy">개인정보 보호</a></p>
       <button type="submit" class="submit-btn">메시지 보내기</button>
     </form>
 

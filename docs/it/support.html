@@ -53,7 +53,7 @@
         "name": "I miei dati sono davvero privati?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sì. I tuoi registri sanitari restano locali sul dispositivo per impostazione predefinita. I servizi opzionali sono chiaramente separati: Apple e RevenueCat gestiscono gli acquisti, la ricerca tramite codice a barre invia solo il codice UPC/EAN scelto e una nuova Stima da foto invia una foto compressa del pasto a Google Gemini solo dopo la tua conferma. Il riutilizzo esatto di un pasto già rivisto resta sul dispositivo. CycleBalance non usa SDK pubblicitari o di analisi di terze parti per i registri sanitari. Consulta l’Informativa sulla privacy per i dettagli su cache, quote e conservazione da parte del fornitore."
+          "text": "Non serve un account. Il diario è sul tuo iPhone. Apple e RevenueCat gestiscono gli acquisti. L’analisi esterna delle foto e le nuove ricerche tramite codice a barre sono disattivate nell’aggiornamento."
         }
       },
       {
@@ -117,13 +117,14 @@
     @media(max-width:680px){.site-header{display:grid;grid-template-columns:1fr;justify-items:start;padding:18px 18px 28px}.brand span{font-size:28px}.download-pill{min-width:112px;height:30px;padding-inline:18px}.nav{margin-left:0;display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13px}.page-wrapper{padding:0 18px 36px}.page-heading h1{font-size:clamp(36px,12vw,48px)}.form-card{padding:24px 18px}.footer-grid{grid-template-columns:1fr}.footer-languages{justify-content:flex-start}}
 
   </style>
+  <link rel="stylesheet" href="/assets/garden/reading.css?v=24">
 </head>
 <body>
 
 <!-- Header -->
 <header class="site-header" aria-label="CycleBalance site header">
   <a class="brand" href="/it/" aria-label="Home CycleBalance"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a>
-  <nav class="nav" aria-label="Navigazione principale"><a href="/it/#features">Funzionalità</a><a href="/it/#how-it-works">Come funziona</a><a href="/it/support">Supporto PCOS</a><a href="#faq">FAQ</a></nav>
+  <nav class="nav" aria-label="Navigazione principale"><a href="/it/#journal">Funzionalità</a><a href="/it/#garden">Come funziona</a><a href="/it/support">Supporto PCOS</a><a href="#faq">FAQ</a></nav>
   <a class="download-pill" href="https://apps.apple.com/it/app/cyclebalance/id6760353511">Scarica</a>
 </header>
 
@@ -176,10 +177,11 @@
       <!-- Message -->
       <div class="form-group">
         <label for="message">Messaggio <span class="required">*</span></label>
-        <textarea id="message" name="message" placeholder="Come possiamo aiutarti?" required></textarea>
+        <textarea aria-describedby="privacy-tip" id="message" name="message" placeholder="Come possiamo aiutarti?" required></textarea>
       </div>
 
       <!-- Submit -->
+      <p id="privacy-tip" class="privacy-tip">Non inviare dati sanitari, note del diario o password. FormSubmit inoltra il messaggio via email al nostro supporto. <a href="/it/privacy">Privacy</a></p>
       <button type="submit" class="submit-btn">Invia messaggio</button>
     </form>
 
@@ -210,7 +212,7 @@
         <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
       </button>
       <div class="faq-answer">
-        <div class="faq-answer-inner">Sì. I tuoi registri sanitari restano locali sul dispositivo per impostazione predefinita. I servizi opzionali sono chiaramente separati: Apple e RevenueCat gestiscono gli acquisti, la ricerca tramite codice a barre invia solo il codice UPC/EAN scelto e una nuova Stima da foto invia una foto compressa del pasto a Google Gemini solo dopo la tua conferma. Il riutilizzo esatto di un pasto già rivisto resta sul dispositivo. CycleBalance non usa SDK pubblicitari o di analisi di terze parti per i registri sanitari. Consulta l’Informativa sulla privacy per i dettagli su cache, quote e conservazione da parte del fornitore.</div>
+        <div class="faq-answer-inner">Non serve un account. Il diario è sul tuo iPhone. Apple e RevenueCat gestiscono gli acquisti. L’analisi esterna delle foto e le nuove ricerche tramite codice a barre sono disattivate nell’aggiornamento.</div>
       </div>
     </div>
 
@@ -257,7 +259,7 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="footer-grid"><div><a class="brand" href="/it/" aria-label="Home CycleBalance"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a><p class="footer-tagline">Il tuo ciclo. La tua salute. Il tuo equilibrio.</p></div><div><h3>App</h3><ul><li><a href="/it/#features">Funzionalità</a></li><li><a href="/it/#how-it-works">Come funziona</a></li><li><a href="https://apps.apple.com/it/app/cyclebalance/id6760353511">Scarica</a></li></ul></div><div><h3>Supporto</h3><ul><li><a href="/it/support">Supporto PCOS</a></li><li><a href="#faq">FAQ</a></li><li><a href="mailto:contact@cyclebalance.app">Contatto</a></li></ul></div><div><h3>Legale</h3><ul><li><a href="/it/privacy">Informativa sulla privacy</a></li><li><a href="/it/terms">Termini di utilizzo</a></li></ul></div><div class="footer-cta"><a class="app-store" href="https://apps.apple.com/it/app/cyclebalance/id6760353511" aria-label="Scarica CycleBalance su App Store"><img src="/assets/images/site/download-on-the-app-store.svg" alt="Scarica CycleBalance su App Store" width="136" height="45"></a><div class="socials" aria-label="Link di contatto"><a href="https://www.instagram.com/" aria-label="Instagram"><img src="/assets/images/site/mockup/extracted/footer-instagram-icon.png" alt=""></a><a href="https://www.tiktok.com/" aria-label="TikTok"><img src="/assets/images/site/mockup/extracted/footer-tiktok-icon.png" alt=""></a><a href="mailto:contact@cyclebalance.app" aria-label="Invia un’email a CycleBalance"><img src="/assets/images/site/mockup/extracted/footer-email-icon.png" alt=""></a></div></div></div>
+    <div class="footer-grid"><div><a class="brand" href="/it/" aria-label="Home CycleBalance"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a><p class="footer-tagline">Il tuo ciclo. La tua salute. Il tuo equilibrio.</p></div><div><h3>App</h3><ul><li><a href="/it/#journal">Funzionalità</a></li><li><a href="/it/#garden">Come funziona</a></li><li><a href="https://apps.apple.com/it/app/cyclebalance/id6760353511">Scarica</a></li></ul></div><div><h3>Supporto</h3><ul><li><a href="/it/support">Supporto PCOS</a></li><li><a href="#faq">FAQ</a></li><li><a href="mailto:contact@cyclebalance.app">Contatto</a></li></ul></div><div><h3>Legale</h3><ul><li><a href="/it/privacy">Informativa sulla privacy</a></li><li><a href="/it/terms">Termini di utilizzo</a></li></ul></div><div class="footer-cta"><a class="app-store" href="https://apps.apple.com/it/app/cyclebalance/id6760353511" aria-label="Scarica CycleBalance su App Store"><img src="/assets/images/site/download-on-the-app-store.svg" alt="Scarica CycleBalance su App Store" width="136" height="45"></a><div class="socials" aria-label="Link di contatto"><a href="https://www.instagram.com/" aria-label="Instagram"><img src="/assets/images/site/mockup/extracted/footer-instagram-icon.png" alt=""></a><a href="https://www.tiktok.com/" aria-label="TikTok"><img src="/assets/images/site/mockup/extracted/footer-tiktok-icon.png" alt=""></a><a href="mailto:contact@cyclebalance.app" aria-label="Invia un’email a CycleBalance"><img src="/assets/images/site/mockup/extracted/footer-email-icon.png" alt=""></a></div></div></div>
     <nav class="footer-languages" aria-label="Lingua"><span>Lingua</span><a href="/support" hreflang="en" lang="en">English</a><a href="/de/support" hreflang="de" lang="de">Deutsch</a><a href="/fr/support" hreflang="fr" lang="fr">Français</a><a href="/it/support" hreflang="it" lang="it" aria-current="page">Italiano</a><a href="/ja/support" hreflang="ja" lang="ja">日本語</a><a href="/ko/support" hreflang="ko" lang="ko">한국어</a><a href="/nl/support" hreflang="nl" lang="nl">Nederlands</a></nav>
     <p class="copyright">&copy; 2026 CycleBalance. Tutti i diritti riservati.</p>
   </footer>

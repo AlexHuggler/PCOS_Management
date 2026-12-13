@@ -53,7 +53,7 @@
         "name": "私のデータは本当にプライベートですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "はい。健康ログは既定でお客様のデバイス内に保存されます。任意サービスは明確に分離されています。購入はAppleとRevenueCatが管理し、バーコード検索は選択したUPC/EANコードのみを送信します。新しい写真推定では、お客様の確認後に限り、圧縮された食事写真1枚をGoogle Geminiに送信します。以前に確認した食事との完全一致の再利用はデバイス内に留まります。CycleBalanceは健康ログに第三者の広告SDKや分析SDKを使用しません。キャッシュ、クォータ、提供者の保持期間についてはプライバシーポリシーをご確認ください。"
+          "text": "アカウントは不要です。日記はiPhoneに保存され、購入はAppleとRevenueCatが処理します。アップデートでは外部での写真解析と新規バーコード検索は無効です。"
         }
       },
       {
@@ -117,13 +117,14 @@
     @media(max-width:680px){.site-header{display:grid;grid-template-columns:1fr;justify-items:start;padding:18px 18px 28px}.brand span{font-size:28px}.download-pill{min-width:112px;height:30px;padding-inline:18px}.nav{margin-left:0;display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13px}.page-wrapper{padding:0 18px 36px}.page-heading h1{font-size:clamp(36px,12vw,48px)}.form-card{padding:24px 18px}.footer-grid{grid-template-columns:1fr}.footer-languages{justify-content:flex-start}}
 
   </style>
+  <link rel="stylesheet" href="/assets/garden/reading.css?v=24">
 </head>
 <body>
 
 <!-- Header -->
 <header class="site-header" aria-label="CycleBalance site header">
   <a class="brand" href="/ja/" aria-label="CycleBalanceホーム"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a>
-  <nav class="nav" aria-label="メインナビゲーション"><a href="/ja/#features">機能</a><a href="/ja/#how-it-works">使い方</a><a href="/ja/support">PCOSサポート</a><a href="#faq">FAQ</a></nav>
+  <nav class="nav" aria-label="メインナビゲーション"><a href="/ja/#journal">機能</a><a href="/ja/#garden">使い方</a><a href="/ja/support">PCOSサポート</a><a href="#faq">FAQ</a></nav>
   <a class="download-pill" href="https://apps.apple.com/jp/app/cyclebalance/id6760353511">ダウンロード</a>
 </header>
 
@@ -176,10 +177,11 @@
       <!-- Message -->
       <div class="form-group">
         <label for="message">メッセージ <span class="required">*</span></label>
-        <textarea id="message" name="message" placeholder="どのようなご用件でしょうか？" required></textarea>
+        <textarea aria-describedby="privacy-tip" id="message" name="message" placeholder="どのようなご用件でしょうか？" required></textarea>
       </div>
 
       <!-- Submit -->
+      <p id="privacy-tip" class="privacy-tip">健康情報、日記の内容、パスワードは入力しないでください。FormSubmit がメッセージをサポート窓口にメールで転送します。 <a href="/ja/privacy">プライバシー</a></p>
       <button type="submit" class="submit-btn">メッセージを送信</button>
     </form>
 
@@ -210,7 +212,7 @@
         <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
       </button>
       <div class="faq-answer">
-        <div class="faq-answer-inner">はい。健康ログは既定でお客様のデバイス内に保存されます。任意サービスは明確に分離されています。購入はAppleとRevenueCatが管理し、バーコード検索は選択したUPC/EANコードのみを送信します。新しい写真推定では、お客様の確認後に限り、圧縮された食事写真1枚をGoogle Geminiに送信します。以前に確認した食事との完全一致の再利用はデバイス内に留まります。CycleBalanceは健康ログに第三者の広告SDKや分析SDKを使用しません。キャッシュ、クォータ、提供者の保持期間についてはプライバシーポリシーをご確認ください。</div>
+        <div class="faq-answer-inner">アカウントは不要です。日記はiPhoneに保存され、購入はAppleとRevenueCatが処理します。アップデートでは外部での写真解析と新規バーコード検索は無効です。</div>
       </div>
     </div>
 
@@ -257,7 +259,7 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="footer-grid"><div><a class="brand" href="/ja/" aria-label="CycleBalanceホーム"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a><p class="footer-tagline">あなたの周期。あなたの健康。あなたのバランス。</p></div><div><h3>アプリ</h3><ul><li><a href="/ja/#features">機能</a></li><li><a href="/ja/#how-it-works">使い方</a></li><li><a href="https://apps.apple.com/jp/app/cyclebalance/id6760353511">ダウンロード</a></li></ul></div><div><h3>サポート</h3><ul><li><a href="/ja/support">PCOSサポート</a></li><li><a href="#faq">FAQ</a></li><li><a href="mailto:contact@cyclebalance.app">お問い合わせ</a></li></ul></div><div><h3>法的情報</h3><ul><li><a href="/ja/privacy">プライバシーポリシー</a></li><li><a href="/ja/terms">利用規約</a></li></ul></div><div class="footer-cta"><a class="app-store" href="https://apps.apple.com/jp/app/cyclebalance/id6760353511" aria-label="App StoreでCycleBalanceをダウンロード"><img src="/assets/images/site/download-on-the-app-store.svg" alt="App StoreでCycleBalanceをダウンロード" width="136" height="45"></a><div class="socials" aria-label="連絡先リンク"><a href="https://www.instagram.com/" aria-label="Instagram"><img src="/assets/images/site/mockup/extracted/footer-instagram-icon.png" alt=""></a><a href="https://www.tiktok.com/" aria-label="TikTok"><img src="/assets/images/site/mockup/extracted/footer-tiktok-icon.png" alt=""></a><a href="mailto:contact@cyclebalance.app" aria-label="CycleBalanceにメールする"><img src="/assets/images/site/mockup/extracted/footer-email-icon.png" alt=""></a></div></div></div>
+    <div class="footer-grid"><div><a class="brand" href="/ja/" aria-label="CycleBalanceホーム"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a><p class="footer-tagline">あなたの周期。あなたの健康。あなたのバランス。</p></div><div><h3>アプリ</h3><ul><li><a href="/ja/#journal">機能</a></li><li><a href="/ja/#garden">使い方</a></li><li><a href="https://apps.apple.com/jp/app/cyclebalance/id6760353511">ダウンロード</a></li></ul></div><div><h3>サポート</h3><ul><li><a href="/ja/support">PCOSサポート</a></li><li><a href="#faq">FAQ</a></li><li><a href="mailto:contact@cyclebalance.app">お問い合わせ</a></li></ul></div><div><h3>法的情報</h3><ul><li><a href="/ja/privacy">プライバシーポリシー</a></li><li><a href="/ja/terms">利用規約</a></li></ul></div><div class="footer-cta"><a class="app-store" href="https://apps.apple.com/jp/app/cyclebalance/id6760353511" aria-label="App StoreでCycleBalanceをダウンロード"><img src="/assets/images/site/download-on-the-app-store.svg" alt="App StoreでCycleBalanceをダウンロード" width="136" height="45"></a><div class="socials" aria-label="連絡先リンク"><a href="https://www.instagram.com/" aria-label="Instagram"><img src="/assets/images/site/mockup/extracted/footer-instagram-icon.png" alt=""></a><a href="https://www.tiktok.com/" aria-label="TikTok"><img src="/assets/images/site/mockup/extracted/footer-tiktok-icon.png" alt=""></a><a href="mailto:contact@cyclebalance.app" aria-label="CycleBalanceにメールする"><img src="/assets/images/site/mockup/extracted/footer-email-icon.png" alt=""></a></div></div></div>
     <nav class="footer-languages" aria-label="言語"><span>言語</span><a href="/support" hreflang="en" lang="en">English</a><a href="/de/support" hreflang="de" lang="de">Deutsch</a><a href="/fr/support" hreflang="fr" lang="fr">Français</a><a href="/it/support" hreflang="it" lang="it">Italiano</a><a href="/ja/support" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="/ko/support" hreflang="ko" lang="ko">한국어</a><a href="/nl/support" hreflang="nl" lang="nl">Nederlands</a></nav>
     <p class="copyright">&copy; 2026 CycleBalance. All rights reserved.</p>
   </footer>

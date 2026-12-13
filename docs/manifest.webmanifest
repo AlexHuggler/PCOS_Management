@@ -1,16 +1,20 @@
 {
-  "name": "CycleBalance — PCOS Cycle & Symptom Tracker",
+  "name": "CycleBalance",
   "short_name": "CycleBalance",
-  "description": "The first iOS cycle and symptom tracker built from the ground up for PCOS. Irregular cycle intelligence, insulin tracking, and 100% on-device privacy.",
+  "description": "A private journal for PCOS and PMOS. Track symptoms and prepare for appointments.",
   "lang": "en",
   "dir": "ltr",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "theme_color": "#0B1120",
-  "background_color": "#0B1120",
-  "categories": ["health", "medical", "lifestyle"],
+  "theme_color": "#0c311e",
+  "background_color": "#fdfaf5",
+  "categories": [
+    "health",
+    "medical",
+    "lifestyle"
+  ],
   "icons": [
     {
       "src": "/icon-192.png",

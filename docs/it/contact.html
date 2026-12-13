@@ -355,6 +355,7 @@
       .email-card { padding: 24px 20px; }
     }
   </style>
+  <link rel="stylesheet" href="/assets/garden/reading.css?v=24">
 </head>
 <body>
 
@@ -417,10 +418,11 @@
       <!-- Message -->
       <div class="form-group">
         <label for="message">Messaggio <span class="required">*</span></label>
-        <textarea id="message" name="message" placeholder="Come possiamo aiutarti?" required></textarea>
+        <textarea aria-describedby="privacy-tip" id="message" name="message" placeholder="Come possiamo aiutarti?" required></textarea>
       </div>
 
       <!-- Submit -->
+      <p id="privacy-tip" class="privacy-tip">Non inviare dati sanitari, note del diario o password. FormSubmit inoltra il messaggio via email al nostro supporto. <a href="/it/privacy">Privacy</a></p>
       <button type="submit" class="submit-btn">Invia messaggio</button>
     </form>
 

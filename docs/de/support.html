@@ -53,7 +53,7 @@
         "name": "Sind meine Daten wirklich privat?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ja. Ihre Gesundheitsprotokolle bleiben standardmäßig lokal auf Ihrem Gerät. Optionale Dienste sind klar getrennt: Apple und RevenueCat verwalten Käufe, die Barcode-Suche sendet nur den von Ihnen ausgewählten UPC/EAN-Code, und eine neue Foto-Schätzung sendet erst nach Ihrer Bestätigung ein komprimiertes Mahlzeitenfoto an Google Gemini. Die exakte Wiederverwendung einer zuvor geprüften Mahlzeit bleibt auf Ihrem Gerät. CycleBalance verwendet keine Drittanbieter-Werbe- oder Analyse-SDKs für Gesundheitsprotokolle. Einzelheiten zu Cache, Quoten und Anbieteraufbewahrung finden Sie in der Datenschutzerklärung."
+          "text": "Kein Konto erforderlich. Das Tagebuch liegt auf dem iPhone. Apple und RevenueCat bearbeiten Käufe. Externe Fotoanalysen und neue Barcode-Abfragen sind im Update deaktiviert."
         }
       },
       {
@@ -117,13 +117,14 @@
     @media(max-width:680px){.site-header{display:grid;grid-template-columns:1fr;justify-items:start;padding:18px 18px 28px}.brand span{font-size:28px}.download-pill{min-width:112px;height:30px;padding-inline:18px}.nav{margin-left:0;display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13px}.page-wrapper{padding:0 18px 36px}.page-heading h1{font-size:clamp(36px,12vw,48px)}.form-card{padding:24px 18px}.footer-grid{grid-template-columns:1fr}.footer-languages{justify-content:flex-start}}
 
   </style>
+  <link rel="stylesheet" href="/assets/garden/reading.css?v=24">
 </head>
 <body>
 
 <!-- Header -->
 <header class="site-header" aria-label="CycleBalance site header">
   <a class="brand" href="/de/" aria-label="CycleBalance Startseite"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a>
-  <nav class="nav" aria-label="Hauptnavigation"><a href="/de/#features">Funktionen</a><a href="/de/#how-it-works">So funktioniert's</a><a href="/de/support">PCOS-Support</a><a href="#faq">FAQ</a></nav>
+  <nav class="nav" aria-label="Hauptnavigation"><a href="/de/#journal">Funktionen</a><a href="/de/#garden">So funktioniert's</a><a href="/de/support">PCOS-Support</a><a href="#faq">FAQ</a></nav>
   <a class="download-pill" href="https://apps.apple.com/de/app/cyclebalance/id6760353511">Laden</a>
 </header>
 
@@ -176,10 +177,11 @@
       <!-- Message -->
       <div class="form-group">
         <label for="message">Nachricht <span class="required">*</span></label>
-        <textarea id="message" name="message" placeholder="Wie können wir helfen?" required></textarea>
+        <textarea aria-describedby="privacy-tip" id="message" name="message" placeholder="Wie können wir helfen?" required></textarea>
       </div>
 
       <!-- Submit -->
+      <p id="privacy-tip" class="privacy-tip">Bitte sende keine Gesundheitsdaten, Tagebucheinträge oder Passwörter. FormSubmit leitet deine Nachricht per E-Mail an unseren Support weiter. <a href="/de/privacy">Datenschutz</a></p>
       <button type="submit" class="submit-btn">Nachricht senden</button>
     </form>
 
@@ -210,7 +212,7 @@
         <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
       </button>
       <div class="faq-answer">
-        <div class="faq-answer-inner">Ja. Ihre Gesundheitsprotokolle bleiben standardmäßig lokal auf Ihrem Gerät. Optionale Dienste sind klar getrennt: Apple und RevenueCat verwalten Käufe, die Barcode-Suche sendet nur den von Ihnen ausgewählten UPC/EAN-Code, und eine neue Foto-Schätzung sendet erst nach Ihrer Bestätigung ein komprimiertes Mahlzeitenfoto an Google Gemini. Die exakte Wiederverwendung einer zuvor geprüften Mahlzeit bleibt auf Ihrem Gerät. CycleBalance verwendet keine Drittanbieter-Werbe- oder Analyse-SDKs für Gesundheitsprotokolle. Einzelheiten zu Cache, Quoten und Anbieteraufbewahrung finden Sie in der Datenschutzerklärung.</div>
+        <div class="faq-answer-inner">Kein Konto erforderlich. Das Tagebuch liegt auf dem iPhone. Apple und RevenueCat bearbeiten Käufe. Externe Fotoanalysen und neue Barcode-Abfragen sind im Update deaktiviert.</div>
       </div>
     </div>
 
@@ -257,7 +259,7 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="footer-grid"><div><a class="brand" href="/de/" aria-label="CycleBalance Startseite"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a><p class="footer-tagline">Ihr Zyklus. Ihre Gesundheit. Ihr Gleichgewicht.</p></div><div><h3>App</h3><ul><li><a href="/de/#features">Funktionen</a></li><li><a href="/de/#how-it-works">So funktioniert's</a></li><li><a href="https://apps.apple.com/de/app/cyclebalance/id6760353511">Download</a></li></ul></div><div><h3>Support</h3><ul><li><a href="/de/support">PCOS-Support</a></li><li><a href="#faq">FAQ</a></li><li><a href="mailto:contact@cyclebalance.app">Kontakt</a></li></ul></div><div><h3>Rechtliches</h3><ul><li><a href="/de/privacy">Datenschutzerklärung</a></li><li><a href="/de/terms">Nutzungsbedingungen</a></li></ul></div><div class="footer-cta"><a class="app-store" href="https://apps.apple.com/de/app/cyclebalance/id6760353511" aria-label="CycleBalance im App Store laden"><img src="/assets/images/site/download-on-the-app-store.svg" alt="CycleBalance im App Store laden" width="136" height="45"></a><div class="socials" aria-label="Kontaktlinks"><a href="https://www.instagram.com/" aria-label="Instagram"><img src="/assets/images/site/mockup/extracted/footer-instagram-icon.png" alt=""></a><a href="https://www.tiktok.com/" aria-label="TikTok"><img src="/assets/images/site/mockup/extracted/footer-tiktok-icon.png" alt=""></a><a href="mailto:contact@cyclebalance.app" aria-label="E-Mail an CycleBalance"><img src="/assets/images/site/mockup/extracted/footer-email-icon.png" alt=""></a></div></div></div>
+    <div class="footer-grid"><div><a class="brand" href="/de/" aria-label="CycleBalance Startseite"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a><p class="footer-tagline">Ihr Zyklus. Ihre Gesundheit. Ihr Gleichgewicht.</p></div><div><h3>App</h3><ul><li><a href="/de/#journal">Funktionen</a></li><li><a href="/de/#garden">So funktioniert's</a></li><li><a href="https://apps.apple.com/de/app/cyclebalance/id6760353511">Download</a></li></ul></div><div><h3>Support</h3><ul><li><a href="/de/support">PCOS-Support</a></li><li><a href="#faq">FAQ</a></li><li><a href="mailto:contact@cyclebalance.app">Kontakt</a></li></ul></div><div><h3>Rechtliches</h3><ul><li><a href="/de/privacy">Datenschutzerklärung</a></li><li><a href="/de/terms">Nutzungsbedingungen</a></li></ul></div><div class="footer-cta"><a class="app-store" href="https://apps.apple.com/de/app/cyclebalance/id6760353511" aria-label="CycleBalance im App Store laden"><img src="/assets/images/site/download-on-the-app-store.svg" alt="CycleBalance im App Store laden" width="136" height="45"></a><div class="socials" aria-label="Kontaktlinks"><a href="https://www.instagram.com/" aria-label="Instagram"><img src="/assets/images/site/mockup/extracted/footer-instagram-icon.png" alt=""></a><a href="https://www.tiktok.com/" aria-label="TikTok"><img src="/assets/images/site/mockup/extracted/footer-tiktok-icon.png" alt=""></a><a href="mailto:contact@cyclebalance.app" aria-label="E-Mail an CycleBalance"><img src="/assets/images/site/mockup/extracted/footer-email-icon.png" alt=""></a></div></div></div>
     <nav class="footer-languages" aria-label="Sprache"><span>Sprache</span><a href="/support" hreflang="en" lang="en">English</a><a href="/de/support" hreflang="de" lang="de" aria-current="page">Deutsch</a><a href="/fr/support" hreflang="fr" lang="fr">Français</a><a href="/it/support" hreflang="it" lang="it">Italiano</a><a href="/ja/support" hreflang="ja" lang="ja">日本語</a><a href="/ko/support" hreflang="ko" lang="ko">한국어</a><a href="/nl/support" hreflang="nl" lang="nl">Nederlands</a></nav>
     <p class="copyright">&copy; 2026 CycleBalance. Alle Rechte vorbehalten.</p>
   </footer>

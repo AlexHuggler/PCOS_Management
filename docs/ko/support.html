@@ -53,7 +53,7 @@
         "name": "제 데이터는 정말 비공개로 보호되나요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "예. 건강 기록은 기본적으로 귀하의 기기에 로컬로 저장됩니다. 선택 서비스는 명확히 구분됩니다. Apple과 RevenueCat이 구매를 관리하고, 바코드 조회는 선택한 UPC/EAN 코드만 전송하며, 새로운 사진 추정은 귀하의 확인 후에만 압축된 식사 사진 한 장을 Google Gemini로 전송합니다. 이전에 검토한 식사와 정확히 일치하는 결과의 재사용은 기기 내에서 이루어집니다. CycleBalance는 건강 기록에 제3자 광고 또는 분석 SDK를 사용하지 않습니다. 캐시, 할당량 및 공급자 보관에 대한 자세한 내용은 개인정보 처리방침을 확인하세요."
+          "text": "계정은 필요하지 않습니다. 일지는 iPhone에 저장되고 Apple과 RevenueCat이 구매를 처리합니다. 업데이트에서는 외부 사진 분석과 새로운 바코드 검색이 비활성화됩니다."
         }
       },
       {
@@ -117,13 +117,14 @@
     @media(max-width:680px){.site-header{display:grid;grid-template-columns:1fr;justify-items:start;padding:18px 18px 28px}.brand span{font-size:28px}.download-pill{min-width:112px;height:30px;padding-inline:18px}.nav{margin-left:0;display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13px}.page-wrapper{padding:0 18px 36px}.page-heading h1{font-size:clamp(36px,12vw,48px)}.form-card{padding:24px 18px}.footer-grid{grid-template-columns:1fr}.footer-languages{justify-content:flex-start}}
 
   </style>
+  <link rel="stylesheet" href="/assets/garden/reading.css?v=24">
 </head>
 <body>
 
 <!-- Header -->
 <header class="site-header" aria-label="CycleBalance site header">
   <a class="brand" href="/ko/" aria-label="CycleBalance 홈"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a>
-  <nav class="nav" aria-label="기본 내비게이션"><a href="/ko/#features">기능</a><a href="/ko/#how-it-works">사용 방법</a><a href="/ko/support">PCOS 지원</a><a href="#faq">FAQ</a></nav>
+  <nav class="nav" aria-label="기본 내비게이션"><a href="/ko/#journal">기능</a><a href="/ko/#garden">사용 방법</a><a href="/ko/support">PCOS 지원</a><a href="#faq">FAQ</a></nav>
   <a class="download-pill" href="https://apps.apple.com/kr/app/cyclebalance/id6760353511">다운로드</a>
 </header>
 
@@ -176,10 +177,11 @@
       <!-- Message -->
       <div class="form-group">
         <label for="message">메시지 <span class="required">*</span></label>
-        <textarea id="message" name="message" placeholder="어떻게 도와드릴까요?" required></textarea>
+        <textarea aria-describedby="privacy-tip" id="message" name="message" placeholder="어떻게 도와드릴까요?" required></textarea>
       </div>
 
       <!-- Submit -->
+      <p id="privacy-tip" class="privacy-tip">건강 정보, 일지 내용이나 비밀번호를 입력하지 마세요. FormSubmit을 통해 지원팀에 이메일로 전송됩니다. <a href="/ko/privacy">개인정보 보호</a></p>
       <button type="submit" class="submit-btn">메시지 보내기</button>
     </form>
 
@@ -210,7 +212,7 @@
         <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
       </button>
       <div class="faq-answer">
-        <div class="faq-answer-inner">예. 건강 기록은 기본적으로 귀하의 기기에 로컬로 저장됩니다. 선택 서비스는 명확히 구분됩니다. Apple과 RevenueCat이 구매를 관리하고, 바코드 조회는 선택한 UPC/EAN 코드만 전송하며, 새로운 사진 추정은 귀하의 확인 후에만 압축된 식사 사진 한 장을 Google Gemini로 전송합니다. 이전에 검토한 식사와 정확히 일치하는 결과의 재사용은 기기 내에서 이루어집니다. CycleBalance는 건강 기록에 제3자 광고 또는 분석 SDK를 사용하지 않습니다. 캐시, 할당량 및 공급자 보관에 대한 자세한 내용은 개인정보 처리방침을 확인하세요.</div>
+        <div class="faq-answer-inner">계정은 필요하지 않습니다. 일지는 iPhone에 저장되고 Apple과 RevenueCat이 구매를 처리합니다. 업데이트에서는 외부 사진 분석과 새로운 바코드 검색이 비활성화됩니다.</div>
       </div>
     </div>
 
@@ -257,7 +259,7 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="footer-grid"><div><a class="brand" href="/ko/" aria-label="CycleBalance 홈"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a><p class="footer-tagline">나의 주기. 나의 건강. 나의 균형.</p></div><div><h3>앱</h3><ul><li><a href="/ko/#features">기능</a></li><li><a href="/ko/#how-it-works">사용 방법</a></li><li><a href="https://apps.apple.com/kr/app/cyclebalance/id6760353511">다운로드</a></li></ul></div><div><h3>지원</h3><ul><li><a href="/ko/support">PCOS 지원</a></li><li><a href="#faq">FAQ</a></li><li><a href="mailto:contact@cyclebalance.app">문의</a></li></ul></div><div><h3>법적 고지</h3><ul><li><a href="/ko/privacy">개인정보 처리방침</a></li><li><a href="/ko/terms">이용 약관</a></li></ul></div><div class="footer-cta"><a class="app-store" href="https://apps.apple.com/kr/app/cyclebalance/id6760353511" aria-label="App Store에서 CycleBalance 다운로드"><img src="/assets/images/site/download-on-the-app-store.svg" alt="App Store에서 CycleBalance 다운로드" width="136" height="45"></a><div class="socials" aria-label="연락처 링크"><a href="https://www.instagram.com/" aria-label="Instagram"><img src="/assets/images/site/mockup/extracted/footer-instagram-icon.png" alt=""></a><a href="https://www.tiktok.com/" aria-label="TikTok"><img src="/assets/images/site/mockup/extracted/footer-tiktok-icon.png" alt=""></a><a href="mailto:contact@cyclebalance.app" aria-label="CycleBalance에 이메일 보내기"><img src="/assets/images/site/mockup/extracted/footer-email-icon.png" alt=""></a></div></div></div>
+    <div class="footer-grid"><div><a class="brand" href="/ko/" aria-label="CycleBalance 홈"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a><p class="footer-tagline">나의 주기. 나의 건강. 나의 균형.</p></div><div><h3>앱</h3><ul><li><a href="/ko/#journal">기능</a></li><li><a href="/ko/#garden">사용 방법</a></li><li><a href="https://apps.apple.com/kr/app/cyclebalance/id6760353511">다운로드</a></li></ul></div><div><h3>지원</h3><ul><li><a href="/ko/support">PCOS 지원</a></li><li><a href="#faq">FAQ</a></li><li><a href="mailto:contact@cyclebalance.app">문의</a></li></ul></div><div><h3>법적 고지</h3><ul><li><a href="/ko/privacy">개인정보 처리방침</a></li><li><a href="/ko/terms">이용 약관</a></li></ul></div><div class="footer-cta"><a class="app-store" href="https://apps.apple.com/kr/app/cyclebalance/id6760353511" aria-label="App Store에서 CycleBalance 다운로드"><img src="/assets/images/site/download-on-the-app-store.svg" alt="App Store에서 CycleBalance 다운로드" width="136" height="45"></a><div class="socials" aria-label="연락처 링크"><a href="https://www.instagram.com/" aria-label="Instagram"><img src="/assets/images/site/mockup/extracted/footer-instagram-icon.png" alt=""></a><a href="https://www.tiktok.com/" aria-label="TikTok"><img src="/assets/images/site/mockup/extracted/footer-tiktok-icon.png" alt=""></a><a href="mailto:contact@cyclebalance.app" aria-label="CycleBalance에 이메일 보내기"><img src="/assets/images/site/mockup/extracted/footer-email-icon.png" alt=""></a></div></div></div>
     <nav class="footer-languages" aria-label="언어"><span>언어</span><a href="/support" hreflang="en" lang="en">English</a><a href="/de/support" hreflang="de" lang="de">Deutsch</a><a href="/fr/support" hreflang="fr" lang="fr">Français</a><a href="/it/support" hreflang="it" lang="it">Italiano</a><a href="/ja/support" hreflang="ja" lang="ja">日本語</a><a href="/ko/support" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="/nl/support" hreflang="nl" lang="nl">Nederlands</a></nav>
     <p class="copyright">&copy; 2026 CycleBalance. All rights reserved.</p>
   </footer>

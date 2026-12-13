@@ -1,0 +1,25 @@
+/* Shared palette and typography for the existing reading and support pages */
+:root{color-scheme:light;--bg:#fbf8ef;--panel:#fffefa;--panel2:#f0f4e6;--line:#d6ddd3;--line2:#b5c3b6;--text:#123525;--muted:#3c5347;--rose:#843c48;--aqua:#195736;--lav:#50365b;--gold:#88591e;--sage:#206040;--sage-dark:#133a26;--text-primary:#123525;--text-secondary:#3c5347;--text-muted:#475b50;--warm-cream:#fbf8ef;--warm-white:#fffefa;--coral:#17613a;--coral-hover:#124528}
+html,body{background:#fbf8ef;color:#123525;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+body .site-header,body .header-inner,body footer{background:#f0f4e6;border-color:#d6ddd3;color:#123525;backdrop-filter:none}
+body h1,body h2,body h3,body .page-title,body .brand,body .header-logo,body .faq-section h2,body .page-heading h1{font-family:Georgia,serif;letter-spacing:-.025em;color:#103a27;background:none;-webkit-text-fill-color:currentColor}
+body .site-header a:not(.download-pill),body .footer a,body .footer p,body .footer h4,body .footer h3,body .footer-tagline,body .copyright,body .faq-question,body .faq-answer-inner,body .form-group label,body .page-heading p,body .form-subtitle,body .email-alternative,body .footer-languages,body .footer-languages a,body .form-card p,body .footer-languages span{color:#173c29}
+body .faq-item,body .faq-question,body .form-card,body .form-group input,body .form-group textarea,body .form-group select,body .socials a,body .thank-you{background:#fffefa;color:#163b2b;border-color:#ced8cb;box-shadow:none}
+body .form-group input::placeholder,body .form-group textarea::placeholder,body .email-alternative a,body .footer a:hover{color:#395647}
+body .form-card input,body .form-card textarea,body .form-card select{color-scheme:light}
+body .download-pill,body .submit-btn{color:white;background:#154f30;box-shadow:none}
+body .brand img,body .header-logo-icon{border-radius:25%}
+body .header-logo-icon{background:transparent}
+body .section p,body .section li{line-height:1.7}
+body #garden-privacy{margin:1.5em 0 .5em}
+:focus-visible{outline:3px solid #3075a5;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body .form-card h2,body .form-card .thank-you h2,body .faq-answer-inner li,body .faq-answer-inner a,body .footer .footer-languages a[aria-current],body .footer .footer-languages a:hover{color:#123525}
+body .footer .footer-languages a[aria-current]{text-decoration:underline}
+body .site-header+.page-wrapper{padding-top:36px}
+body .form-card .privacy-tip{font:500 15px/1.55 -apple-system,BlinkMacSystemFont,sans-serif;margin:0 0 18px;color:#324c39;text-align:left}
+body .privacy-tip a{color:#124528;text-decoration:underline;text-underline-offset:3px}
+body .footer .footer-grid li,body .footer .footer-grid ul,body .footer-languages [aria-current="page"],body .form-card select option{color:#103a27}
+body .form-card select option{background:#fffefa}
+body .form-card h2, body .thank-you h2{color:#103a27;font-family:Georgia,serif}
+body .faq-question:hover,body .form-card input:focus,body .form-card textarea:focus,body .form-card select:focus{color:#103a27;background:#f0f4e6}

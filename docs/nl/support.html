@@ -53,7 +53,7 @@
         "name": "Zijn mijn gegevens echt privé?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ja. Uw gezondheidslogs blijven standaard lokaal op uw apparaat. Optionele diensten zijn duidelijk gescheiden: Apple en RevenueCat beheren aankopen, barcode-opzoeking stuurt alleen de door u gekozen UPC/EAN-code en een nieuwe Fotoschatting stuurt pas na uw bevestiging één gecomprimeerde maaltijdfoto naar Google Gemini. Exact hergebruik van een eerder beoordeelde maaltijd blijft op uw apparaat. CycleBalance gebruikt geen advertentie- of analyse-SDK’s van derden voor gezondheidslogs. Zie het Privacybeleid voor details over cache, quota en bewaartermijnen van de provider."
+          "text": "Je hebt geen account nodig. Je dagboek staat op je iPhone. Apple en RevenueCat verwerken aankopen. De update schakelt externe fotoanalyse en nieuwe barcodeverzoeken uit."
         }
       },
       {
@@ -118,13 +118,14 @@
     @media(max-width:680px){.site-header{display:grid;grid-template-columns:1fr;justify-items:start;padding:18px 18px 28px}.brand span{font-size:28px}.download-pill{min-width:112px;height:30px;padding-inline:18px}.nav{margin-left:0;display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13px}.page-wrapper{padding:0 18px 36px}.page-heading h1{font-size:clamp(36px,12vw,48px)}.form-card{padding:24px 18px}.footer-grid{grid-template-columns:1fr}.footer-languages{justify-content:flex-start}}
 
   </style>
+  <link rel="stylesheet" href="/assets/garden/reading.css?v=24">
 </head>
 <body>
 
 <!-- Header -->
 <header class="site-header" aria-label="CycleBalance site header">
   <a class="brand" href="/nl/" aria-label="CycleBalance home"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a>
-  <nav class="nav" aria-label="Hoofdnavigatie"><a href="/nl/#features">Functies</a><a href="/nl/#how-it-works">Hoe het werkt</a><a href="/nl/support">PCOS-ondersteuning</a><a href="#faq">FAQ</a></nav>
+  <nav class="nav" aria-label="Hoofdnavigatie"><a href="/nl/#journal">Functies</a><a href="/nl/#garden">Hoe het werkt</a><a href="/nl/support">PCOS-ondersteuning</a><a href="#faq">FAQ</a></nav>
   <a class="download-pill" href="https://apps.apple.com/nl/app/cyclebalance/id6760353511">Download</a>
 </header>
 
@@ -177,10 +178,11 @@
       <!-- Message -->
       <div class="form-group">
         <label for="message">Bericht <span class="required">*</span></label>
-        <textarea id="message" name="message" placeholder="Hoe kunnen wij u helpen?" required></textarea>
+        <textarea aria-describedby="privacy-tip" id="message" name="message" placeholder="Hoe kunnen wij u helpen?" required></textarea>
       </div>
 
       <!-- Submit -->
+      <p id="privacy-tip" class="privacy-tip">Deel geen gezondheidsgegevens, dagboeknotities of wachtwoorden. FormSubmit stuurt je bericht per e-mail naar ons supportteam. <a href="/nl/privacy">Privacy</a></p>
       <button type="submit" class="submit-btn">Bericht verzenden</button>
     </form>
 
@@ -211,7 +213,7 @@
         <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
       </button>
       <div class="faq-answer">
-        <div class="faq-answer-inner">Ja. Uw gezondheidslogs blijven standaard lokaal op uw apparaat. Optionele diensten zijn duidelijk gescheiden: Apple en RevenueCat beheren aankopen, barcode-opzoeking stuurt alleen de door u gekozen UPC/EAN-code en een nieuwe Fotoschatting stuurt pas na uw bevestiging één gecomprimeerde maaltijdfoto naar Google Gemini. Exact hergebruik van een eerder beoordeelde maaltijd blijft op uw apparaat. CycleBalance gebruikt geen advertentie- of analyse-SDK’s van derden voor gezondheidslogs. Zie het Privacybeleid voor details over cache, quota en bewaartermijnen van de provider.</div>
+        <div class="faq-answer-inner">Je hebt geen account nodig. Je dagboek staat op je iPhone. Apple en RevenueCat verwerken aankopen. De update schakelt externe fotoanalyse en nieuwe barcodeverzoeken uit.</div>
       </div>
     </div>
 
@@ -258,7 +260,7 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="footer-grid"><div><a class="brand" href="/nl/" aria-label="CycleBalance home"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a><p class="footer-tagline">Uw cyclus. Uw gezondheid. Uw balans.</p></div><div><h3>App</h3><ul><li><a href="/nl/#features">Functies</a></li><li><a href="/nl/#how-it-works">Hoe het werkt</a></li><li><a href="https://apps.apple.com/nl/app/cyclebalance/id6760353511">Download</a></li></ul></div><div><h3>Ondersteuning</h3><ul><li><a href="/nl/support">PCOS-ondersteuning</a></li><li><a href="#faq">FAQ</a></li><li><a href="mailto:contact@cyclebalance.app">Contact</a></li></ul></div><div><h3>Juridisch</h3><ul><li><a href="/nl/privacy">Privacybeleid</a></li><li><a href="/nl/terms">Gebruiksvoorwaarden</a></li></ul></div><div class="footer-cta"><a class="app-store" href="https://apps.apple.com/nl/app/cyclebalance/id6760353511" aria-label="Download CycleBalance in de App Store"><img src="/assets/images/site/download-on-the-app-store.svg" alt="Download CycleBalance in de App Store" width="136" height="45"></a><div class="socials" aria-label="Contactlinks"><a href="https://www.instagram.com/" aria-label="Instagram"><img src="/assets/images/site/mockup/extracted/footer-instagram-icon.png" alt=""></a><a href="https://www.tiktok.com/" aria-label="TikTok"><img src="/assets/images/site/mockup/extracted/footer-tiktok-icon.png" alt=""></a><a href="mailto:contact@cyclebalance.app" aria-label="E-mail CycleBalance"><img src="/assets/images/site/mockup/extracted/footer-email-icon.png" alt=""></a></div></div></div>
+    <div class="footer-grid"><div><a class="brand" href="/nl/" aria-label="CycleBalance home"><img src="/assets/images/site/cyclebalance-app-icon-96.png" alt=""><span>CycleBalance</span></a><p class="footer-tagline">Uw cyclus. Uw gezondheid. Uw balans.</p></div><div><h3>App</h3><ul><li><a href="/nl/#journal">Functies</a></li><li><a href="/nl/#garden">Hoe het werkt</a></li><li><a href="https://apps.apple.com/nl/app/cyclebalance/id6760353511">Download</a></li></ul></div><div><h3>Ondersteuning</h3><ul><li><a href="/nl/support">PCOS-ondersteuning</a></li><li><a href="#faq">FAQ</a></li><li><a href="mailto:contact@cyclebalance.app">Contact</a></li></ul></div><div><h3>Juridisch</h3><ul><li><a href="/nl/privacy">Privacybeleid</a></li><li><a href="/nl/terms">Gebruiksvoorwaarden</a></li></ul></div><div class="footer-cta"><a class="app-store" href="https://apps.apple.com/nl/app/cyclebalance/id6760353511" aria-label="Download CycleBalance in de App Store"><img src="/assets/images/site/download-on-the-app-store.svg" alt="Download CycleBalance in de App Store" width="136" height="45"></a><div class="socials" aria-label="Contactlinks"><a href="https://www.instagram.com/" aria-label="Instagram"><img src="/assets/images/site/mockup/extracted/footer-instagram-icon.png" alt=""></a><a href="https://www.tiktok.com/" aria-label="TikTok"><img src="/assets/images/site/mockup/extracted/footer-tiktok-icon.png" alt=""></a><a href="mailto:contact@cyclebalance.app" aria-label="E-mail CycleBalance"><img src="/assets/images/site/mockup/extracted/footer-email-icon.png" alt=""></a></div></div></div>
     <nav class="footer-languages" aria-label="Taal"><span>Taal</span><a href="/support" hreflang="en" lang="en">English</a><a href="/de/support" hreflang="de" lang="de">Deutsch</a><a href="/fr/support" hreflang="fr" lang="fr">Français</a><a href="/it/support" hreflang="it" lang="it">Italiano</a><a href="/ja/support" hreflang="ja" lang="ja">日本語</a><a href="/ko/support" hreflang="ko" lang="ko">한국어</a><a href="/nl/support" hreflang="nl" lang="nl" aria-current="page">Nederlands</a></nav>
     <p class="copyright">&copy; 2026 CycleBalance. Alle rechten voorbehouden.</p>
   </footer>
