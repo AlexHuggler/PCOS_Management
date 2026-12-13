@@ -338,15 +338,15 @@
 <div class="page-wrapper">
       <h1 class="page-title">Privacy Policy</h1>
       <p class="effective-date">Last updated: December 13, 2026</p>
-      <div class="section"><p>This policy covers CycleBalance 1.1.1 and earlier versions. Changes identified as applying to 1.1.1 take effect when you install that version. Earlier versions may offer different optional features, described below.</p>
+      <div class="section"><p>This policy covers CycleBalance through 1.1.2. Only versions starting with 1.1.2 offer the optional Apple Ads check. Older versions may have different features as described below.</p>
 <p><strong>The short version</strong></p>
 <ul>
 <li>Your health logs are stored on your iPhone and are never sent to us. We cannot see them.</li>
-<li>There is no account and no advertising. We do not sell personal data or share it for advertising.</li>
+<li>No account or in-app ads. Measuring which App Store ads lead to subscriptions is optional and off by default. We never sell personal data.</li>
 <li>Apple Health access is optional and read-only.</li>
 <li>Purchases are processed by Apple. RevenueCat checks your subscription using a random ID created by the App and your device's vendor identifier, never your name or email.</li>
-<li>In 1.1.1, no custom app-usage events are sent.</li>
-<li>New barcode lookups are paused in 1.1.1. Manual meal entry and previously saved food information remain available.</li>
+<li>In 1.1.1–1.1.2, no custom app-usage events are sent.</li>
+<li>New barcode lookups are paused in 1.1.1–1.1.2. Manual meal entry and previously saved food information remain available.</li>
 </ul></div>
 
 
@@ -359,7 +359,7 @@
 <p>Everything you log in the App is stored locally on your device, including cycle dates, check-ins, symptoms, mood and energy, ovulation tests and temperatures, pregnancy or postpartum details, medications and supplements, meals and glucose readings, notes, and photos in your private photo journal. This data is protected by iOS Data Protection and app sandboxing. It is not sent to us or to any server we operate, and we have no way to access it.</p>
 <p>Reminders (a gentle daily check-in, a period heads-up and supplement reminders) are scheduled on your device.</p>
 <p>If you back up your iPhone with iCloud or a computer, Apple's backup may include App data under your own Apple settings. We cannot access those backups.</p>
-<h3 id="garden-privacy">1.1.1 · Pocket Garden and Apple Watch</h3>
+<h3 id="garden-privacy">1.1.1–1.1.2 · Pocket Garden and Apple Watch</h3>
 <p>The garden grows from your entries on your iPhone. If you use a paired Apple Watch, the app sends your garden choice to it. When you confirm a check-in, Apple’s WatchConnectivity delivers the time, mood or symptom and intensity, and a random request ID to your paired iPhone. Delivery can be queued offline. The watch keeps the garden setting and pending ID, and the phone remembers up to 64 IDs to prevent duplicates. Journal data stays out of subscription and advertising services.</p>
 <p>The app requests that iOS exclude the local journal database, app photos and recovery copies from device backups. Preferences and older backups may still contain personal information. Save a private export before switching phones. Delete All Data removes the journal, local recovery copies, profile name and app photos. It cannot remove files you shared, earlier device backups or Apple Health originals, and it does not cancel a subscription.</p>
 </div>
@@ -369,31 +369,35 @@
 </div>
 <div class="section">
 <h2>4. Purchases (Apple and RevenueCat)</h2>
-<p>Subscriptions are processed by Apple. We never receive your payment card details. To check which features you have unlocked and to process purchases and restores, the App uses RevenueCat, Inc. RevenueCat receives a random app user ID created by the App (not your name or email); your device's vendor identifier (an ID that iOS assigns to our apps on your device, which is not the advertising identifier); your purchase and receipt information; and basic device and app information (such as device model, iOS version, app version, language and App Store country). Connections expose your IP address to RevenueCat. Its customer documentation describes deriving and retaining a country from that address, separately from your App Store country. RevenueCat also retains first and last connection times and the billing and technical information described above, linked to its customer ID. We do not receive your precise location or use GPS. RevenueCat describes discarding the raw IP after country derivation; this does not specify retention for every technical or security log. We use it only to provide and manage subscriptions (including RevenueCat's reports on how many people subscribe, renew or cancel), never for advertising or to track you across other companies' apps and websites. RevenueCat does not receive your health data. See RevenueCat's privacy policy at <a href="https://www.revenuecat.com/privacy-policy">revenuecat.com/privacy-policy</a>.</p>
+<p>Subscriptions are processed by Apple. We never receive your payment card details. To check which features you have unlocked and to process purchases and restores, the App uses RevenueCat, Inc. RevenueCat receives a random app user ID created by the App (not your name or email); your device's vendor identifier (an ID that iOS assigns to our apps on your device, which is not the advertising identifier); your purchase and receipt information; and basic device and app information (such as device model, iOS version, app version, language and App Store country). Connections expose your IP address to RevenueCat. Its customer documentation describes deriving and retaining a country from that address, separately from your App Store country. RevenueCat also retains first and last connection times and the billing and technical information described above, linked to its customer ID. We do not receive your precise location or use GPS. RevenueCat describes discarding the raw IP after country derivation; this does not specify retention for every technical or security log. We use this information to provide and manage subscriptions (including RevenueCat's reports on how many people subscribe, renew or cancel) and, with your permission, to measure our own Apple Ads as described below. RevenueCat does not receive your health data. See RevenueCat's privacy policy at <a href="https://www.revenuecat.com/privacy-policy">revenuecat.com/privacy-policy</a>.</p>
 
 <p><a href="https://www.revenuecat.com/dpa">RevenueCat’s data processing agreement</a>.</p>
+<h3 id="apple-ads">1.1.2 · Apple Ads measurement</h3>
+<p>During setup or later in Settings, open “Apple Ads measurement” and choose “Share once” to help us learn which ads lead to paid subscriptions. Skipping or closing the screen leaves measurement off. Access and prices stay the same.</p>
+<p>Only at your request, the app sends a short-lived Apple AdServices token to RevenueCat. RevenueCat asks Apple for a standard attribution result. If there is a match, available campaign, ad group, ad, keyword, placement and country or region details may be linked to your random customer ID and purchase history, including later trial conversions and renewals. Your journal, Apple Watch entries and Apple Health data are excluded.</p>
+<p>The app remembers that you requested the check. Delivery may retry during the same session. This choice does not authorize future checks. RevenueCat may keep the result with your subscription record for campaign reporting. Deleting local entries does not delete that record. To withdraw consent or request deletion, email <a href="mailto:contact@cyclebalance.app">contact@cyclebalance.app</a>. We remove data when no longer needed, subject to legal retention requirements.</p>
 </div>
 <div class="section">
 <h2>5. Food product information</h2>
-<p>In version 1.1.1, new in-app barcode lookups are paused. You can enter meals manually and keep using previously saved product information, with its source and licence credits. Earlier versions may still send a barcode and technical request information, including an IP address, to Open Food Facts when you choose a lookup. Your health records and meal diary are not included in that request. If you open a product-source link, your browser visits Open Food Facts and the product code is included in the URL. See the <a href="https://world.openfoodfacts.org/privacy">Open Food Facts privacy policy</a> for its processing practices.</p>
+<p>In versions 1.1.1–1.1.2, new in-app barcode lookups are paused. You can enter meals manually and keep using previously saved product information, with its source and licence credits. Earlier versions may still send a barcode and technical request information, including an IP address, to Open Food Facts when you choose a lookup. Your health records and meal diary are not included in that request. If you open a product-source link, your browser visits Open Food Facts and the product code is included in the URL. See the <a href="https://world.openfoodfacts.org/privacy">Open Food Facts privacy policy</a> for its processing practices.</p>
 </div>
 <div class="section">
 <h2>6. App events and subscription service activity</h2>
-<p>In 1.1.1, no custom app-usage events are sent. CycleBalance has no app-usage analytics SDK and sends no custom usage events. RevenueCat records the subscription and connection activity described above. Your health logs are not used for these reports.</p>
+<p>In 1.1.1–1.1.2, no custom app-usage events are sent. CycleBalance has no app-usage analytics SDK and sends no custom usage events. RevenueCat records the subscription and connection activity described above. Your health logs are not used for these reports.</p>
 <p>If you have chosen in your iPhone settings to share analytics with app developers, Apple may give us crash reports and aggregated statistics, such as numbers of installs and sessions, through App Store Connect. Apple decides what these contain and handles them under its own privacy policy. You can change this at any time in iPhone Settings &gt; Privacy &amp; Security &gt; Analytics &amp; Improvements.</p>
 </div>
 <div class="section">
 <h2>7. What we do not do</h2>
 <ul>
 <li>No account or sign-up.</li>
-<li>No advertising, ad networks or data brokers.</li>
-<li>No sale of personal data, and no sharing for advertising.</li>
-<li>In 1.1.1, no uploading of your photos.</li>
+<li>No in-app ads or data brokers. We do not use your journal or health data for advertising.</li>
+<li>No sale of personal data, use of the advertising identifier (IDFA) or tracking across other companies’ apps or websites.</li>
+<li>In 1.1.1–1.1.2, no uploading of your photos.</li>
 </ul>
 </div>
 <div class="section">
 <h2>8. Features not currently offered</h2>
-<p>In version 1.1.1, AI meal photo estimation is disabled and meal photos are not sent for analysis. Earlier versions of this policy described an optional Photo Estimate workflow. In an earlier version or test build that offers it, a fresh estimate requires confirmation before a compressed meal photo and technical request information are sent through CycleBalance’s meal-analysis service to Google Gemini. This is separate from your saved health diary and local reuse of a previously reviewed meal. Disabling the feature does not establish that records from earlier requests have been deleted. Contact us about the handling or retention of an earlier request; this update does not extend any previously stated retention period.</p>
+<p>In versions 1.1.1–1.1.2, AI meal photo estimation is disabled and meal photos are not sent for analysis. Earlier versions of this policy described an optional Photo Estimate workflow. In an earlier version or test build that offers it, a fresh estimate requires confirmation before a compressed meal photo and technical request information are sent through CycleBalance’s meal-analysis service to Google Gemini. This is separate from your saved health diary and local reuse of a previously reviewed meal. Disabling the feature does not establish that records from earlier requests have been deleted. Contact us about the handling or retention of an earlier request; this update does not extend any previously stated retention period.</p>
 </div>
 <div class="section">
 <h2>9. Exports and reports you share</h2>
@@ -408,7 +412,7 @@
 </div>
 <div class="section">
 <h2>11. Your rights</h2>
-<p>You control locally stored health logs through the App, its export and deletion tools, and your device settings. For information we or our service providers hold, such as support messages or subscription records, you may contact <a href="mailto:contact@cyclebalance.app">contact@cyclebalance.app</a> to request access, correction or deletion. Depending on applicable law, you may also have rights to portability, restriction, objection, withdrawal of consent and a complaint to a supervisory authority. These rights may arise under EU or UK GDPR, Swiss data protection law, or California law where applicable. We respond within the time required by applicable law and may need to verify your request. Our legal bases, where required, include performance of a contract for purchased features and legitimate interests in responding to support requests and administering subscriptions. We do not sell personal information or share it for advertising.</p>
+<p>You control locally stored health logs through the App, its export and deletion tools, and your device settings. For information we or our service providers hold, such as support messages or subscription records, you may contact <a href="mailto:contact@cyclebalance.app">contact@cyclebalance.app</a> to request access, correction or deletion. Depending on applicable law, you may also have rights to portability, restriction, objection, withdrawal of consent and a complaint to a supervisory authority. These rights may arise under EU or UK GDPR, Swiss data protection law, or California law where applicable. We respond within the time required by applicable law and may need to verify your request. Our legal bases, where required, include performance of a contract for purchased features and legitimate interests in responding to support requests and administering subscriptions. We rely on your consent for optional Apple Ads measurement. We do not sell personal information or share it for cross-context behavioral advertising.</p>
 </div>
 <div class="section">
 <h2>12. International transfers</h2>
