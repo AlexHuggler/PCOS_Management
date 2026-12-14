@@ -1,3 +1,29 @@
+// Carry only the social channel from a tagged landing page. Never forward
+// click IDs, user-entered parameters or the original URL to the App Store.
+function setCampaignLinks() {
+  const sources = new URLSearchParams(location.search).getAll('utm_source');
+  if (sources.length !== 1) return;
+  const channel = new Map([
+    ['ig', 'instagram'], ['instagram', 'instagram'],
+    ['tt', 'tiktok'], ['tiktok', 'tiktok'],
+    ['fb', 'facebook'], ['facebook', 'facebook'],
+    ['yt', 'youtube'], ['youtube', 'youtube']
+  ]).get(sources[0].toLowerCase());
+  if (!channel) return;
+
+  for (const link of document.querySelectorAll('a[href="https://apps.apple.com/app/id6760353511"]')) {
+    link.href = `https://apps.apple.com/app/apple-store/id6760353511?pt=128493481&ct=cb111_${channel}&mt=8`;
+    link.referrerPolicy = 'no-referrer';
+  }
+  for (const link of document.querySelectorAll('.languages a[hreflang]')) {
+    const localized = new URL(link.href);
+    if (localized.origin !== location.origin) continue;
+    localized.searchParams.set('utm_source', channel);
+    link.href = localized.href;
+  }
+}
+setCampaignLinks();
+
 const scene = document.querySelector('.scene');
 const preview = scene.querySelector('img');
 const options = Array.from(document.querySelectorAll('.swatches button'));
