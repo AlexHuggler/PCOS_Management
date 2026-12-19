@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>CycleBalance for iPhone</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 25%,#e2efd5,transparent 65%),#faf8ef;color:#163c30;text-align:center;font:16px/1.5 system-ui,sans-serif}main{max-width:26rem;padding:24px}img{width:min(74vw,255px);height:auto}h1{font:clamp(35px,10vw,49px) Georgia,serif;letter-spacing:-.05em;margin:.05em 0}p{margin:.6rem 0 1.65rem}a{display:inline-block;background:#154f3e;color:white;text-decoration:none;border-radius:14px;font-weight:600;padding:15px 24px}a:focus-visible{outline:3px solid #b05238;outline-offset:4px}
+</style>
+</head>
+<body>
+<main>
+<img src="/assets/garden/blossom-small.webp" alt="">
+<h1>CycleBalance</h1>
+<p id="status">Your pocket garden is waiting.</p>
+<a id="download" href="https://apps.apple.com/app/id6760353511" rel="noreferrer">View on the App Store ↗</a>
+</main>
+<script>
+(() => {
+  // Each published number represents one placement. Discard tracking parameters
+  // and never interpret input as a destination. A typo should not credit a peer.
+  const tags = location.search.slice(1).split('&').filter(part => /^[0-9]+$/.test(part));
+  if (tags.length !== 1 || !/^[1-9][0-9]{3,5}$/.test(tags[0])) return;
+  const code = tags[0];
+  const check = [...code].reverse().reduce((n, c, i) => n + Number(c) * (i % 2 ? 3 : 1), 0);
+  if (check % 10 !== 0) return;
+  const link = document.getElementById('download');
+  link.href = 'https://apps.apple.com/app/apple-store/id6760353511?pt=128493481&ct=cbv' + code + '&mt=8';
+  document.getElementById('status').textContent = 'Opening the App Store…';
+  location.replace(link.href);
+})();
+</script>
+</body>
+</html>
