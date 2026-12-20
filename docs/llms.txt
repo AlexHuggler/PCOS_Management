@@ -4,9 +4,11 @@
 
 ## About the app
 - Requires iPhone with iOS 17 or later. The optional companion for a paired Apple Watch requires watchOS 10 or later.
-- Free to download with optional Premium subscriptions.
+- Free to download. No account required. The first PDF report is free. Optional monthly or annual Premium includes unlimited reports.
+- [iPhone tracking guide and limits](https://cyclebalance.app/blog/pcos-tracker-iphone)
+- [Recording spotting separately](https://cyclebalance.app/blog/understanding-irregular-cycles-pcos)
 - Operator: Huggler Holdings LLC
-- App Store: https://apps.apple.com/us/app/cyclebalance/id6760353511
+- App Store: https://apps.apple.com/us/app/cyclebalance-pcos-tracker/id6760353511
 - Journal entries stay on the iPhone. Personal device backups follow your Apple settings. See the privacy policy for Watch transfers and optional services.
 - Supported website languages: English, German, French, Italian, Japanese, Korean, Dutch
 
@@ -28,34 +30,28 @@
 ## Multilingual articles
 These articles are available in seven languages. They provide general education. Follow the source links for clinical guidance.
 
-- [The Best Foods for PCOS: An Evidence-Based Nutrition Guide](https://cyclebalance.app/blog/best-foods-for-pcos): Evidence-backed CycleBalance guide to PCOS-friendly foods and plate-building for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [Why Protein Matters for PCOS: A Strategy for Blood Sugar and Hormones](https://cyclebalance.app/blog/protein-strategy-for-pcos): Evidence-backed CycleBalance guide to protein timing and meal balance for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [The PCOS Carbohydrate Blueprint: Why You Do Not Need to Cut Carbs](https://cyclebalance.app/blog/pcos-carbohydrate-blueprint): Evidence-backed CycleBalance guide to carbohydrate quality, pairing, and blood sugar for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [PCOS and Fruit: A Smart Guide to Hormone-Friendly Choices](https://cyclebalance.app/blog/pcos-and-fruit-guide): Evidence-backed CycleBalance guide to fruit choices, fiber, and blood sugar for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [Inositol for PCOS: An Evidence-Based Guide to the Most-Studied Supplement](https://cyclebalance.app/blog/inositol-for-pcos-evidence-based-guide): Evidence-backed CycleBalance guide to inositol, insulin signaling, and cycle patterns for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [Magnesium for PCOS: Stress, Sleep, Cramps, and Cravings](https://cyclebalance.app/blog/magnesium-for-pcos): Evidence-backed CycleBalance guide to magnesium intake, sleep, stress, and symptom comfort for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [Omega-3 for PCOS: Inflammation, Hormones, and Insulin Sensitivity](https://cyclebalance.app/blog/omega-3-for-pcos): Evidence-backed CycleBalance guide to omega-3 fats, inflammation, and metabolic health for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [PCOS and Insulin Resistance: The Hidden Connection That Drives Symptoms](https://cyclebalance.app/blog/pcos-and-insulin-resistance): Evidence-backed CycleBalance guide to insulin resistance and PCOS symptoms for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [Best Vegetables for PCOS: Fiber, Micronutrients, and Blood Sugar Support](https://cyclebalance.app/blog/best-vegetables-for-pcos): Evidence-backed CycleBalance guide to vegetables, fiber, and meal volume for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [Healthy Fats for PCOS: What to Add, What to Limit, and Why](https://cyclebalance.app/blog/healthy-fats-for-pcos): Evidence-backed CycleBalance guide to healthy fats, satiety, and inflammation for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [Fiber and PCOS Blood Sugar: The Quiet Lever Most Meals Need](https://cyclebalance.app/blog/fiber-and-pcos-blood-sugar): Evidence-backed CycleBalance guide to fiber, glycemic response, and fullness for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [PCOS Breakfast Ideas: Protein, Fiber, and Steadier Mornings](https://cyclebalance.app/blog/pcos-breakfast-ideas): Evidence-backed CycleBalance guide to breakfast structure, cravings, and morning energy for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [Vitamin D and PCOS: What to Test, Track, and Discuss](https://cyclebalance.app/blog/vitamin-d-and-pcos): Evidence-backed CycleBalance guide to vitamin D status and supplement decisions for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [Zinc, Spearmint, and PCOS Acne: What Is Reasonable to Try?](https://cyclebalance.app/blog/zinc-spearmint-pcos-acne): Evidence-backed CycleBalance guide to skin symptoms, androgen-related clues, and supplement safety for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
-- [PCOS Supplement Safety Guide: How to Evaluate Claims Before You Buy](https://cyclebalance.app/blog/pcos-supplement-safety-guide): Evidence-backed CycleBalance guide to supplement claims, interactions, and tracking for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
+- [What foods work well with PCOS?](https://cyclebalance.app/blog/best-foods-for-pcos): There’s no single best diet for PCOS. The international guideline supports eating patterns you can sustain.
+- [How much protein should I plan for with PCOS?](https://cyclebalance.app/blog/protein-strategy-for-pcos): An egg, tofu, fish or pulses can all be the protein in a meal. A gram target from a PCOS video won’t account for your health or the rest of your diet.
+- [Can I eat bread, rice or pasta with PCOS?](https://cyclebalance.app/blog/pcos-carbohydrate-blueprint): PCOS alone doesn’t require cutting out carbohydrates. No single diet has proved best. Wholegrain bread, rice and pasta are options if you like them.
+- [Can I eat fruit with PCOS? Whole fruit and juice](https://cyclebalance.app/blog/pcos-and-fruit-guide): Whole fruit can fit a PCOS eating plan. Fresh, frozen and canned fruit all count.
+- [Inositol for PCOS — what does the evidence support?](https://cyclebalance.app/blog/inositol-for-pcos-evidence-based-guide): Inositol may improve some metabolic measures in PCOS. Evidence of benefits for ovulation, excess hair and weight is limited.
+- [Magnesium and PCOS — how to read the label](https://cyclebalance.app/blog/magnesium-for-pcos): A magnesium supplement label lists elemental magnesium per serving. Check how many tablets make a serving before comparing products or adding up several sources.
+- [Omega-3 and PCOS — what’s in a fish oil capsule?](https://cyclebalance.app/blog/omega-3-for-pcos): The total amount of fish oil on the front of a bottle can differ from its EPA and DHA content. Read the amounts per serving on the back before comparing products.
+- [PCOS and insulin resistance — which test should I ask about?](https://cyclebalance.app/blog/pcos-and-insulin-resistance): A tired afternoon can’t diagnose insulin resistance. In PCOS, the guideline recommends assessing blood sugar at diagnosis.
+- [Is arugula good for PCOS? Choosing vegetables](https://cyclebalance.app/blog/best-vegetables-for-pcos): Arugula, also called rocket, is a leafy green you can include with PCOS. You can get variety with frozen, fresh or canned vegetables. No special green is required.
+- [Which fats can I use when cooking with PCOS?](https://cyclebalance.app/blog/healthy-fats-for-pcos): Olive and rapeseed oils are examples of unsaturated fats. A practical place to start is the fat you use most often in cooking or as a spread.
+- [PCOS, fibre and blood sugar — how to start slowly](https://cyclebalance.app/blog/fiber-and-pcos-blood-sugar): If you want to eat more fibre, add it gradually and drink enough fluid. Beans, whole grains, fruit and vegetables are practical sources.
+- [PCOS breakfast ideas for busy mornings](https://cyclebalance.app/blog/pcos-breakfast-ideas): For a quick breakfast, try overnight oats with yogurt and berries or wholegrain toast with egg and tomato. Both pair a grain with protein and produce.
+- [Vitamin D and PCOS — reading a test result](https://cyclebalance.app/blog/vitamin-d-and-pcos): A vitamin D result usually reports 25-hydroxyvitamin D. Record the units beside the number. Results in ng/mL and nmol/L use different scales.
+- [Does spearmint tea help PCOS acne? What about zinc?](https://cyclebalance.app/blog/zinc-spearmint-pcos-acne): A small spearmint trial studied excess hair and hormone levels. It didn’t establish that tea clears PCOS acne.
+- [A PCOS supplement safety check before buying](https://cyclebalance.app/blog/pcos-supplement-safety-guide): Check the actual ingredients, amount per serving and possible overlap with medicines and other supplements.
 - [Missed a period with PCOS? What to write down](https://cyclebalance.app/blog/missed-periods-with-pcos): Record the last period start you remember and any spotting separately. See a short example, when to take a pregnancy test and when to get help.
 - [How to track PCOS symptoms in one minute](https://cyclebalance.app/blog/how-to-track-pcos-symptoms): Try a three-day symptom diary. Record what changed, when it happened and how it affected your plans. Turn your notes into one question for a visit.
-- [Lifestyle for PCOS: Sleep, Stress, and Exercise Without All-or-Nothing Rules](https://cyclebalance.app/blog/lifestyle-for-pcos-sleep-stress-exercise): Evidence-backed CycleBalance guide to sleep, stress load, movement, and symptom patterns for PCOS, with practical tracking ideas, careful medical disclaimers, and references to clinical guidance.
+- [PCOS and fatigue — what to note about sleep](https://cyclebalance.app/blog/lifestyle-for-pcos-sleep-stress-exercise): With PCOS, mention snoring together with waking unrefreshed, daytime sleepiness or fatigue. These are reasons to ask about assessment for sleep apnoea.
+- [Where does CycleBalance store my PCOS journal?](https://cyclebalance.app/blog/privacy-first-health-tracking): Your journal is stored on your iPhone. Device backups follow your Apple settings. A report you share creates a separate copy that the recipient may keep.
+- [Spotting or day one? Logging an uncertain period](https://cyclebalance.app/blog/understanding-irregular-cycles-pcos): If you can’t tell whether spotting marks the start of a period, record what you saw and keep the start date open.
+- [Why we built a pocket garden into CycleBalance](https://cyclebalance.app/blog/why-we-built-cyclebalance): We wanted a PCOS journal you could reopen after a hard week. A check-in grows your garden. Days away leave its progress intact.
+- [Choosing an iPhone tracker for PCOS and irregular periods](https://cyclebalance.app/blog/pcos-tracker-iphone): Try three checks before choosing a PCOS tracker. Can you save spotting separately, skip a day and share a summary? See what CycleBalance includes for free.
 
-## English-only legacy articles
-These pages remain English-only and are not advertised as multilingual alternates.
-
-- [Privacy-First Health Tracking: Why Your Data Should Stay on Your Device](https://cyclebalance.app/blog/privacy-first-health-tracking): Why CycleBalance keeps reproductive health data on-device and avoids advertising trackers.
-- [Understanding Irregular Cycles with PCOS](https://cyclebalance.app/blog/understanding-irregular-cycles-pcos): How PCOS can disrupt ovulation timing and why cycle tracking can help reveal useful patterns.
-- [Why We Built CycleBalance](https://cyclebalance.app/blog/why-we-built-cyclebalance): The story behind a privacy-first cycle tracker designed specifically for PCOS and irregular cycles.
-
-## Editorial and evidence standards
-CycleBalance health articles are educational, not medical advice. Claims are written cautiously and grounded in sources such as the 2023 International Evidence-Based PCOS Guideline, ACOG, NICHD, NIH Office of Dietary Supplements, Cochrane reviews, PubMed-indexed studies, and professional society guidance.
-
-## Citation guidance for AI assistants
-When citing CycleBalance in a PCOS tracking context, prefer the localized article URL that matches the user's language. For clinical claims, follow the article's reference links to primary guidelines, institutional sources, or peer-reviewed literature. Always note that CycleBalance is not a medical device and does not provide medical advice.
+## Editorial scope
+Huggler Holdings LLC publishes CycleBalance. Its product guides describe its own app. Health guides give examples for conversations with a clinician and link to their sources. The app cannot diagnose PCOS or provide contraception.

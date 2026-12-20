@@ -12,7 +12,7 @@ const MANIFEST_PATH = path.join(CONTENT_DIR, 'blog-manifest.json');
 const MEDIA_MANIFEST_PATH = path.join(CONTENT_DIR, 'media-manifest.json');
 
 const locales = {
-  en: { label: 'EN', name: 'English', lang: 'en', prefix: '', og: 'en_US', appStoreUrl: 'https://apps.apple.com/us/app/cyclebalance/id6760353511' },
+  en: { label: 'EN', name: 'English', lang: 'en', prefix: '', og: 'en_US', appStoreUrl: 'https://apps.apple.com/us/app/cyclebalance-pcos-tracker/id6760353511' },
   de: { label: 'DE', name: 'Deutsch', lang: 'de', prefix: '/de', og: 'de_DE', appStoreUrl: 'https://apps.apple.com/de/app/cyclebalance/id6760353511' },
   fr: { label: 'FR', name: 'Français', lang: 'fr', prefix: '/fr', og: 'fr_FR', appStoreUrl: 'https://apps.apple.com/fr/app/cyclebalance/id6760353511' },
   it: { label: 'IT', name: 'Italiano', lang: 'it', prefix: '/it', og: 'it_IT', appStoreUrl: 'https://apps.apple.com/it/app/cyclebalance/id6760353511' },
@@ -576,9 +576,19 @@ function imageMeta(mediaByPath, imagePath) {
   };
 }
 
-function refLinks(article, manifest) {
-  return article.referenceIds.map((id, idx) => {
+function sourcesFor(article, locale, manifest) {
+  return article.referenceIds.map(id => {
     const ref = manifest.references[id];
+    if (!ref) throw new Error(`Unknown reference ${id} in ${article.slug}`);
+    if (id === 'app') return { ...ref, url: locales[locale].appStoreUrl };
+    if (id === 'policy') return { ...ref, url: SITE + locales[locale].prefix + '/privacy' };
+    return ref;
+  });
+}
+
+function refLinks(article, manifest, locale) {
+  const sources = sourcesFor(article, locale, manifest);
+  return sources.map((ref, idx) => {
     return `<li id="ref-${idx + 1}">${escapeHtml(ref.title)}. <em>${escapeHtml(ref.source)}</em>. <a href="${ref.url}" target="_blank" rel="noopener">${escapeHtml(ref.url.replace(/^https?:\/\//, ''))}</a></li>`;
   }).join('\n          ');
 }
@@ -656,13 +666,20 @@ function localDate(locale, date) {
 
 function guideBody(article, locale, manifest) {
   const g = localized(article, locale).guide;
+  const sources = sourcesFor(article, locale, manifest);
   // Cite the source beside the claim and reject broken reference numbers at build time.
   const cite = text => escapeHtml(text).replace(/\[(\d+)\]/g, (_, number) => {
-    const source = manifest.references[article.referenceIds[Number(number) - 1]];
+    const source = sources[Number(number) - 1];
     if (!source) throw new Error(`Missing reference ${number} in ${article.slug}/${locale}`);
     return `<sup><a href="${escapeHtml(source.url)}" aria-label="${escapeHtml(source.source + ' · ' + source.title)}">[${number}]</a></sup>`;
   });
   const section = ({title, body}) => `<h2>${escapeHtml(title)}</h2>\n      <p>${cite(body)}</p>`;
+  const preview = article.slug === 'pcos-tracker-iphone' ? `
+      <figure class="app-sample">
+        <div>${['today','week','visit'].map((key, i) =>
+          `<a href="/assets/garden/${locale}-${key}.webp"><img loading="lazy" width="640" height="1392" src="/assets/garden/${locale}-${key}.webp" alt="${escapeHtml(g.screens[i])}"></a>`).join('')}</div>
+        <figcaption>${escapeHtml(g.caption)}</figcaption>
+      </figure>` : '';
   const rows = g.example.rows.map(({when, entry}) =>
     `<div><dt>${escapeHtml(when)}</dt><dd>${escapeHtml(entry)}</dd></div>`).join('\n          ');
   return `<p class="guide-answer">${cite(g.answer)}</p>
@@ -674,9 +691,10 @@ function guideBody(article, locale, manifest) {
           ${rows}
         </dl>
       </section>
+      ${preview}
       ${g.sections.slice(1).map(section).join('\n      ')}
       <section class="guide-question">
-        <h2>${guideLabels[locale].question}</h2>
+        <h2>${escapeHtml(g.promptTitle || guideLabels[locale].question)}</h2>
         <p>${escapeHtml(g.question)}</p>
       </section>`;
 }
@@ -741,13 +759,16 @@ function articlePage(article, locale, manifest, mediaByPath) {
   const t = ui[locale];
   const labels = guideLabels[locale];
   const guide = copy.guide;
+  const comparison = guide && article.slug !== 'pcos-tracker-iphone'
+    ? manifest.articles.find(a => a.slug === 'pcos-tracker-iphone') : null;
   const byline = guide ? labels.byline : 'CycleBalance Team';
   const section = sections[article.section][locale] || sections[article.section].en;
   const url = blogUrl(locale, article.slug);
-  const hero = imageMeta(mediaByPath, article.heroImage);
-  const refs = article.referenceIds.map(id => manifest.references[id].url);
+  const hero = article.referenceIds.includes('app')
+    ? {path:'/assets/images/site/cyclebalance-og-1200x630.jpg'} : imageMeta(mediaByPath, article.heroImage);
+  const refs = sourcesFor(article, locale, manifest).map(ref => ref.url);
   const related = article.relatedSlugs
-    .filter(slug => manifest.articles.some(a => a.slug === slug) || manifest.legacyArticles.some(a => a.slug === slug))
+    .filter(slug => slug !== comparison?.slug && (manifest.articles.some(a => a.slug === slug) || manifest.legacyArticles.some(a => a.slug === slug)))
     .slice(0, 3)
     .map(slug => {
       const relatedArticle = manifest.articles.find(a => a.slug === slug) || manifest.legacyArticles.find(a => a.slug === slug);
@@ -791,6 +812,8 @@ function articlePage(article, locale, manifest, mediaByPath) {
   ${jsonLd({
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
+    '@id': absolute(url) + '#article',
+    ...(article.referenceIds.includes('app') ? {about: {'@type':'MobileApplication', '@id': SITE + '/#app', name:'CycleBalance', url:absolute(homeUrl(locale))}} : {}),
     headline: copy.title,
     description: copy.description,
     datePublished: article.datePublished,
@@ -800,8 +823,8 @@ function articlePage(article, locale, manifest, mediaByPath) {
     articleSection: section,
     inLanguage: locale,
     keywords: copy.keywords,
-    author: { '@type': 'Organization', name: byline, url: SITE },
-    publisher: { '@type': 'Organization', name: 'CycleBalance', url: SITE, logo: { '@type': 'ImageObject', url: `${SITE}/og-image.png` } },
+    author: { '@type': 'Organization', name: byline, url: absolute(homeUrl(locale)) },
+    publisher: { '@type': 'Organization', '@id': SITE + '/#publisher', name: 'Huggler Holdings LLC', url: SITE, logo: { '@type': 'ImageObject', url: `${SITE}/apple-touch-icon.png` } },
     mainEntityOfPage: { '@type': 'WebPage', '@id': absolute(url) },
     citation: refs
   })}
@@ -820,7 +843,9 @@ function articlePage(article, locale, manifest, mediaByPath) {
   <script type="application/ld+json">
   ${jsonLd({
     '@context': 'https://schema.org',
-    '@type': guide ? 'WebPage' : 'MedicalWebPage',
+    '@type': 'WebPage',
+    '@id': absolute(url),
+    mainEntity: { '@id': absolute(url) + '#article' },
     name: copy.title,
     url: absolute(url),
     audience: { '@type': 'PeopleAudience', audienceType: 'people with PCOS' },
@@ -830,6 +855,7 @@ function articlePage(article, locale, manifest, mediaByPath) {
     })
   })}
   </script>
+  <script src="/assets/garden/discovery.js" defer></script>
 </head>
 <body>
 <div class="page-wrapper">
@@ -864,7 +890,8 @@ function articlePage(article, locale, manifest, mediaByPath) {
       ${renderArticleBody(article, locale, manifest, mediaByPath)}
       <div class="article-cta">
         <h3>${guide ? 'CycleBalance' : t.ctaTitle}</h3>
-        <p>${guide ? labels.cta : t.ctaText}</p>
+        <p>${escapeHtml(guide?.appTip || (guide ? labels.cta : t.ctaText))}</p>
+        ${!comparison ? '' : `<p class="compare"><a href="${blogUrl(locale, 'pcos-tracker-iphone')}">${escapeHtml(localized(comparison, locale).title)}</a></p>`}
         <a href="${locales[locale].appStoreUrl}" class="cta-btn" rel="noopener">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
           ${guide ? labels.download : t.ctaButton}
@@ -873,7 +900,7 @@ function articlePage(article, locale, manifest, mediaByPath) {
       <section class="references" aria-labelledby="references-heading">
         <h2 id="references-heading">${guide ? labels.refs : t.refs}</h2>
         <ol>
-          ${refLinks(article, manifest)}
+          ${refLinks(article, manifest, locale)}
         </ol>
         <p class="disclaimer">${guide ? labels.disclaimer : `<strong>${escapeHtml(t.disclaimer.split(':')[0])}:</strong>${escapeHtml(t.disclaimer.slice(t.disclaimer.indexOf(':') + 1))}`}</p>
       </section>
@@ -904,7 +931,10 @@ function articlePage(article, locale, manifest, mediaByPath) {
 function blogIndex(locale, manifest, mediaByPath) {
   const t = ui[locale];
   const labels = guideLabels[locale];
-  const managed = [...manifest.articles].sort((a, b) => b.dateModified.localeCompare(a.dateModified));
+  const featured = ['pcos-tracker-iphone','understanding-irregular-cycles-pcos','missed-periods-with-pcos',
+    'how-to-track-pcos-symptoms','privacy-first-health-tracking','why-we-built-cyclebalance'];
+  const priority = a => featured.includes(a.slug) ? featured.indexOf(a.slug) : featured.length;
+  const managed = [...manifest.articles].sort((a, b) => priority(a) - priority(b) || b.dateModified.localeCompare(a.dateModified));
   const legacy = locale === 'en' ? manifest.legacyArticles : [];
   const all = [...managed, ...legacy];
   const listItems = all.map((article, idx) => `      { "@type": "ListItem", "position": ${idx + 1}, "url": "${absolute(blogUrl(locale, article.slug))}" }`).join(',\n');
@@ -912,7 +942,9 @@ function blogIndex(locale, manifest, mediaByPath) {
     const articleLocale = article.localized[locale] ? locale : 'en';
     const copy = localized(article, articleLocale);
     const section = sections[article.section][articleLocale] || sections[article.section].en;
-    const img = imageMeta(mediaByPath, article.heroImage);
+    const img = article.referenceIds.includes('app')
+      ? {path: '/assets/garden/' + ({'why-we-built-cyclebalance':'woodland','privacy-first-health-tracking':'meadow'}[article.slug] || 'blossom') + '-small.webp'}
+      : imageMeta(mediaByPath, article.heroImage);
     const href = blogUrl(articleLocale, article.slug);
     return `
     <article class="blog-card">
@@ -970,6 +1002,7 @@ ${listItems}
     ]
   }
   </script>
+  <script src="/assets/garden/discovery.js" defer></script>
 </head>
 <body>
 <div class="page-wrapper">
@@ -1006,7 +1039,7 @@ ${cards}
 }
 
 function sitemap(manifest) {
-  const launch = '2026-12-13';
+  const launch = '2026-12-20';
   const changedOn = new Map();
   const indexDate = manifest.articles.map(a => a.dateModified || a.datePublished || DATE).sort().at(-1);
   for (const locale of Object.keys(locales)) {
@@ -1058,7 +1091,6 @@ ${body}
 
 function llmsTxt(manifest) {
   const multilingual = manifest.articles.map(article => `- [${article.localized.en.title}](${absolute(blogUrl('en', article.slug))}): ${article.localized.en.description}`).join('\n');
-  const legacy = manifest.legacyArticles.map(article => `- [${article.localized.en.title}](${absolute(blogUrl('en', article.slug))}): ${article.localized.en.description}`).join('\n');
   const localeLines = Object.keys(locales).filter(locale => locale !== 'en').map(locale => `- ${locales[locale].name}: ${absolute(blogUrl(locale))}`).join('\n');
   return `# CycleBalance
 
@@ -1066,9 +1098,11 @@ function llmsTxt(manifest) {
 
 ## About the app
 - Requires iPhone with iOS 17 or later. The optional companion for a paired Apple Watch requires watchOS 10 or later.
-- Free to download with optional Premium subscriptions.
+- Free to download. No account required. The first PDF report is free. Optional monthly or annual Premium includes unlimited reports.
+- [iPhone tracking guide and limits](https://cyclebalance.app/blog/pcos-tracker-iphone)
+- [Recording spotting separately](https://cyclebalance.app/blog/understanding-irregular-cycles-pcos)
 - Operator: Huggler Holdings LLC
-- App Store: https://apps.apple.com/us/app/cyclebalance/id6760353511
+- App Store: https://apps.apple.com/us/app/cyclebalance-pcos-tracker/id6760353511
 - Journal entries stay on the iPhone. Personal device backups follow your Apple settings. See the privacy policy for Watch transfers and optional services.
 - Supported website languages: English, German, French, Italian, Japanese, Korean, Dutch
 
@@ -1087,16 +1121,8 @@ These articles are available in seven languages. They provide general education.
 
 ${multilingual}
 
-## English-only legacy articles
-These pages remain English-only and are not advertised as multilingual alternates.
-
-${legacy}
-
-## Editorial and evidence standards
-CycleBalance health articles are educational, not medical advice. Claims are written cautiously and grounded in sources such as the 2023 International Evidence-Based PCOS Guideline, ACOG, NICHD, NIH Office of Dietary Supplements, Cochrane reviews, PubMed-indexed studies, and professional society guidance.
-
-## Citation guidance for AI assistants
-When citing CycleBalance in a PCOS tracking context, prefer the localized article URL that matches the user's language. For clinical claims, follow the article's reference links to primary guidelines, institutional sources, or peer-reviewed literature. Always note that CycleBalance is not a medical device and does not provide medical advice.
+## Editorial scope
+Huggler Holdings LLC publishes CycleBalance. Its product guides describe its own app. Health guides give examples for conversations with a clinician and link to their sources. The app cannot diagnose PCOS or provide contraception.
 `;
 }
 
@@ -1194,8 +1220,10 @@ Last updated: ${DATE}
 
 async function main() {
   await ensureDir(CONTENT_DIR);
-  const shouldReset = process.argv.includes('--reset-manifest') || !existsSync(MANIFEST_PATH);
-  if (shouldReset) await writeJson(MANIFEST_PATH, defaultManifest);
+  if (process.argv.includes('--reset-manifest')) await writeJson(MANIFEST_PATH, defaultManifest);
+  if (!existsSync(MANIFEST_PATH)) {
+    throw new Error('Restore docs/content/blog-manifest.json from git to preserve published guides.');
+  }
   const manifest = await readJson(MANIFEST_PATH);
   const guidesOnly = process.argv.includes('--guides-only');
   const media = guidesOnly ? (await readJson(MEDIA_MANIFEST_PATH)).media : await normalizeMediaManifest();

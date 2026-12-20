@@ -117,3 +117,14 @@ footer small{display:block;color:#536154;line-height:1.7}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.scene i{display:none}.scene:hover>img,.swatches button:hover{transform:none}}
 .phone img,.brand img{height:auto}.brand img{flex:none}
+
+.read-next{padding:clamp(2.5rem,6vw,4.8rem) 1.2% 1.6rem}
+.read-next h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:1.25rem;overflow-wrap:anywhere}
+.read-next>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.read-next a{display:grid;grid-template-columns:4.6rem auto 1rem;align-items:center;gap:.65rem;padding:1rem .9rem 1rem .4rem;border-radius:22px;background:#f8eee5;font-weight:600;letter-spacing:-.015em;line-height:1.35;overflow-wrap:anywhere}
+.read-next a:nth-child(2){background:#eaf1df}
+.read-next a:nth-child(3){background:#f4efe0}
+.read-next img{height:auto;width:100%}
+.read-next a:hover span:first-of-type{text-decoration:underline;text-underline-offset:4px}
+.read-next a:hover{text-decoration:none}
+@media(max-width:970px){.read-next>div{grid-template-columns:1fr}.read-next a{padding-block:.45rem;grid-template-columns:4rem auto 1rem;min-height:5rem}}
