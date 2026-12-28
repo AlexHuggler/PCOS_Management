@@ -1,0 +1,2 @@
+# Preserve PDF streams and byte offsets across checkouts.
+docs/worksheets/**/*.pdf binary

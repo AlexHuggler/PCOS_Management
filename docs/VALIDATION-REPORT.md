@@ -1,15 +1,15 @@
 # CycleBalance Validation Report
 
 Status: PASS
-Generated: 2026-12-20
+Generated: 2026-12-28
 
 ## Counts
-- HTML files checked: 199
-- Sitemap URLs checked: 196
-- Internal references checked: 6877
-- Hreflang links checked: 1568
-- JSON-LD blocks parsed: 532
-- Image references checked: 962
+- HTML files checked: 206
+- Sitemap URLs checked: 203
+- Internal references checked: 7605
+- Hreflang links checked: 1624
+- JSON-LD blocks parsed: 539
+- Image references checked: 1004
 - External references checked: 0
 
 ## Errors

@@ -10,6 +10,8 @@ const SITE = 'https://cyclebalance.app';
 const DATE = '2026-05-07';
 const MANIFEST_PATH = path.join(CONTENT_DIR, 'blog-manifest.json');
 const MEDIA_MANIFEST_PATH = path.join(CONTENT_DIR, 'media-manifest.json');
+const worksheets = await readJson(path.join(ROOT, 'tools/worksheets.json'));
+const TOOLS_DATE = '2026-12-28';
 
 const locales = {
   en: { label: 'EN', name: 'English', lang: 'en', prefix: '', og: 'en_US', appStoreUrl: 'https://apps.apple.com/us/app/cyclebalance-pcos-tracker/id6760353511' },
@@ -499,6 +501,36 @@ function homeUrl(locale) {
   return locale === 'en' ? '/' : `${locales[locale].prefix}/`;
 }
 
+const toolsUrl = locale => `${locales[locale].prefix}/tools`;
+const sheetUrl = (locale, key) => `/worksheets/${locale}/${key}.pdf`;
+const gardens = { visit: 'blossom', symptoms: 'meadow', journal: 'woodland' };
+
+// Only these storefronts currently serve translated custom screenshots.
+// Keep the local main listing everywhere else, including general topics.
+const productPages = {
+  cycles: '66b39c65-8d76-4560-be5d-0629ce15292a',
+  first: 'cf3ce1a3-f110-434c-9e80-c7d4128203a0',
+  metabolic: '30e89c12-0dad-45a2-8c22-e0f06b23089c'
+};
+function storeUrl(locale, page) {
+  const base = locales[locale].appStoreUrl;
+  if (!page || !['en', 'fr', 'ja', 'ko'].includes(locale)) return base;
+  return `${base}?ppid=${productPages[page]}`;
+}
+
+function guideLinks({slug, section}) {
+  switch (slug) {
+    case 'understanding-irregular-cycles-pcos':
+    case 'missed-periods-with-pcos': return { page: 'cycles', sheet: 'visit' };
+    case 'pcos-tracker-iphone': return { page: 'cycles', sheet: 'journal' };
+    case 'how-to-track-pcos-symptoms': return { page: 'first', sheet: 'symptoms' };
+    case 'lifestyle-for-pcos-sleep-stress-exercise': return { page: 'first', sheet: 'journal' };
+    case 'pcos-and-insulin-resistance': return { page: 'metabolic', sheet: 'visit' };
+    case 'privacy-first-health-tracking': return { sheet: 'journal' };
+    default: return section === 'nutrition' ? { page: 'metabolic', sheet: 'journal' } : { sheet: 'visit' };
+  }
+}
+
 function fileForUrl(urlPath) {
   if (urlPath === '/') return path.join(DOCS, 'index.html');
   const clean = urlPath.replace(/^\//, '').replace(/\/$/, '/index');
@@ -547,18 +579,18 @@ function stripTrailingWhitespace(value) {
   return value.replace(/[ \t]+$/gm, '').replace(/\n*$/, '\n');
 }
 
-function nav(locale, slug) {
+function nav(locale, slug, route = blogUrl) {
   return Object.keys(locales).map(code => {
-    const href = blogUrl(code, slug);
-    const active = code === locale ? ' class="active"' : '';
+    const href = route(code, slug);
+    const active = code === locale ? ' class="active" aria-current="page"' : '';
     return `<a href="${href}"${active} lang="${locales[code].lang}">${locales[code].label}</a>`;
   }).join('\n      ');
 }
 
-function hreflang(slug) {
+function hreflang(slug, route = blogUrl) {
   return [
-    ...Object.keys(locales).map(code => `<link rel="alternate" hreflang="${code}" href="${absolute(blogUrl(code, slug))}">`),
-    `<link rel="alternate" hreflang="x-default" href="${absolute(blogUrl('en', slug))}">`
+    ...Object.keys(locales).map(code => `<link rel="alternate" hreflang="${code}" href="${absolute(route(code, slug))}">`),
+    `<link rel="alternate" hreflang="x-default" href="${absolute(route('en', slug))}">`
   ].join('\n  ');
 }
 
@@ -666,6 +698,8 @@ function localDate(locale, date) {
 
 function guideBody(article, locale, manifest) {
   const g = localized(article, locale).guide;
+  const { sheet } = guideLinks(article);
+  const tools = worksheets[locale];
   const sources = sourcesFor(article, locale, manifest);
   // Cite the source beside the claim and reject broken reference numbers at build time.
   const cite = text => escapeHtml(text).replace(/\[(\d+)\]/g, (_, number) => {
@@ -696,6 +730,10 @@ function guideBody(article, locale, manifest) {
       <section class="guide-question">
         <h2>${escapeHtml(g.promptTitle || guideLabels[locale].question)}</h2>
         <p>${escapeHtml(g.question)}</p>
+        <div class="guide-worksheet">
+          <a href="${sheetUrl(locale, sheet)}" download="CycleBalance-${sheet}-${locale}.pdf" referrerpolicy="no-referrer">${escapeHtml(tools[sheet].title)} <span>(PDF)</span></a>
+          <a href="${toolsUrl(locale)}#${sheet}">${escapeHtml(tools.nav)} <span aria-hidden="true">→</span></a>
+        </div>
       </section>`;
 }
 
@@ -756,6 +794,7 @@ function renderFigure(imagePath, mediaByPath, topic, locale) {
 
 function articlePage(article, locale, manifest, mediaByPath) {
   const copy = localized(article, locale);
+  const { page } = guideLinks(article);
   const t = ui[locale];
   const labels = guideLabels[locale];
   const guide = copy.guide;
@@ -890,9 +929,9 @@ function articlePage(article, locale, manifest, mediaByPath) {
       ${renderArticleBody(article, locale, manifest, mediaByPath)}
       <div class="article-cta">
         <h3>${guide ? 'CycleBalance' : t.ctaTitle}</h3>
-        <p>${escapeHtml(guide?.appTip || (guide ? labels.cta : t.ctaText))}</p>
+        <p>${escapeHtml(page === 'metabolic' ? worksheets[locale].metabolic : guide?.appTip || (guide ? labels.cta : t.ctaText))}</p>
         ${!comparison ? '' : `<p class="compare"><a href="${blogUrl(locale, 'pcos-tracker-iphone')}">${escapeHtml(localized(comparison, locale).title)}</a></p>`}
-        <a href="${locales[locale].appStoreUrl}" class="cta-btn" rel="noopener">
+        <a href="${storeUrl(locale, page)}" class="cta-btn" rel="noopener noreferrer" referrerpolicy="no-referrer">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
           ${guide ? labels.download : t.ctaButton}
         </a>
@@ -916,6 +955,7 @@ function articlePage(article, locale, manifest, mediaByPath) {
     <nav class="footer-links">
       <a href="${homeUrl(locale)}">${guide ? labels.footer[0] : 'Home'}</a>
       <a href="${blogUrl(locale)}">${guide ? labels.footer[1] : 'Blog'}</a>
+      <a href="${toolsUrl(locale)}">${escapeHtml(worksheets[locale].nav)}</a>
       <a href="${locales[locale].prefix}/privacy">${guide ? labels.footer[2] : 'Privacy'}</a>
       <a href="${locales[locale].prefix}/terms">${guide ? labels.footer[3] : 'Terms'}</a>
       <a href="${locales[locale].prefix}/support">${guide ? labels.footer[4] : 'Support'}</a>
@@ -1018,6 +1058,7 @@ ${listItems}
   <div class="page-heading">
     <h1>${escapeHtml(t.blogTitle)}</h1>
     <p>${escapeHtml(labels.deck)}</p>
+    <a class="worksheet-index" href="${toolsUrl(locale)}">${escapeHtml(worksheets[locale].title)} <span aria-hidden="true">→</span></a>
   </div>
   <div class="blog-list">
 ${cards}
@@ -1026,6 +1067,7 @@ ${cards}
     <nav class="footer-links">
       <a href="${homeUrl(locale)}">${labels.footer[0]}</a>
       <a href="${blogUrl(locale)}">${labels.footer[1]}</a>
+      <a href="${toolsUrl(locale)}">${escapeHtml(worksheets[locale].nav)}</a>
       <a href="${locales[locale].prefix}/privacy">${labels.footer[2]}</a>
       <a href="${locales[locale].prefix}/terms">${labels.footer[3]}</a>
       <a href="${locales[locale].prefix}/support">${labels.footer[4]}</a>
@@ -1038,26 +1080,144 @@ ${cards}
 `;
 }
 
+function plainPrompts(item) {
+  const prompts = item.prompts
+    ? item.prompts.map(([title]) => `${title}\n____`)
+    : [
+        item.hint,
+        ...Array.from({ length: 7 }, (_, i) => `${i + 1}. ${item.date} ____\n${item.note} ____`),
+        `${item.reflect}\n____`
+      ];
+  return [item.title, ...prompts].join('\n\n');
+}
+
+function toolsPage(locale) {
+  const t = worksheets[locale];
+  const labels = guideLabels[locale];
+  const url = absolute(toolsUrl(locale));
+  const { prefix, og } = locales[locale];
+  const title = escapeHtml(t.title);
+  const intro = escapeHtml(t.intro);
+  const description = Object.keys(gardens).map(key => t[key].title).join(' · ') + ' — ' + t.intro;
+  const resources = Object.entries(gardens).map(([key, garden]) => {
+    const item = t[key];
+    const pdf = sheetUrl(locale, key);
+    if (!existsSync(path.join(DOCS, pdf))) {
+      throw new Error(`Generate ${pdf} with tools/render-worksheets.py first`);
+    }
+    return `    <section id="${key}" class="worksheet" aria-labelledby="${key}-title">
+      <img src="/assets/garden/${garden}-small.webp" alt="" width="164" height="164">
+      <h2 id="${key}-title">${escapeHtml(item.title)}</h2>
+      <p>${escapeHtml(item.desc)}</p>
+      <div class="actions">
+        <a class="download" href="${pdf}" download="CycleBalance-${key}-${locale}.pdf" type="application/pdf" aria-label="${escapeHtml(t.pdf)} · ${escapeHtml(item.title)}">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          ${escapeHtml(t.pdf)}
+        </a>
+        <button type="button" hidden data-done="${escapeHtml(t.done)}" data-manual="${escapeHtml(t.manual)}" aria-label="${escapeHtml(t.copy)} · ${escapeHtml(item.title)}">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v13h1"/></svg>
+          ${escapeHtml(t.copy)}
+        </button>
+      </div>
+      <p role="status"></p>
+      <details>
+        <summary>${escapeHtml(t.view)}</summary>
+        <pre>${escapeHtml(plainPrompts(item))}</pre>
+      </details>
+    </section>`;
+  });
+  const schema = {
+    '@context': 'https://schema.org', '@type': 'CollectionPage', name: t.title,
+    url, inLanguage: locale, description, isAccessibleForFree: true,
+    hasPart: Object.keys(gardens).map(key => ({
+      '@type': 'DigitalDocument', name: t[key].title, description: t[key].desc,
+      url: absolute(sheetUrl(locale, key)), inLanguage: locale, encodingFormat: 'application/pdf',
+      isAccessibleForFree: true
+    }))
+  };
+
+  return `<!doctype html>
+<html lang="${locale}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>${title} | CycleBalance</title>
+  <meta name="description" content="${escapeHtml(description)}">
+  <link rel="canonical" href="${url}">
+  ${hreflang('', toolsUrl)}
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="${title} | CycleBalance">
+  <meta property="og:description" content="${escapeHtml(description)}">
+  <meta property="og:locale" content="${og}">
+  <meta property="og:url" content="${url}">
+  <meta property="og:image" content="${SITE}/assets/images/site/cyclebalance-og-1200x630.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/garden/tools.css">
+  <script type="application/ld+json">${jsonLd(schema)}</script>
+  <script src="/assets/garden/discovery.js" defer></script>
+  <script src="/assets/garden/tools.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="${homeUrl(locale)}"><img src="/assets/images/site/cyclebalance-app-icon-96.png" width="40" height="40" alt="">CycleBalance</a>
+    <nav class="lang-switcher" aria-label="${escapeHtml(t.language)}">
+      ${nav(locale, '', toolsUrl)}
+    </nav>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>${title}</h1>
+      <p>${intro}</p>
+    </div>
+${resources.join('\n')}
+    <p class="privacy">${escapeHtml(t.privacy)}${t.check ? ' ' + escapeHtml(t.check) : ''}</p>
+    <aside>
+      <h2>${escapeHtml(t.app)}</h2>
+      <p>${escapeHtml(t.report)}</p>
+      <a class="cta-btn" href="${storeUrl(locale, 'first')}" rel="noopener noreferrer" referrerpolicy="no-referrer">${escapeHtml(labels.download)} <span aria-hidden="true">→</span></a>
+    </aside>
+  </main>
+  <footer>
+    <nav>
+      <a href="${homeUrl(locale)}">${labels.footer[0]}</a>
+      <a href="${blogUrl(locale)}">${labels.footer[1]}</a>
+      <a href="${prefix}/privacy">${labels.footer[2]}</a>
+      <a href="${prefix}/terms">${labels.footer[3]}</a>
+      <a href="${prefix}/support">${labels.footer[4]}</a>
+    </nav>
+    <p>${escapeHtml(labels.disclaimer)}</p>
+    <p>&copy; 2026 Huggler Holdings LLC</p>
+  </footer>
+</body>
+</html>`;
+}
+
 function sitemap(manifest) {
   const launch = '2026-12-20';
   const changedOn = new Map();
   const indexDate = manifest.articles.map(a => a.dateModified || a.datePublished || DATE).sort().at(-1);
   for (const locale of Object.keys(locales)) {
     const prefix = locales[locale].prefix;
-    changedOn.set(blogUrl(locale), indexDate);
-    for (const page of ['', 'privacy', 'support']) changedOn.set(prefix + '/' + page, launch);
+    changedOn.set(blogUrl(locale), [indexDate, TOOLS_DATE].sort().at(-1));
+    changedOn.set(toolsUrl(locale), TOOLS_DATE);
+    changedOn.set(homeUrl(locale), TOOLS_DATE);
+    for (const page of ['privacy', 'support']) changedOn.set(prefix + '/' + page, launch);
     for (const page of ['terms', 'contact']) changedOn.set(prefix + '/' + page, '2026-12-12');
   }
   for (const article of [...manifest.articles, ...manifest.legacyArticles]) {
     for (const locale of Object.keys(locales)) {
-      changedOn.set(blogUrl(locale, article.slug), article.dateModified || article.datePublished || DATE);
+      const modified = article.dateModified || article.datePublished || DATE;
+      changedOn.set(blogUrl(locale, article.slug), article.localized?.en?.guide && modified < TOOLS_DATE ? TOOLS_DATE : modified);
     }
   }
   const urls = [];
   function add(url, priority = '0.7', alternates = []) {
     urls.push({ url, priority, alternates });
   }
-  const staticPages = ['', 'privacy', 'terms', 'support', 'contact'];
+  const staticPages = ['', 'tools', 'privacy', 'terms', 'support', 'contact'];
   for (const page of staticPages) {
     const urlSet = Object.keys(locales).map(locale => `${locales[locale].prefix}/${page}`.replace(/\/$/, '/') || '/');
     add(urlSet[0], page ? '0.6' : '1.0', urlSet);
@@ -1108,6 +1268,7 @@ function llmsTxt(manifest) {
 
 ## Primary pages
 - Homepage: https://cyclebalance.app/
+- [Free PCOS worksheets](https://cyclebalance.app/tools) · Fillable visit notes, symptom notes and an undated weekly journal, plus plain-text prompts. No account or installation needed.
 - PCOS support and FAQ: https://cyclebalance.app/support
 - Privacy policy: https://cyclebalance.app/privacy
 - Terms of use: https://cyclebalance.app/terms
@@ -1243,6 +1404,7 @@ async function main() {
   for (const locale of Object.keys(locales)) {
     const file = fileForUrl(blogUrl(locale));
     await writeText(file, blogIndex(locale, manifest, mediaByPath));
+    await writeText(fileForUrl(toolsUrl(locale)), toolsPage(locale));
   }
 
   await writeText(path.join(DOCS, 'sitemap.xml'), sitemap(manifest));

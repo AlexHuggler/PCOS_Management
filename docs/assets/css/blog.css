@@ -600,6 +600,31 @@ a { color: inherit; }
 .app-sample figcaption{margin-top:.7rem;font-size:.86rem;color:#41594f}
 .journal-guide .references a,.journal-guide h1,.blog-card h2{overflow-wrap:anywhere}
 .journal-guide .compare{font-size:.97rem}
+
+.guide-worksheet {
+  display: flex;
+  align-items: center;
+  gap: 0 24px;
+  flex-wrap: wrap;
+  margin: 16px 0 -8px;
+  padding-top: 6px;
+  border-top: 1px solid #cecae6;
+}
+.journal-guide .guide-worksheet a, .worksheet-index {
+  display: inline-block;
+  min-height: 44px;
+  padding: 10px 0;
+  font-size: .96rem;
+  font-weight: 600;
+  text-underline-offset: 4px;
+  color: #164539;
+}
+.worksheet-index { margin-top: 8px; }
+.footer-links a { display: inline-flex; min-height: 44px; min-width: 44px; align-items: center; justify-content: center; }
+.footer-links { row-gap: 0; }
+.guide-worksheet a:hover, .worksheet-index:hover { color: #236348; }
+.worksheet-index:focus-visible { outline: 3px solid #3075a5; outline-offset: 3px; }
+@media print { .guide-worksheet { display: none; } }
 .journal-guide .compare a{color:#164539;text-decoration:underline;text-underline-offset:3px}
 .blog-thumb img[src^="/assets/garden/"]{object-fit:contain;background:#eef3e5;padding:.5rem}
 .journal-guide .article-body sup a{color:#196248;text-decoration-color:currentColor}

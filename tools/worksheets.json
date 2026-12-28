@@ -1,0 +1,326 @@
+{
+  "en": {
+    "nav": "Free tools",
+    "title": "Free PCOS worksheets",
+    "intro": "Fill in a one-page PDF, print it or copy the prompts into your notes. No account or app needed.",
+    "pdf": "Download PDF",
+    "copy": "Copy prompts",
+    "done": "Prompts copied",
+    "manual": "Select the text below and copy it.",
+    "view": "View prompts",
+    "language": "Language",
+    "privacy": "These blank worksheets are free to reuse. Your answers stay in the copy you save. Keep it somewhere private and share only what you choose.",
+    "app": "Keeping a journal on iPhone?",
+    "report": "CycleBalance can turn your journal entries into a personal report. Your first report is free. Premium includes unlimited reports.",
+    "metabolic": "In CycleBalance, you can log your first seven glucose readings for free. Viewing meals alongside glucose readings requires Premium.",
+    "type": "Type in the spaces or write by hand. Start anywhere and skip whatever you like.",
+    "footer": "You choose what to share. Keep your completed copy somewhere private.",
+    "visit": {
+      "title": "Notes for my visit",
+      "desc": "Bring one date, a question or anything you’re unsure about. Leave space for the next step.",
+      "prompts": [
+        ["What I remember", "I can note a date, a symptom or something that changed."],
+        ["What I’m unsure about", "An estimate is fine. I can describe spotting separately if the start date is unclear."],
+        ["One question I want to ask", "For example, “If I notice spotting first, which date should I mark as day one?”"],
+        ["What we decided together", "I can jot down the next step, when to check in and who to contact."]
+      ]
+    },
+    "symptoms": {
+      "title": "Symptom notes",
+      "desc": "Describe one symptom in your own words, when it happened and how it affected your day.",
+      "prompts": [
+        ["What I noticed", "How did it feel? I can use my own words."],
+        ["When it happened", "A rough time, how long it lasted or whether it happened again."],
+        ["How it affected my day", "For example, “I felt tired after lunch, so I moved my walk to the evening.”"],
+        ["What helped or what I want to ask", "I can note what I tried, what changed or a question for my next visit."]
+      ]
+    },
+    "journal": {
+      "title": "My weekly journal",
+      "desc": "Start on any day. Use a line for a symptom, your mood or something you want to remember.",
+      "intro": "Type or write by hand. Start on any day. A blank day just means there’s no entry.",
+      "date": "Day or date",
+      "note": "What I noticed",
+      "hint": "A symptom, my mood, my energy or a moment I want to remember.",
+      "reflect": "One thing I want to remember or ask"
+    }
+  },
+  "de": {
+    "nav": "Gratis-Vorlagen",
+    "title": "Kostenlose PCOS-Vorlagen",
+    "intro": "Füll ein einseitiges PDF aus, druck es aus oder kopiere die Fragen in deine Notizen. Du brauchst weder App noch Konto.",
+    "pdf": "PDF herunterladen",
+    "copy": "Fragen kopieren",
+    "done": "Fragen kopiert",
+    "manual": "Markiere den Text unten und kopiere ihn.",
+    "view": "Fragen ansehen",
+    "language": "Sprache",
+    "privacy": "Du kannst die leeren Vorlagen kostenlos wiederverwenden. Deine Antworten bleiben in deiner Kopie. Bewahre sie geschützt auf und teile nur, was du möchtest.",
+    "app": "Ein Tagebuch auf dem iPhone?",
+    "report": "CycleBalance kann aus deinen Einträgen einen persönlichen Bericht erstellen. Der erste Bericht ist kostenlos. Mit Premium kannst du unbegrenzt Berichte erstellen.",
+    "metabolic": "In CycleBalance kannst du die ersten sieben Blutzuckerwerte kostenlos erfassen. Die gemeinsame Ansicht von Mahlzeiten und Blutzuckerwerten erfordert Premium.",
+    "type": "Füll die Felder am Gerät oder von Hand aus. Du kannst überall anfangen und Fragen auslassen.",
+    "footer": "Du entscheidest, was du teilst. Bewahre deine ausgefüllte Kopie geschützt auf.",
+    "visit": {
+      "title": "Notizen für meinen Termin",
+      "desc": "Notiere ein Datum, eine Frage oder eine Unsicherheit. Für den nächsten Schritt ist auch Platz.",
+      "prompts": [
+        ["Woran ich mich erinnere", "Ein Datum, ein Symptom oder eine Veränderung, die mir aufgefallen ist."],
+        ["Was ich noch nicht genau weiß", "Eine Schätzung reicht. Bei unklarem Beginn kann ich Schmierblutungen getrennt notieren."],
+        ["Eine Frage für meinen Termin", "Zum Beispiel „Welches Datum zählt als erster Zyklustag, wenn ich zuerst eine Schmierblutung habe?“"],
+        ["Was wir vereinbart haben", "Was ist der nächste Schritt? Wann und bei wem melde ich mich?"]
+      ]
+    },
+    "symptoms": {
+      "title": "Meine Symptome",
+      "desc": "Beschreibe ein Symptom in deinen Worten. Wann ist es aufgetreten und wie hat es deinen Alltag beeinflusst?",
+      "prompts": [
+        ["Was mir aufgefallen ist", "Wie hat es sich angefühlt? Ich kann es mit eigenen Worten beschreiben."],
+        ["Wann es aufgetreten ist", "Ungefähre Uhrzeit, Dauer oder ob es erneut aufgetreten ist."],
+        ["Wie es meinen Tag beeinflusst hat", "Zum Beispiel „Nach dem Mittagessen war ich müde und bin erst abends spazieren gegangen.“"],
+        ["Was geholfen hat oder was ich fragen möchte", "Was habe ich ausprobiert? Was hat sich verändert? Was möchte ich beim nächsten Termin fragen?"]
+      ]
+    },
+    "journal": {
+      "title": "Mein Wochentagebuch",
+      "desc": "Starte, wann du möchtest. Eine Zeile reicht für ein Symptom, deine Stimmung oder eine Erinnerung.",
+      "intro": "Am Gerät oder von Hand ausfüllen. Fang an einem beliebigen Tag an. Leere Felder bedeuten nur, dass ein Eintrag fehlt.",
+      "date": "Tag oder Datum",
+      "note": "Was mir aufgefallen ist",
+      "hint": "Ein Symptom, meine Stimmung, meine Energie oder ein besonderer Moment.",
+      "reflect": "Was ich mir merken oder fragen möchte"
+    }
+  },
+  "fr": {
+    "nav": "Outils gratuits",
+    "title": "Fiches gratuites pour le SOPK",
+    "intro": "Remplissez un PDF d’une page, imprimez-le ou copiez les questions dans vos notes. Aucun compte ni aucune application ne sont nécessaires.",
+    "pdf": "Télécharger le PDF",
+    "copy": "Copier les questions",
+    "done": "Questions copiées",
+    "manual": "Sélectionnez le texte ci-dessous et copiez-le.",
+    "view": "Voir les questions",
+    "language": "Langue",
+    "privacy": "Vous pouvez réutiliser ces fiches vierges gratuitement. Vos réponses restent dans votre copie. Conservez-la en lieu sûr et ne partagez que ce que vous souhaitez.",
+    "app": "Un journal sur votre iPhone ?",
+    "report": "CycleBalance peut créer un rapport personnalisé à partir de votre journal. Le premier rapport est gratuit. Avec Premium, le nombre de rapports est illimité.",
+    "metabolic": "Vous pouvez enregistrer gratuitement vos sept premières mesures de glycémie dans CycleBalance. Pour les voir à côté de vos repas, il faut Premium.",
+    "type": "Remplissez les champs à l’écran ou à la main. Commencez où vous voulez et passez les questions de votre choix.",
+    "footer": "Vous choisissez ce que vous partagez. Conservez votre fiche en lieu sûr.",
+    "visit": {
+      "title": "Ma consultation",
+      "desc": "Notez une date, une question ou une incertitude. Gardez une place pour la suite.",
+      "prompts": [
+        ["Ce dont je me souviens", "Une date, un symptôme ou un changement que j’ai remarqué."],
+        ["Ce qui reste incertain", "Une estimation suffit. Si le début des règles est incertain, je peux noter les petits saignements à part."],
+        ["Une question à poser", "Par exemple, « Si j’ai de légers saignements au début, quelle date compte comme premier jour du cycle ? »"],
+        ["Ce que nous avons décidé ensemble", "Quelle est la prochaine étape ? Quand refaire le point et avec qui ?"]
+      ]
+    },
+    "symptoms": {
+      "title": "Mes symptômes",
+      "desc": "Décrivez un symptôme avec vos mots, le moment où il est apparu et son impact sur votre journée.",
+      "prompts": [
+        ["Ce que j’ai remarqué", "Qu’est-ce que j’ai ressenti ? Je peux le décrire avec mes propres mots."],
+        ["Quand cela s’est produit", "L’heure approximative, la durée ou le retour du symptôme."],
+        ["Les effets sur ma journée", "Par exemple, « J’ai ressenti de la fatigue après le déjeuner et j’ai décalé ma promenade au soir. »"],
+        ["Ce qui m’a été utile ou ce que je veux demander", "Qu’ai-je essayé ? Qu’est-ce qui a changé ? Quelle question poser à ma prochaine consultation ?"]
+      ]
+    },
+    "journal": {
+      "title": "Mon journal de la semaine",
+      "desc": "Commencez le jour de votre choix. Une ligne suffit pour un symptôme, votre humeur ou un souvenir.",
+      "intro": "À remplir à l’écran ou à la main, à partir du jour de votre choix. Une case vide signifie simplement qu’il n’y a pas de note.",
+      "date": "Jour ou date",
+      "note": "Ce que j’ai remarqué",
+      "hint": "Un symptôme, mon humeur, mon énergie ou un moment à retenir.",
+      "reflect": "Une chose à retenir ou une question à poser"
+    }
+  },
+  "it": {
+    "nav": "Strumenti gratuiti",
+    "title": "Schede gratuite per la PCOS",
+    "intro": "Compila un PDF di una pagina, stampalo o copia le domande nelle tue note. Non servono né un account né un’app.",
+    "pdf": "Scarica il PDF",
+    "copy": "Copia le domande",
+    "done": "Domande copiate",
+    "manual": "Seleziona e copia il testo qui sotto.",
+    "view": "Leggi le domande",
+    "language": "Lingua",
+    "privacy": "Puoi riutilizzare queste schede vuote gratuitamente. Le risposte restano nella tua copia. Conservala in un luogo sicuro e condividi solo ciò che vuoi.",
+    "app": "Vuoi tenere un diario su iPhone?",
+    "report": "CycleBalance può creare un resoconto personale dalle tue annotazioni. Il primo è gratuito. Con Premium puoi crearne quanti ne vuoi.",
+    "metabolic": "Con CycleBalance puoi registrare gratuitamente le prime sette misurazioni della glicemia. Per visualizzare i pasti accanto alle misurazioni serve Premium.",
+    "type": "Compila i campi sullo schermo o a mano. Inizia dove preferisci e salta le domande che vuoi.",
+    "footer": "Decidi tu cosa condividere. Conserva la tua copia in un luogo sicuro.",
+    "visit": {
+      "title": "Appunti per la visita",
+      "desc": "Annota una data, una domanda o un dubbio. C’è spazio anche per il prossimo passo.",
+      "prompts": [
+        ["Quello che ricordo", "Posso annotare una data, un sintomo o qualcosa che è cambiato."],
+        ["I miei dubbi", "Va bene anche una stima. Se non conosco la data di inizio, posso annotare lo spotting a parte."],
+        ["Una domanda da fare", "Per esempio, «Se prima noto dello spotting, quale data devo segnare come primo giorno?»"],
+        ["Cosa abbiamo deciso insieme", "Qual è il prossimo passo? Quando fare il punto e chi contattare?"]
+      ]
+    },
+    "symptoms": {
+      "title": "Note sui sintomi",
+      "desc": "Descrivi un sintomo con le tue parole, quando si è presentato e come ha influito sulla giornata.",
+      "prompts": [
+        ["Cosa ho notato", "Che sensazione ho provato? Posso descriverla con le mie parole."],
+        ["Quando è successo", "L’ora approssimativa, quanto è durato o se si è ripresentato."],
+        ["Come ha influito sulla mia giornata", "Per esempio, «Dopo pranzo ho sentito molta stanchezza e ho rimandato la passeggiata alla sera.»"],
+        ["Cosa mi ha aiutato o cosa vorrei chiedere", "Cosa ho provato? Cos’è cambiato? Cosa vorrei chiedere alla prossima visita?"]
+      ]
+    },
+    "journal": {
+      "title": "Il mio diario settimanale",
+      "desc": "Inizia quando vuoi. Basta una riga per un sintomo, il tuo umore o un ricordo.",
+      "intro": "Scrivi sullo schermo o a mano. Inizia quando vuoi. Un giorno vuoto significa solo che non hai scritto nulla.",
+      "date": "Giorno o data",
+      "note": "Cosa ho notato",
+      "hint": "Un sintomo, l’umore, l’energia o un momento che voglio ricordare.",
+      "reflect": "Una cosa da ricordare o da chiedere"
+    }
+  },
+  "ja": {
+    "nav": "無料ツール",
+    "title": "PCOSの無料記録シート",
+    "intro": "1ページのPDFに入力したり、印刷して手書きしたりできます。項目をメモにコピーすることもできます。アカウントやアプリは不要です。",
+    "pdf": "PDFをダウンロード",
+    "copy": "項目をコピー",
+    "done": "コピーしました",
+    "manual": "下のテキストを選択してコピーしてください。",
+    "view": "項目を見る",
+    "language": "言語",
+    "privacy": "このシートは何度でも無料で使えます。記入内容は保存したファイルに残ります。大切に保管し、共有したい部分だけを見せましょう。",
+    "app": "iPhoneで記録を続けたい方へ",
+    "report": "CycleBalanceでは、日々の記録から自分用のレポートを作成できます。初回は無料です。Premiumでは回数に制限がありません。",
+    "metabolic": "CycleBalanceでは血糖値を最初の7回まで無料で記録できます。食事と血糖値を並べて見るにはPremiumが必要です。",
+    "check": "他の端末で開くと、入力した文字が表示されない場合があります。共有前に保存したPDFをご確認ください。",
+    "type": "端末で入力するか、手書きで記入してください。空欄があっても大丈夫です。",
+    "footer": "共有する内容は自分で選べます。記入したシートは安全な場所に保管してください。",
+    "visit": {
+      "title": "受診のためのメモ",
+      "desc": "覚えている日付や質問、はっきりしないことをメモしましょう。診察で決めたことも書き込めます。",
+      "prompts": [
+        ["覚えていること", "日付や症状、いつもと違ったことなど。"],
+        ["はっきりしないこと", "おおよその日付で大丈夫です。少量の出血は別に記録できます。"],
+        ["診察で聞きたいこと", "例えば「最初に少量の出血があった場合、どの日を生理の1日目として記録しますか？」"],
+        ["一緒に決めたこと", "次にすること、次の受診時期や連絡先など。"]
+      ]
+    },
+    "symptoms": {
+      "title": "症状のメモ",
+      "desc": "気になる症状を一つ選び、いつ起きたか、日常生活にどんな影響があったかを自分の言葉で書けます。",
+      "prompts": [
+        ["気づいたこと", "どんな感じだったか、自分の言葉で書いてみましょう。"],
+        ["いつ起きたか", "おおよその時刻、どのくらい続いたか、繰り返したかなど。"],
+        ["生活への影響", "例えば「昼食後に疲れを感じたので、散歩は夕方にした」。"],
+        ["役に立ったことや聞きたいこと", "試したことやその後の変化、次の診察で聞きたいことなど。"]
+      ]
+    },
+    "journal": {
+      "title": "わたしの1週間",
+      "desc": "いつからでも始められます。症状や気分、覚えておきたいことを一言だけでも。",
+      "intro": "入力でも手書きでも、好きな日から始められます。空欄は記録がない日です。",
+      "date": "曜日・日付",
+      "note": "気づいたこと",
+      "hint": "症状、気分、体調や覚えておきたい出来事など。",
+      "reflect": "覚えておきたいことや次に聞きたいこと"
+    }
+  },
+  "ko": {
+    "nav": "무료 도구",
+    "title": "무료 PCOS 기록지",
+    "intro": "한 페이지짜리 PDF에 바로 입력하거나 인쇄해서 손으로 적어 보세요. 항목을 메모에 복사해도 돼요. 계정이나 앱은 필요 없어요.",
+    "pdf": "PDF 다운로드",
+    "copy": "항목 복사",
+    "done": "복사했어요",
+    "manual": "아래 내용을 선택해서 복사해 주세요.",
+    "view": "항목 보기",
+    "language": "언어",
+    "privacy": "빈 양식은 몇 번이든 무료로 사용할 수 있어요. 작성한 내용은 저장한 사본에 남아요. 안전한 곳에 보관하고 원하는 내용만 공유하세요.",
+    "app": "iPhone에서 계속 기록하고 싶으세요?",
+    "report": "CycleBalance에서 일지 내용을 바탕으로 개인 보고서를 만들 수 있어요. 첫 보고서는 무료이고 Premium에서는 횟수 제한 없이 만들 수 있어요.",
+    "metabolic": "CycleBalance에서 처음 7회까지 무료로 혈당을 기록할 수 있어요. 식사와 혈당 기록을 나란히 보려면 Premium이 필요해요.",
+    "check": "다른 기기에서는 입력한 글자가 보이지 않을 수도 있어요. 공유하기 전에 저장한 PDF를 확인해 주세요.",
+    "type": "기기에 입력하거나 손으로 적으세요. 어디서 시작해도 좋고, 비워 두는 항목이 있어도 괜찮아요.",
+    "footer": "무엇을 공유할지는 직접 정하세요. 작성한 기록지는 안전한 곳에 보관하세요.",
+    "visit": {
+      "title": "진료를 위한 메모",
+      "desc": "기억나는 날짜나 궁금한 점, 확실하지 않은 내용을 적어 보세요. 진료 중에 정한 내용도 적을 수 있어요.",
+      "prompts": [
+        ["기억나는 내용", "날짜나 증상, 평소와 달랐던 점 등을 적어 보세요."],
+        ["확실하지 않은 내용", "대략적으로 적어도 돼요. 생리 시작일이 불분명하다면 소량의 출혈을 따로 적을 수 있어요."],
+        ["진료 때 물어볼 질문 하나", "예를 들어 “먼저 소량의 출혈이 있었다면 어느 날을 생리 첫날로 기록하나요?”"],
+        ["함께 정한 내용", "다음에 할 일, 다시 진료받을 시기, 문의할 곳 등을 적어 보세요."]
+      ]
+    },
+    "symptoms": {
+      "title": "증상 메모",
+      "desc": "한 가지 증상을 내 말로 표현해 보세요. 언제 나타났고 일상에 어떤 영향을 주었나요?",
+      "prompts": [
+        ["느끼거나 알아차린 점", "어떤 느낌이었는지 내 말로 적어 보세요."],
+        ["언제 나타났나요?", "대략적인 시간과 지속 시간, 반복해서 나타났는지 등을 적어 보세요."],
+        ["일상에 미친 영향", "예를 들어 “점심을 먹고 피곤해서 산책을 저녁으로 미뤘다.”"],
+        ["도움이 된 점이나 물어보고 싶은 것", "시도해 본 일이나 달라진 점, 다음 진료 때 물어볼 내용을 적어 보세요."]
+      ]
+    },
+    "journal": {
+      "title": "나의 일주일 기록",
+      "desc": "아무 날이나 시작해도 돼요. 증상이나 기분, 기억하고 싶은 일을 한 줄로 적어 보세요.",
+      "intro": "기기에 입력하거나 손으로 적으세요. 언제든 시작해도 돼요. 빈칸은 기록이 없다는 뜻이에요.",
+      "date": "요일 또는 날짜",
+      "note": "알아차린 점",
+      "hint": "증상이나 기분, 활력 또는 기억하고 싶은 순간을 적어 보세요.",
+      "reflect": "기억하거나 물어보고 싶은 한 가지"
+    }
+  },
+  "nl": {
+    "nav": "Gratis hulpmiddelen",
+    "title": "Gratis PCOS-werkbladen",
+    "intro": "Vul een pdf van één pagina in, print hem of kopieer de vragen naar je notities. Je hebt geen account of app nodig.",
+    "pdf": "Pdf downloaden",
+    "copy": "Vragen kopiëren",
+    "done": "Vragen gekopieerd",
+    "manual": "Selecteer de tekst hieronder en kopieer die.",
+    "view": "Vragen bekijken",
+    "language": "Taal",
+    "privacy": "Je kunt deze lege werkbladen gratis blijven gebruiken. Je antwoorden blijven in de kopie die je zelf bewaart. Bewaar die op een veilige plek en deel alleen wat je wilt.",
+    "app": "Een dagboek bijhouden op je iPhone?",
+    "report": "CycleBalance kan van je dagboek een persoonlijk verslag maken. Je eerste verslag is gratis. Met Premium kun je onbeperkt verslagen maken.",
+    "metabolic": "In CycleBalance kun je de eerste zeven glucosemetingen gratis vastleggen. Met Premium kun je maaltijden en glucosemetingen naast elkaar bekijken.",
+    "type": "Vul de vakken digitaal of met de hand in. Begin waar je wilt en sla gerust vragen over.",
+    "footer": "Je bepaalt zelf wat je deelt. Bewaar je ingevulde werkblad op een veilige plek.",
+    "visit": {
+      "title": "Notities voor mijn afspraak",
+      "desc": "Noteer een datum, een vraag of iets waar je over twijfelt. Er is ook ruimte voor de volgende stap.",
+      "prompts": [
+        ["Wat ik me herinner", "Een datum, een symptoom of iets dat is veranderd."],
+        ["Waar ik over twijfel", "Een schatting is prima. Als de begindatum onduidelijk is, kan ik licht bloedverlies apart noteren."],
+        ["Eén vraag die ik wil stellen", "Bijvoorbeeld ‘Als ik eerst wat licht bloedverlies heb, welke datum noteer ik dan als dag één?’"],
+        ["Wat we samen hebben besloten", "Wat is de volgende stap? Wanneer en met wie neem ik contact op?"]
+      ]
+    },
+    "symptoms": {
+      "title": "Mijn symptomen",
+      "desc": "Beschrijf één symptoom in je eigen woorden. Wanneer merkte je het en welke invloed had het op je dag?",
+      "prompts": [
+        ["Wat ik merkte", "Hoe voelde het? Ik kan het in mijn eigen woorden beschrijven."],
+        ["Wanneer het gebeurde", "Ongeveer hoe laat, hoe lang het duurde of hoe vaak het terugkwam."],
+        ["Invloed op mijn dag", "Bijvoorbeeld ‘Na de lunch was ik moe, dus ik ben pas ’s avonds gaan wandelen.’"],
+        ["Wat hielp of wat ik wil vragen", "Wat heb ik geprobeerd? Wat veranderde er? Wat wil ik bij mijn volgende afspraak vragen?"]
+      ]
+    },
+    "journal": {
+      "title": "Mijn weekdagboek",
+      "desc": "Begin op een dag naar keuze. Eén regel is genoeg voor een symptoom, je stemming of een herinnering.",
+      "intro": "Schrijf met de hand of typ. Begin op een dag naar keuze. Een leeg vak betekent alleen dat er niets is genoteerd.",
+      "date": "Dag of datum",
+      "note": "Wat ik merkte",
+      "hint": "Een symptoom, mijn stemming, mijn energie of een moment om te onthouden.",
+      "reflect": "Iets wat ik wil onthouden of vragen"
+    }
+  }
+}

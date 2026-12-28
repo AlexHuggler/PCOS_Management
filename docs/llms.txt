@@ -14,6 +14,7 @@
 
 ## Primary pages
 - Homepage: https://cyclebalance.app/
+- [Free PCOS worksheets](https://cyclebalance.app/tools) · Fillable visit notes, symptom notes and an undated weekly journal, plus plain-text prompts. No account or installation needed.
 - PCOS support and FAQ: https://cyclebalance.app/support
 - Privacy policy: https://cyclebalance.app/privacy
 - Terms of use: https://cyclebalance.app/terms
