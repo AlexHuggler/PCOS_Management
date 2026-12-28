@@ -99,3 +99,26 @@ test('source attribution preserves the selected listing, ignores page overrides 
     assert.deepEqual(anchors.slice(2).map(a => a.href), other);
   }
 });
+
+test('the free-tier FAQ separates the reusable visit sheet from personal PDF exports in each language', () => {
+  const copy = JSON.parse(readFileSync(new URL('worksheets.json', import.meta.url), 'utf8'));
+  const firstExport = { en: 'first', de: 'ersten', fr: 'premier', it: 'primo', ja: '初めて', ko: '처음', nl: 'eerste' };
+  const free = { en: 'free', de: 'kostenlos', fr: 'gratuit', it: 'gratis', ja: '無料', ko: '무료', nl: 'gratis' };
+  for (const lang of manifest.supportedLocales) {
+    const dir = lang === 'en' ? '' : lang + '/';
+    const home = read(dir + 'index.html');
+    const tools = read(dir + 'tools.html');
+    const target = 'href="/' + dir + 'tools#visit"';
+    const answers = [...home.matchAll(/<details>([^]*?)<\/details>/g)]
+      .map(m => m[1]).filter(answer => answer.includes(target));
+    assert.equal(answers.length, 1, lang);
+    const report = copy[lang].report;
+    assert.ok(answers[0].split('</p>')[0].includes(free[lang]), lang);
+    for (const word of [firstExport[lang], free[lang], 'pdf', 'premium']) {
+      assert.ok(report.toLowerCase().includes(word), lang + ' ' + word);
+    }
+    assert.ok(answers[0].includes('<p>' + report + '</p>'), lang);
+    assert.ok(tools.includes('<p>' + report + '</p>'), lang);
+    assert.ok(tools.includes('id="visit"'), lang);
+  }
+});

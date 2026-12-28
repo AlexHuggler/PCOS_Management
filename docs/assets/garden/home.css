@@ -88,6 +88,7 @@ summary{list-style:none;cursor:pointer;font-size:1.12rem;font-weight:500;display
 summary::-webkit-details-marker{display:none}
 summary svg{width:21px;flex:none}
 details[open] svg{transform:rotate(180deg)}
+details p a{text-decoration:underline;text-underline-offset:.16em}
 details p{max-width:65ch;color:#374d41;margin:0 1.6rem 1.2rem 0}
 footer{border-top:1px solid var(--line);padding:2rem 0 2.5rem}
 footer .brand{font-size:1.6rem}
